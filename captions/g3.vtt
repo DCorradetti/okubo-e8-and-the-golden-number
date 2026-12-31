@@ -1,0 +1,601 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.406
+Write the number seven as a sum of four
+squares. If we count all the
+
+2
+00:00:04.406 --> 00:00:07.749
+signs and all the orders, there are exactly
+sixty four ways.
+
+3
+00:00:08.999 --> 00:00:12.695
+For eleven there are ninety six ways, and for
+thirteen one hundred and
+
+4
+00:00:12.695 --> 00:00:16.324
+twelve. Divide by eight, and you always find
+the prime plus one.
+
+5
+00:00:17.574 --> 00:00:21.072
+Behind this pattern there are quaternions.
+Today we look for the same
+
+6
+00:00:21.072 --> 00:00:24.312
+pattern in the golden world, where it becomes
+even simpler.
+
+7
+00:00:33.667 --> 00:00:38.225
+This is the third film on the draft papers
+about non-crystallographic integers. In the
+
+8
+00:00:38.225 --> 00:00:42.383
+first one we met the icosians, a ring with one
+hundred and twenty units.
+
+9
+00:00:43.633 --> 00:00:46.408
+Our question is easy to state. Choose a size,
+and
+
+10
+00:00:46.408 --> 00:00:49.093
+count all the icosians that have that size.
+
+11
+00:00:51.433 --> 00:00:55.121
+In eighteen thirty four Jacobi proved the rule
+for four squares. Add
+
+12
+00:00:55.121 --> 00:00:58.300
+all the divisors of the number, and multiply
+by eight.
+
+13
+00:00:59.550 --> 00:01:01.879
+There is one exception. The divisors that are
+
+14
+00:01:01.879 --> 00:01:03.939
+multiples of four must be left out.
+
+15
+00:01:05.189 --> 00:01:08.876
+Why eight? A sum of four squares is the size
+of a quaternion with
+
+16
+00:01:08.876 --> 00:01:12.472
+whole coordinates, and exactly eight of them
+have size one.
+
+17
+00:01:14.833 --> 00:01:18.084
+Hurwitz improved the picture by adding the
+quaternions with
+
+18
+00:01:18.084 --> 00:01:21.200
+four half integers. Now there are twenty four
+units.
+
+19
+00:01:22.450 --> 00:01:25.665
+For an odd number, the count is twenty four
+times the sum of the
+
+20
+00:01:25.665 --> 00:01:28.779
+divisors. At the prime two, the exception is
+still there.
+
+21
+00:01:31.133 --> 00:01:34.748
+Now the icosians. The size of an icosian is
+the sum of the squares
+
+22
+00:01:34.748 --> 00:01:37.845
+of its four coordinates, and it is a golden
+integer.
+
+23
+00:01:39.095 --> 00:01:42.696
+Like every golden integer, it has a shadow.
+Both the size and its
+
+24
+00:01:42.696 --> 00:01:45.993
+shadow are sums of squares, so neither can be
+negative.
+
+25
+00:01:47.243 --> 00:01:50.399
+So we do not count along a line. Every golden
+integer in
+
+26
+00:01:50.399 --> 00:01:53.185
+this quarter of the plane is a possible size.
+
+27
+00:01:55.533 --> 00:01:59.401
+The golden world has one more surprise.
+Multiply an icosian by φ, and
+
+28
+00:01:59.401 --> 00:02:03.127
+its size is multiplied by φ squared, while the
+shadow shrinks.
+
+29
+00:02:04.377 --> 00:02:07.685
+So every size has infinitely many companions
+with the same
+
+30
+00:02:07.685 --> 00:02:10.900
+count. It is enough to know one size in each
+family.
+
+31
+00:02:13.267 --> 00:02:16.506
+Let the computer count. Size one has one
+hundred and
+
+32
+00:02:16.506 --> 00:02:19.559
+twenty icosians, the corners of the 600-cell.
+
+33
+00:02:20.809 --> 00:02:25.408
+Size two has six hundred, and size three has
+one thousand two hundred. Add the golden
+
+34
+00:02:25.408 --> 00:02:29.608
+ratio to three, and the new size has one
+thousand four hundred and forty.
+
+35
+00:02:30.858 --> 00:02:33.751
+Divide everything by one hundred and twenty.
+We get one,
+
+36
+00:02:33.751 --> 00:02:36.326
+five, ten and twelve. What are these numbers?
+
+37
+00:02:38.667 --> 00:02:42.455
+The answer is hidden in the primes. In the
+golden integers some
+
+38
+00:02:42.455 --> 00:02:46.193
+primes stay whole, some split in two, and five
+is special.
+
+39
+00:02:47.443 --> 00:02:50.803
+Two stays prime, and modulo two there are four
+classes
+
+40
+00:02:50.803 --> 00:02:53.667
+of golden integers. One plus four is five.
+
+41
+00:02:54.917 --> 00:02:59.473
+Three stays prime, with nine classes. One plus
+nine is ten. Eleven splits into
+
+42
+00:02:59.473 --> 00:03:03.754
+two factors, each with eleven classes, and one
+plus eleven is twelve.
+
+43
+00:03:06.100 --> 00:03:10.545
+So the rule looks like Jacobi's. Take the
+size, list its golden divisors, count the
+
+44
+00:03:10.545 --> 00:03:14.705
+classes of each one, add them up, and multiply
+by one hundred and twenty.
+
+45
+00:03:15.955 --> 00:03:20.852
+And this time there are no exceptions. The
+rule holds for every possible size.
+
+46
+00:03:22.102 --> 00:03:24.940
+The paper proves it, and also compares it with
+an exact
+
+47
+00:03:24.940 --> 00:03:27.666
+count for two hundred and seven different
+sizes.
+
+48
+00:03:30.000 --> 00:03:33.565
+Let us try it with size four. Its golden
+divisors are one,
+
+49
+00:03:33.565 --> 00:03:36.827
+two and four, with one, four and sixteen
+classes.
+
+50
+00:03:38.077 --> 00:03:40.859
+The sum is twenty one, so there must be two
+thousand
+
+51
+00:03:40.859 --> 00:03:43.569
+five hundred and twenty icosians of size four.
+
+52
+00:03:44.819 --> 00:03:48.415
+Now size five. Five is a square, so the
+divisors have one, five
+
+53
+00:03:48.415 --> 00:03:51.896
+and twenty five classes. The sum is thirty
+one, and the count
+
+54
+00:03:51.896 --> 00:03:54.601
+is three thousand seven hundred and twenty.
+
+55
+00:03:56.967 --> 00:04:01.567
+Why should it be true? Each icosian generates
+the set of all its multiples.
+
+56
+00:04:01.567 --> 00:04:05.866
+Two icosians give the same set exactly when
+they differ by a unit.
+
+57
+00:04:07.116 --> 00:04:09.936
+So we can count these sets instead, and
+remember that each
+
+58
+00:04:09.936 --> 00:04:12.519
+of them is counted one hundred and twenty
+times.
+
+59
+00:04:13.769 --> 00:04:17.926
+In many rings some of these sets do not come
+from a single number. For the
+
+60
+00:04:17.926 --> 00:04:21.659
+icosians this never happens, every such set
+has one generator.
+
+61
+00:04:24.000 --> 00:04:27.454
+This is a kind of unique factorization for
+sets, and it is a
+
+62
+00:04:27.454 --> 00:04:31.387
+classical fact. Mathematicians say that the
+class number is one.
+
+63
+00:04:32.637 --> 00:04:37.098
+Without it, the formula would only give an
+average over several different rings.
+
+64
+00:04:39.433 --> 00:04:43.037
+And the sets of a given prime size are easy to
+count. They correspond to
+
+65
+00:04:43.037 --> 00:04:46.491
+the points of a projective line, the number of
+classes plus one.
+
+66
+00:04:47.741 --> 00:04:50.307
+This is where the prime plus one comes from,
+for
+
+67
+00:04:50.307 --> 00:04:52.482
+four squares and for icosians alike.
+
+68
+00:04:54.833 --> 00:04:58.716
+Here is the line over the clock with five
+hours. It has the five slopes
+
+69
+00:04:58.716 --> 00:05:02.521
+from zero to four, and one more point for the
+vertical direction.
+
+70
+00:05:03.771 --> 00:05:07.192
+So there are six points, and for a prime with
+eleven classes
+
+71
+00:05:07.192 --> 00:05:10.693
+there are twelve. The extra one is the point
+at infinity.
+
+72
+00:05:13.033 --> 00:05:15.868
+Why is there no exception this time? With
+ordinary
+
+73
+00:05:15.868 --> 00:05:18.783
+quaternions, something breaks at the prime
+two.
+
+74
+00:05:20.033 --> 00:05:23.496
+The golden quaternions are healthy at every
+prime. The paper reads it
+
+75
+00:05:23.496 --> 00:05:26.757
+in one number, the determinant of the table of
+the pairings.
+
+76
+00:05:28.007 --> 00:05:32.917
+That determinant is a power of φ, so it is a
+unit, and no prime can divide it.
+
+77
+00:05:35.267 --> 00:05:38.558
+There is a deeper way to say all this. Use the
+counts as the
+
+78
+00:05:38.558 --> 00:05:41.715
+coefficients of a wave, with one term for
+every size.
+
+79
+00:05:42.965 --> 00:05:45.554
+The result is called a theta series. It has
+two
+
+80
+00:05:45.554 --> 00:05:48.612
+variables, one for the size and one for its
+shadow.
+
+81
+00:05:49.862 --> 00:05:53.128
+Because the determinant is a unit, this
+function has the
+
+82
+00:05:53.128 --> 00:05:56.510
+largest possible symmetry. Turn its variables
+upside down,
+
+83
+00:05:56.510 --> 00:05:59.560
+and it returns to itself, up to a simple
+factor.
+
+84
+00:06:00.810 --> 00:06:03.807
+Functions with so much symmetry are very rare.
+A clean
+
+85
+00:06:03.807 --> 00:06:07.109
+formula for their coefficients is no longer a
+surprise.
+
+86
+00:06:09.467 --> 00:06:12.506
+Theta series are old friends of physics too.
+The first
+
+87
+00:06:12.506 --> 00:06:15.289
+one describes how heat spreads around a ring.
+
+88
+00:06:16.539 --> 00:06:20.263
+There, a very narrow peak in one picture is a
+very broad one in the other.
+
+89
+00:06:20.263 --> 00:06:23.532
+The symmetry that exchanges the two is the one
+we need here.
+
+90
+00:06:25.867 --> 00:06:29.314
+Now a subtle point. An icosian has eight whole
+coordinates, so
+
+91
+00:06:29.314 --> 00:06:32.511
+the icosians also form a lattice in eight
+dimensions.
+
+92
+00:06:33.761 --> 00:06:36.710
+To measure it with one whole number, add the
+size and its
+
+93
+00:06:36.710 --> 00:06:39.659
+shadow. The shells contain one hundred and
+twenty points,
+
+94
+00:06:39.659 --> 00:06:42.238
+then two hundred and forty, then six hundred.
+
+95
+00:06:43.488 --> 00:06:47.345
+It is often said that this lattice is E8. But
+E8 starts with two hundred
+
+96
+00:06:47.345 --> 00:06:51.024
+and forty points, and here we begin with one
+hundred and twenty.
+
+97
+00:06:53.367 --> 00:06:56.766
+The two lattices are made of the same points,
+measured with two
+
+98
+00:06:56.766 --> 00:07:00.164
+different rulers. Multiply the size by a
+suitable golden number
+
+99
+00:07:00.164 --> 00:07:02.626
+before adding the shadow, and E8 appears.
+
+100
+00:07:03.876 --> 00:07:08.047
+With that ruler, the shortest points are the
+icosians of size one, together with
+
+101
+00:07:08.047 --> 00:07:12.259
+those of size one over φ squared. Two shells
+of one hundred and twenty each.
+
+102
+00:07:13.509 --> 00:07:16.949
+With the plain ruler the determinant is not
+one, but six hundred
+
+103
+00:07:16.949 --> 00:07:20.155
+and twenty five. The prime five leaves its
+fingerprint.
+
+104
+00:07:22.500 --> 00:07:25.886
+For E8 there is another famous formula. Take
+the cubes of the
+
+105
+00:07:25.886 --> 00:07:29.356
+divisors, add them, and multiply by two
+hundred and forty.
+
+106
+00:07:30.606 --> 00:07:33.844
+For the icosians with the plain ruler, one of
+the papers finds
+
+107
+00:07:33.844 --> 00:07:36.926
+a mixture. It combines the series of E8, the
+same series at
+
+108
+00:07:36.926 --> 00:07:39.527
+five times the speed, and a small correction.
+
+109
+00:07:40.777 --> 00:07:43.632
+The correction cancels a term that should not
+be there, and the
+
+110
+00:07:43.632 --> 00:07:46.465
+first shell comes out with one hundred and
+twenty points.
+
+111
+00:07:48.800 --> 00:07:52.088
+What about the golden octonions of the last
+film? An octonion
+
+112
+00:07:52.088 --> 00:07:55.249
+there is a pair of icosians, and the two sizes
+add up.
+
+113
+00:07:56.499 --> 00:07:59.749
+So their theta series is simply the square of
+this one.
+
+114
+00:08:02.100 --> 00:08:04.473
+The theorems of Jacobi and Hurwitz, the single
+
+115
+00:08:04.473 --> 00:08:07.096
+generators and the link with E8 are classical.
+
+116
+00:08:08.346 --> 00:08:10.653
+The papers give the golden formula with its
+
+117
+00:08:10.653 --> 00:08:13.104
+proof, and the exact tables that test it.
+
+118
+00:08:14.354 --> 00:08:16.445
+Finer counts, with weights that depend on the
+
+119
+00:08:16.445 --> 00:08:19.019
+direction, and other number fields are still
+open.
+
+120
+00:08:21.367 --> 00:08:24.293
+One hundred and twenty corners of a solid in
+four dimensions,
+
+121
+00:08:24.293 --> 00:08:27.218
+and the same number in front of every count.
+Here geometry is
+
+122
+00:08:27.218 --> 00:08:29.387
+the first term of an arithmetic formula.
+
+123
+00:08:30.637 --> 00:08:33.962
+In the next film we take a lattice, cut it
+along an irrational
+
+124
+00:08:33.962 --> 00:08:37.591
+direction, and look at its shadow. We will
+find a quasicrystal.

@@ -1,0 +1,140 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.006
+Write the number seven as a sum of four
+squares. If we count all the
+
+2
+00:00:04.006 --> 00:00:07.299
+signs and all the orders, there are exactly
+sixty four ways.
+
+3
+00:00:07.649 --> 00:00:11.345
+For eleven there are ninety six ways, and for
+thirteen one hundred and
+
+4
+00:00:11.345 --> 00:00:14.924
+twelve. Divide by eight, and you always find
+the prime plus one.
+
+5
+00:00:16.233 --> 00:00:19.484
+Hurwitz improved the picture by adding the
+quaternions with
+
+6
+00:00:19.484 --> 00:00:22.550
+four half integers. Now there are twenty four
+units.
+
+7
+00:00:22.900 --> 00:00:26.115
+For an odd number, the count is twenty four
+times the sum of the
+
+8
+00:00:26.115 --> 00:00:29.179
+divisors. At the prime two, the exception is
+still there.
+
+9
+00:00:30.467 --> 00:00:34.502
+Why should it be true? Look at the icosians,
+quaternions with golden
+
+10
+00:00:34.502 --> 00:00:38.597
+coordinates. Each icosian generates the set of
+all its multiples. Two
+
+11
+00:00:38.597 --> 00:00:42.476
+icosians give the same set exactly when they
+differ by a unit.
+
+12
+00:00:42.826 --> 00:00:45.646
+So we can count these sets instead, and
+remember that each
+
+13
+00:00:45.646 --> 00:00:48.180
+of them is counted one hundred and twenty
+times.
+
+14
+00:00:48.530 --> 00:00:52.687
+In many rings some of these sets do not come
+from a single number. For the
+
+15
+00:00:52.687 --> 00:00:56.369
+icosians this never happens, every such set
+has one generator.
+
+16
+00:00:57.667 --> 00:01:01.271
+And the sets of a given prime size are easy to
+count. They correspond to
+
+17
+00:01:01.271 --> 00:01:04.674
+the points of a projective line, the number of
+classes plus one.
+
+18
+00:01:05.024 --> 00:01:07.590
+This is where the prime plus one comes from,
+for
+
+19
+00:01:07.590 --> 00:01:09.715
+four squares and for icosians alike.
+
+20
+00:01:11.000 --> 00:01:14.883
+Here is the line over the clock with five
+hours. It has the five slopes
+
+21
+00:01:14.883 --> 00:01:18.637
+from zero to four, and one more point for the
+vertical direction.
+
+22
+00:01:18.987 --> 00:01:22.409
+So there are six points, and for a prime with
+eleven classes
+
+23
+00:01:22.409 --> 00:01:25.859
+there are twelve. The extra one is the point
+at infinity.
+
+24
+00:01:27.167 --> 00:01:30.002
+Why is there no exception this time? With
+ordinary
+
+25
+00:01:30.002 --> 00:01:32.867
+quaternions, something breaks at the prime
+two.
+
+26
+00:01:33.217 --> 00:01:36.679
+The golden quaternions are healthy at every
+prime. The paper reads it
+
+27
+00:01:36.679 --> 00:01:39.891
+in one number, the determinant of the table of
+the pairings.
+
+28
+00:01:40.241 --> 00:01:45.100
+That determinant is a power of φ, so it is a
+unit, and no prime can divide it.

@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.360
+Here are the 240 roots of E8, seen from four
+perpendicular
+
+2
+00:00:04.360 --> 00:00:07.487
+planes. Each time they collapse into a star.
+
+3
+00:00:07.837 --> 00:00:10.750
+Follow one root. In the first star it falls in
+the centre,
+
+4
+00:00:10.750 --> 00:00:13.210
+and in the other three it sits at a crossing.
+
+5
+00:00:13.560 --> 00:00:16.119
+Try a different root. Again it is in the
+centre
+
+6
+00:00:16.119 --> 00:00:18.280
+once, and three times at a crossing.
+
+7
+00:00:19.567 --> 00:00:22.152
+Let's turn this into a word game. The centre
+and
+
+8
+00:00:22.152 --> 00:00:24.238
+the six points get the letter zero.
+
+9
+00:00:24.588 --> 00:00:28.014
+The six crossings form two triangles. One
+triangle gets the
+
+10
+00:00:28.014 --> 00:00:30.885
+letter one, and the other gets the letter two.
+
+11
+00:00:31.235 --> 00:00:33.525
+Now read the four stars in order, and every
+
+12
+00:00:33.525 --> 00:00:35.696
+root spells a word with four letters.
+
+13
+00:00:37.000 --> 00:00:40.197
+With three letters there are 81 possible
+words. How
+
+14
+00:00:40.197 --> 00:00:42.968
+many of them do the roots use? Only nine.
+
+15
+00:00:43.318 --> 00:00:45.647
+Cover any two letters of such a word. The
+other
+
+16
+00:00:45.647 --> 00:00:47.532
+two are enough to find them again.
+
+17
+00:00:47.882 --> 00:00:50.821
+Or suppose that one letter is wrong. This word
+is
+
+18
+00:00:50.821 --> 00:00:53.121
+not on the list. Can you repair it?
+
+19
+00:00:53.471 --> 00:00:56.056
+Only one word on the list is a single letter
+
+20
+00:00:56.056 --> 00:00:58.372
+away. So that must be the right one.
+
+21
+00:00:58.722 --> 00:01:01.902
+In fact, each of the 81 words is on the list,
+or
+
+22
+00:01:01.902 --> 00:01:04.685
+one step from exactly one word that is.
+
+23
+00:01:05.035 --> 00:01:07.619
+This is the tetracode, a classical spelling
+
+24
+00:01:07.619 --> 00:01:10.402
+checker. Here, the four stars spell it out.
+
+25
+00:01:11.700 --> 00:01:15.276
+The words also explain the numbers. 24 roots
+spell four
+
+26
+00:01:15.276 --> 00:01:18.271
+zeros, the idempotents and their opposites.
+
+27
+00:01:18.621 --> 00:01:21.932
+Each of the other eight words is spelled by 27
+roots.
+
+28
+00:01:23.233 --> 00:01:26.558
+A recent draft paper shows how one
+multiplication picks these four
+
+29
+00:01:26.558 --> 00:01:29.579
+stars, and together they speak a language of
+nine words.

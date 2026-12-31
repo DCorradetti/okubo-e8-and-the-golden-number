@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.890
+Here is a lock with four dials. Each dial
+selects one
+
+2
+00:00:03.890 --> 00:00:07.288
+corner out of three, so there are 81
+combinations.
+
+3
+00:00:07.638 --> 00:00:11.607
+It comes from the E8 lattice, in eight
+dimensions. Every combination is a
+
+4
+00:00:11.607 --> 00:00:15.613
+symmetry of the lattice. But how many also
+respect its multiplication?
+
+5
+00:00:15.963 --> 00:00:19.718
+Only nine. Just these nine combinations open
+the lock.
+
+6
+00:00:21.033 --> 00:00:23.582
+Is there a pattern? Number the corners of each
+
+7
+00:00:23.582 --> 00:00:26.386
+triangle zero, one and two, and read the
+dials.
+
+8
+00:00:26.736 --> 00:00:29.576
+The first two are completely free. Call their
+values
+
+9
+00:00:29.576 --> 00:00:32.014
+x and y. Every pair appears exactly once.
+
+10
+00:00:32.364 --> 00:00:35.667
+But then the third must be y minus x, and the
+fourth
+
+11
+00:00:35.667 --> 00:00:38.407
+must be x plus y, counting modulo three.
+
+12
+00:00:38.757 --> 00:00:41.261
+Set the first two dials to one and two, and
+the
+
+13
+00:00:41.261 --> 00:00:43.432
+others are forced to be one and zero.
+
+14
+00:00:44.733 --> 00:00:47.941
+Two numbers, x and y, are the coordinates of a
+point. So
+
+15
+00:00:47.941 --> 00:00:50.661
+let's place the nine combinations on a grid.
+
+16
+00:00:51.967 --> 00:00:55.228
+The grid also shows how these symmetries act
+on each other.
+
+17
+00:00:55.578 --> 00:00:58.514
+Choose one point. Its symmetry is a half turn
+of the plane
+
+18
+00:00:58.514 --> 00:01:01.396
+around it, which exchanges the other points in
+pairs.
+
+19
+00:01:01.746 --> 00:01:04.207
+Follow it with a half turn around a different
+
+20
+00:01:04.207 --> 00:01:06.813
+point. Together, the two turns make a slide.
+
+21
+00:01:07.163 --> 00:01:10.288
+After three slides, everything is back where
+it began.
+
+22
+00:01:11.600 --> 00:01:15.901
+How do we know that there are no others? The
+infinite lattice has a small
+
+23
+00:01:15.901 --> 00:01:20.284
+shadow, with only 256 elements, so a computer
+can search it completely.
+
+24
+00:01:20.634 --> 00:01:24.396
+It finds 216 symmetries of the Okubo product.
+
+25
+00:01:24.746 --> 00:01:28.950
+Exactly nine of them are involutions. They are
+the nine points of our grid.
+
+26
+00:01:30.267 --> 00:01:32.623
+A multiplication in eight dimensions hides a
+
+27
+00:01:32.623 --> 00:01:34.858
+picture that you can draw on a napkin.

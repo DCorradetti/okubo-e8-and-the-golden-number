@@ -1,0 +1,160 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.251
+Prepare an atom in the same way, again and
+again, and measure it.
+
+2
+00:00:04.251 --> 00:00:07.510
+The answers still jump around. That is quantum
+noise.
+
+3
+00:00:08.800 --> 00:00:11.915
+Here is a simulated measurement, on atoms all
+in the
+
+4
+00:00:11.915 --> 00:00:14.930
+same state. Every reading is two, or minus
+one.
+
+5
+00:00:15.280 --> 00:00:18.310
+Two comes up two times out of three, so the
+average is one.
+
+6
+00:00:18.310 --> 00:00:20.974
+The typical distance from it is the
+uncertainty.
+
+7
+00:00:21.324 --> 00:00:24.465
+Now square the readings: four, four, and one.
+The average
+
+8
+00:00:24.465 --> 00:00:27.145
+square is three. That's our measure of noise.
+
+9
+00:00:28.433 --> 00:00:32.555
+The average squared, plus the uncertainty
+squared, gives exactly that three.
+
+10
+00:00:32.905 --> 00:00:37.255
+This holds for any list of numbers. But it
+looks just like Pythagoras.
+
+11
+00:00:37.605 --> 00:00:39.962
+So is there a real arrow, whose shadow is the
+
+12
+00:00:39.962 --> 00:00:42.520
+average, and whose height is the uncertainty?
+
+13
+00:00:43.833 --> 00:00:46.642
+And eight dimensions have a rare gift. You can
+multiply
+
+14
+00:00:46.642 --> 00:00:49.242
+two arrows, so that their lengths multiply
+too.
+
+15
+00:00:49.592 --> 00:00:52.952
+Complex numbers do this in the plane. A
+classical theorem
+
+16
+00:00:52.952 --> 00:00:56.040
+allows only dimensions one, two, four, and
+eight.
+
+17
+00:00:56.390 --> 00:00:59.878
+Two levels need three dimensions, three levels
+need eight,
+
+18
+00:00:59.878 --> 00:01:02.964
+four levels need fifteen. Only three levels
+fit.
+
+19
+00:01:03.314 --> 00:01:06.159
+The product on these grids was found by the
+physicist
+
+20
+00:01:06.159 --> 00:01:08.453
+Susumu Okubo. We'll write it as a star.
+
+21
+00:01:09.767 --> 00:01:13.004
+Back to our example. The state and the
+measurement are unit
+
+22
+00:01:13.004 --> 00:01:16.058
+arrows, and the angle between them is sixty
+degrees.
+
+23
+00:01:16.408 --> 00:01:20.191
+Their product has length one again, and it
+stands at sixty degrees from both.
+
+24
+00:01:20.541 --> 00:01:25.258
+So we see a regular tetrahedron. This is no
+cartoon. These are the true angles.
+
+25
+00:01:25.608 --> 00:01:28.470
+Now add the product to the measurement, and
+turn, until
+
+26
+00:01:28.470 --> 00:01:31.064
+the longer arrow lies flat, next to the state.
+
+27
+00:01:31.414 --> 00:01:36.809
+Its shadow on the state is one, the average.
+Its height is √2, the uncertainty.
+
+28
+00:01:37.159 --> 00:01:40.869
+And its squared length is three: the noise
+that we found in the data.
+
+29
+00:01:42.167 --> 00:01:44.726
+The draft argues that this always works, for
+every
+
+30
+00:01:44.726 --> 00:01:47.588
+measurement, and every state that we know
+perfectly.
+
+31
+00:01:47.938 --> 00:01:50.598
+The noise is the squared length of one arrow:
+the
+
+32
+00:01:50.598 --> 00:01:53.241
+measurement, plus its product with the state.
+
+33
+00:01:54.533 --> 00:01:58.501
+But with three levels, you can find the whole
+cloud in the length of one arrow.

@@ -1,0 +1,450 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.431
+Seven points, seven lines, and a few arrows.
+This is the Fano plane.
+
+2
+00:00:06.475 --> 00:00:09.200
+It holds the whole multiplication table of the
+
+3
+00:00:09.200 --> 00:00:12.353
+octonions, a number system with eight
+dimensions.
+
+4
+00:00:13.397 --> 00:00:17.086
+But the octonions have a strange relative, the
+Okubo algebra.
+
+5
+00:00:17.086 --> 00:00:20.481
+Same dimension, same lengths, and yet no
+number one.
+
+6
+00:00:21.525 --> 00:00:24.699
+What is its picture? A recent draft paper
+suggests nine
+
+7
+00:00:24.699 --> 00:00:27.950
+points in a square, and the area of their
+triangles.
+
+8
+00:00:36.900 --> 00:00:39.520
+Write a number on each of the nine points,
+with
+
+9
+00:00:39.520 --> 00:00:41.610
+one rule: the total must be zero.
+
+10
+00:00:42.654 --> 00:00:47.369
+Nine numbers, one condition. Each pattern is a
+vector in eight dimensions.
+
+11
+00:00:48.412 --> 00:00:51.056
+We want to multiply two patterns and get a
+third,
+
+12
+00:00:51.056 --> 00:00:53.410
+so that lengths are multiplied as well.
+
+13
+00:00:56.267 --> 00:00:59.073
+To multiply, our points need some geometry.
+Let the
+
+14
+00:00:59.073 --> 00:01:01.689
+square wrap around, like an old video game.
+
+15
+00:01:02.732 --> 00:01:05.539
+Walk off the right edge, and you come back on
+the left.
+
+16
+00:01:05.539 --> 00:01:08.186
+Every straight line meets exactly three
+points.
+
+17
+00:01:09.230 --> 00:01:14.146
+There are four directions, with three parallel
+lines each. Twelve lines in all.
+
+18
+00:01:15.190 --> 00:01:17.968
+Three points in order make a triangle. Take
+
+19
+00:01:17.968 --> 00:01:20.674
+twice its area, with a sign, modulo 3.
+
+20
+00:01:21.718 --> 00:01:24.481
+Only three values are possible. Zero means
+that the
+
+21
+00:01:24.481 --> 00:01:27.223
+points are on one line, or that some coincide.
+
+22
+00:01:28.267 --> 00:01:32.718
+One and two are the true triangles, travelled
+in the two opposite directions.
+
+23
+00:01:35.567 --> 00:01:40.917
+Now the rule. Area zero counts plus one, area
+one minus one, area two nothing.
+
+24
+00:01:41.960 --> 00:01:45.209
+To find the product at a point, join it to
+every pair of points.
+
+25
+00:01:45.209 --> 00:01:48.048
+Multiply their numbers by the coefficient, and
+add.
+
+26
+00:01:49.091 --> 00:01:53.663
+Divide by three, and shift the result, so that
+the total is zero again.
+
+27
+00:01:54.707 --> 00:01:58.339
+The draft argues that this is exactly the
+Okubo product.
+
+28
+00:02:01.500 --> 00:02:04.193
+Let's try it by hand. Plus one here, minus one
+
+29
+00:02:04.193 --> 00:02:06.960
+there, and multiply this pattern by itself.
+
+30
+00:02:08.004 --> 00:02:11.742
+A third point on the same line gives four flat
+triangles. Plus
+
+31
+00:02:11.742 --> 00:02:14.887
+one, minus one, minus one, plus one. Total
+zero.
+
+32
+00:02:15.930 --> 00:02:19.373
+Now a point off the line. Two triangles are
+flat. The other
+
+33
+00:02:19.373 --> 00:02:22.249
+two are the same one, in opposite directions.
+
+34
+00:02:23.293 --> 00:02:27.258
+This time the total is three. Divide by three,
+and you get one.
+
+35
+00:02:28.302 --> 00:02:31.770
+So the answer is zero on the line, and one
+elsewhere. After the
+
+36
+00:02:31.770 --> 00:02:34.828
+shift, it is minus the line through our two
+points.
+
+37
+00:02:37.967 --> 00:02:41.802
+That division by three should worry you.
+Fractions could pile up.
+
+38
+00:02:42.846 --> 00:02:45.937
+But take the whole number patterns, and those
+with two thirds
+
+39
+00:02:45.937 --> 00:02:48.720
+on three points and minus one third on the
+others.
+
+40
+00:02:49.764 --> 00:02:55.860
+They form the famous E8 lattice. Its 240
+shortest vectors are called roots.
+
+41
+00:02:56.904 --> 00:03:01.035
+Multiply any two roots, and you land exactly
+on another root.
+
+42
+00:03:04.000 --> 00:03:07.009
+Why? One, minus one, zero. Modulo three, the
+
+43
+00:03:07.009 --> 00:03:09.857
+coefficient is just one plus the area.
+
+44
+00:03:10.901 --> 00:03:13.735
+And the area splits into three pieces around a
+centre.
+
+45
+00:03:13.735 --> 00:03:16.241
+Each piece forgets one of the three points.
+
+46
+00:03:17.285 --> 00:03:19.772
+Sum over the forgotten point, and you find the
+
+47
+00:03:19.772 --> 00:03:21.860
+total of a pattern, which is zero.
+
+48
+00:03:22.904 --> 00:03:25.640
+So whole number patterns give multiples of
+three.
+
+49
+00:03:25.640 --> 00:03:28.124
+The others need only a little more care.
+
+50
+00:03:31.067 --> 00:03:34.900
+Now take a line as a pattern, and square it.
+You get the same line again.
+
+51
+00:03:35.943 --> 00:03:38.705
+Such an element is called an idempotent. In
+this
+
+52
+00:03:38.705 --> 00:03:41.429
+lattice, they are exactly the twelve lines.
+
+53
+00:03:42.472 --> 00:03:45.858
+Multiply two parallel lines, and you get the
+third one.
+
+54
+00:03:46.902 --> 00:03:50.054
+Lines that meet are perpendicular, as vectors.
+The four
+
+55
+00:03:50.054 --> 00:03:53.629
+directions become four triangles, in
+perpendicular planes.
+
+56
+00:03:56.767 --> 00:03:59.559
+The product knows only areas. So any map that
+
+57
+00:03:59.559 --> 00:04:02.166
+preserves areas preserves the product.
+
+58
+00:04:03.210 --> 00:04:07.757
+Count them. The first point has nine places to
+go, and the second has eight.
+
+59
+00:04:08.800 --> 00:04:11.801
+The third must keep the area, and that leaves
+
+60
+00:04:11.801 --> 00:04:14.919
+three. Nine times eight times three is 216.
+
+61
+00:04:15.963 --> 00:04:19.189
+The draft argues that there are no others.
+Maps that
+
+62
+00:04:19.189 --> 00:04:22.231
+reverse the area simply swap the two factors.
+
+63
+00:04:25.367 --> 00:04:29.367
+Were those three coefficients my own choice?
+Could other numbers work?
+
+64
+00:04:30.411 --> 00:04:33.574
+Ask only for the same symmetries. They leave
+three free
+
+65
+00:04:33.574 --> 00:04:36.986
+numbers: equal points, aligned points, and
+orientation.
+
+66
+00:04:38.030 --> 00:04:41.198
+Now ask that lengths are multiplied, and
+measure the error
+
+67
+00:04:41.198 --> 00:04:44.179
+for every choice. It vanishes in four places
+only.
+
+68
+00:04:45.223 --> 00:04:48.226
+Those four are the same product, up to a sign
+and the
+
+69
+00:04:48.226 --> 00:04:50.856
+order of the factors. The rule was forced.
+
+70
+00:04:54.000 --> 00:04:56.813
+Now erase the nine points, and keep only the
+lattice
+
+71
+00:04:56.813 --> 00:04:59.119
+and the product. Can we get them back?
+
+72
+00:05:00.163 --> 00:05:03.197
+Whole numbers give a hint. A number and its
+cube
+
+73
+00:05:03.197 --> 00:05:06.103
+always leave the same remainder, modulo 3.
+
+74
+00:05:07.146 --> 00:05:10.687
+Here, the cube of a vector is its scalar
+product with its own
+
+75
+00:05:10.687 --> 00:05:13.665
+square. Colour each root by its cube, modulo
+3.
+
+76
+00:05:14.709 --> 00:05:17.977
+From the right direction, the colours fall
+into layers. So one
+
+77
+00:05:17.977 --> 00:05:21.231
+vector describes them all, up to three times
+the lattice.
+
+78
+00:05:24.067 --> 00:05:27.359
+The possible choices form a class. In a flat
+toy version,
+
+79
+00:05:27.359 --> 00:05:30.382
+it is a copy of the lattice, three times
+larger.
+
+80
+00:05:31.426 --> 00:05:35.772
+How many members are closest to the centre?
+Sometimes one. Sometimes three.
+
+81
+00:05:36.815 --> 00:05:39.784
+In E8 there can be one, three, or nine. This
+was
+
+82
+00:05:39.784 --> 00:05:42.570
+already known, from the work of Martinet.
+
+83
+00:05:43.614 --> 00:05:46.846
+So which class does our product select? One
+with nine
+
+84
+00:05:46.846 --> 00:05:50.084
+closest vectors, all equally far from each
+other.
+
+85
+00:05:51.128 --> 00:05:53.752
+Turn them slowly, and here is our square. The
+nine
+
+86
+00:05:53.752 --> 00:05:56.153
+points were inside the product all along.
+
+87
+00:05:57.197 --> 00:05:59.694
+Such groups of nine were known. What the draft
+
+88
+00:05:59.694 --> 00:06:02.007
+adds is which one the product selects.
+
+89
+00:06:05.367 --> 00:06:09.082
+How sure are we? The lattice, the Okubo
+algebra and the classes are
+
+90
+00:06:09.082 --> 00:06:13.436
+classical. Elduque found the same three
+coefficients in a related algebra.
+
+91
+00:06:14.480 --> 00:06:17.090
+The products, the symmetries and the classes
+were
+
+92
+00:06:17.090 --> 00:06:19.524
+checked by computer, in exact arithmetic.
+
+93
+00:06:20.568 --> 00:06:22.955
+The proofs are in the draft. What is still
+open
+
+94
+00:06:22.955 --> 00:06:25.084
+is a deeper reason for the area rule.
+
+95
+00:06:28.233 --> 00:06:31.747
+The octonions have their seven points. The
+Okubo algebra has nine,
+
+96
+00:06:31.747 --> 00:06:34.925
+where lines are idempotents, and areas are the
+product.

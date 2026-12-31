@@ -1,0 +1,458 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.604
+Three people share one quantum state. Each
+measures
+
+2
+00:00:03.604 --> 00:00:06.239
+their own part, along directions they choose.
+
+3
+00:00:07.432 --> 00:00:09.807
+The first two results look completely random.
+
+4
+00:00:09.807 --> 00:00:12.221
+Every pair of outcomes is equally likely.
+
+5
+00:00:13.414 --> 00:00:17.990
+And yet, taken together, those two results fix
+the state of the third part.
+
+6
+00:00:19.184 --> 00:00:22.207
+This can happen only in dimension one, two,
+four or
+
+7
+00:00:22.207 --> 00:00:25.422
+eight. And the rule behind it is a
+multiplication.
+
+8
+00:00:26.615 --> 00:00:30.153
+A recent draft paper reads such algebras
+inside a vacuum. At
+
+9
+00:00:30.153 --> 00:00:33.293
+the end I'll say what is solid, and what is
+open.
+
+10
+00:00:42.133 --> 00:00:46.781
+Take a small case. Each part is an arrow in a
+plane, that is, an angle.
+
+11
+00:00:47.975 --> 00:00:50.829
+The shared state is a sum of four terms. In
+each,
+
+12
+00:00:50.829 --> 00:00:53.118
+the three arrows point right or up.
+
+13
+00:00:54.311 --> 00:00:57.459
+Let the first two people look along right and
+up. Each of the
+
+14
+00:00:57.459 --> 00:01:00.289
+four pairs of results appears in exactly one
+term.
+
+15
+00:01:01.482 --> 00:01:04.434
+So each pair has probability one quarter. And
+the one
+
+16
+00:01:04.434 --> 00:01:06.967
+term that survives fixes the third arrow.
+
+17
+00:01:09.833 --> 00:01:12.725
+Is that an accident of those directions? Let
+the first
+
+18
+00:01:12.725 --> 00:01:15.170
+two people tilt their axes, by any angle.
+
+19
+00:01:16.364 --> 00:01:19.075
+The four probabilities stay at one quarter.
+
+20
+00:01:20.269 --> 00:01:24.692
+This is delicate. Flip a single sign in the
+state, and the balance is lost.
+
+21
+00:01:25.886 --> 00:01:28.216
+With the right signs, the angle of the third
+
+22
+00:01:28.216 --> 00:01:30.584
+arrow is minus the sum of the other two.
+
+23
+00:01:31.777 --> 00:01:34.331
+Adding angles is what multiplying complex
+numbers
+
+24
+00:01:34.331 --> 00:01:36.875
+does. The state was hiding a multiplication.
+
+25
+00:01:39.733 --> 00:01:43.046
+In general, if the first two results are x and
+y, the third
+
+26
+00:01:43.046 --> 00:01:46.104
+part is left in the state x ∗ y, for some
+product.
+
+27
+00:01:47.297 --> 00:01:50.767
+The probability of the pair is the squared
+length of that product.
+
+28
+00:01:51.961 --> 00:01:56.141
+So all pairs are equally likely exactly when
+the lengths multiply too.
+
+29
+00:01:57.334 --> 00:02:02.186
+An old rule of algebra, the composition law,
+becomes a rule about measurements.
+
+30
+00:02:05.033 --> 00:02:08.681
+Could it work in three dimensions, with the
+cross product? No. Two
+
+31
+00:02:08.681 --> 00:02:11.860
+parallel arrows give zero, so that pair never
+occurs.
+
+32
+00:02:13.054 --> 00:02:15.467
+A classical theorem of Hurwitz leaves only the
+
+33
+00:02:15.467 --> 00:02:17.606
+dimensions one, two, four and eight.
+
+34
+00:02:20.467 --> 00:02:23.825
+Eight is the richest case. It contains the
+octonions,
+
+35
+00:02:23.825 --> 00:02:26.610
+numbers with seven imaginary directions.
+
+36
+00:02:27.804 --> 00:02:31.034
+They have a unit, which plays the role of one.
+A cousin studied
+
+37
+00:02:31.034 --> 00:02:33.950
+by Okubo obeys the same law, but has no unit
+at all.
+
+38
+00:02:35.144 --> 00:02:38.753
+In a suitable form, both treat the three parts
+equally. This
+
+39
+00:02:38.753 --> 00:02:42.491
+symmetry, special to eight dimensions, is
+called triality.
+
+40
+00:02:43.685 --> 00:02:46.575
+Here are the sixty-four outcomes for the Okubo
+state, in
+
+41
+00:02:46.575 --> 00:02:49.097
+random directions. Every square is the same.
+
+42
+00:02:52.033 --> 00:02:54.401
+Where would such a state come from? The draft
+
+43
+00:02:54.401 --> 00:02:56.966
+proposes a vacuum, a state of lowest energy.
+
+44
+00:02:58.159 --> 00:03:01.479
+Take a layer of eight Majorana modes, each
+half of an ordinary
+
+45
+00:03:01.479 --> 00:03:04.621
+fermion mode. It has eight even states, and
+eight odd.
+
+46
+00:03:05.815 --> 00:03:09.194
+So each half holds an arrow in eight
+dimensions. Now stack
+
+47
+00:03:09.194 --> 00:03:12.299
+three layers, and let triality tie them
+together.
+
+48
+00:03:13.493 --> 00:03:16.591
+Here are the energy levels. At the bottom
+there are only
+
+49
+00:03:16.591 --> 00:03:19.442
+two states, separated from the others by a
+gap.
+
+50
+00:03:20.635 --> 00:03:23.893
+Read as a table of numbers, each is the
+product itself:
+
+51
+00:03:23.893 --> 00:03:27.460
+octonions or Okubo, depending on the triality
+we put in.
+
+52
+00:03:30.400 --> 00:03:32.823
+With two layers, the lowest state is simply
+the
+
+53
+00:03:32.823 --> 00:03:34.980
+norm, the rule that measures lengths.
+
+54
+00:03:36.173 --> 00:03:40.230
+With one layer, the vacuum must be an arrow
+that the symmetries never move.
+
+55
+00:03:41.423 --> 00:03:46.461
+For the octonions there is one. Everything
+else turns, and the unit stays still.
+
+56
+00:03:47.654 --> 00:03:52.412
+For Okubo, nothing stays still. A single layer
+has no symmetric vacuum.
+
+57
+00:03:53.605 --> 00:03:57.277
+Unit, norm, product: the algebra appears in
+one, two
+
+58
+00:03:57.277 --> 00:04:00.705
+and three layers. Okubo lacks only the first.
+
+59
+00:04:03.667 --> 00:04:07.258
+Now spread each layer into a plane. It becomes
+a topological
+
+60
+00:04:07.258 --> 00:04:10.560
+phase, with three particles that triality
+permutes.
+
+61
+00:04:11.753 --> 00:04:14.180
+From here on, the draft relies on three
+standard
+
+62
+00:04:14.180 --> 00:04:16.301
+assumptions, which it does not prove.
+
+63
+00:04:17.494 --> 00:04:20.756
+A stack of layers is then described by a
+switch, which says if
+
+64
+00:04:20.756 --> 00:04:23.636
+it has particles, and a dial with three
+positions.
+
+65
+00:04:24.830 --> 00:04:28.216
+An octonion layer flips the switch and turns
+the dial forward. An
+
+66
+00:04:28.216 --> 00:04:31.227
+Okubo layer flips the switch and turns the
+dial back.
+
+67
+00:04:34.167 --> 00:04:36.845
+So let us stack octonion layers. One layer:
+the
+
+68
+00:04:36.845 --> 00:04:39.203
+switch is on, and the dial is at one.
+
+69
+00:04:40.397 --> 00:04:45.314
+Two layers: off, and two. Three layers: on
+again, and the dial is back at zero.
+
+70
+00:04:46.508 --> 00:04:48.776
+At six we are back at the start, if we ignore
+
+71
+00:04:48.776 --> 00:04:51.546
+background layers where the symmetry does
+nothing.
+
+72
+00:04:52.740 --> 00:04:57.680
+Six phases, generated by one octonion layer.
+This is the sixfold way.
+
+73
+00:04:58.873 --> 00:05:02.395
+Look at the fifth: switch on, and dial one
+step back from
+
+74
+00:05:02.395 --> 00:05:05.735
+zero. That is Okubo, the inverse of the
+octonions.
+
+75
+00:05:08.700 --> 00:05:11.798
+A mirror runs the circle backwards. It
+exchanges one with
+
+76
+00:05:11.798 --> 00:05:14.494
+five, and leaves only two positions in place.
+
+77
+00:05:15.687 --> 00:05:18.840
+One is the empty phase. The other is number
+three, three
+
+78
+00:05:18.840 --> 00:05:21.906
+layers of either kind, with no algebra of its
+own.
+
+79
+00:05:23.099 --> 00:05:27.438
+This has a price. If its edge flows only one
+way, the central charge, a
+
+80
+00:05:27.438 --> 00:05:31.478
+count of its channels, must grow from four to
+at least twelve.
+
+81
+00:05:34.433 --> 00:05:37.021
+Finally, fill half of a plane with the
+octonion
+
+82
+00:05:37.021 --> 00:05:39.308
+phase, and the other half with Okubo.
+
+83
+00:05:40.501 --> 00:05:43.406
+Both sides have the same particles and the
+same
+
+84
+00:05:43.406 --> 00:05:46.190
+symmetry, so a quiet wall seems possible.
+
+85
+00:05:47.383 --> 00:05:49.935
+But a quiet, symmetric wall would make the two
+phases
+
+86
+00:05:49.935 --> 00:05:52.545
+equivalent, and on the circle they are
+different.
+
+87
+00:05:53.738 --> 00:05:56.841
+So either triality is broken along the wall,
+or the
+
+88
+00:05:56.841 --> 00:05:59.889
+wall carries waves that cost almost no energy.
+
+89
+00:06:02.833 --> 00:06:05.355
+How sure are we? The four dimensions, the two
+
+90
+00:06:05.355 --> 00:06:07.623
+algebras and triality are classical.
+
+91
+00:06:08.816 --> 00:06:11.421
+The model with three layers was checked by
+computer,
+
+92
+00:06:11.421 --> 00:06:14.276
+including the gap and the product inside the
+vacuum.
+
+93
+00:06:15.469 --> 00:06:18.445
+The circle and the wall rest on the three
+assumptions, and
+
+94
+00:06:18.445 --> 00:06:21.157
+no real material with these properties is
+known.
+
+95
+00:06:24.100 --> 00:06:27.564
+We usually ask how many such algebras exist.
+The draft asks
+
+96
+00:06:27.564 --> 00:06:30.515
+what they do, and answers that they are vacua.
+
+97
+00:06:31.708 --> 00:06:35.159
+Two results that look random, and a third that
+knows them both.

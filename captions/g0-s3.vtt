@@ -1,0 +1,108 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.121
+Eleven is a prime number. But what happens if
+we accept the golden
+
+2
+00:00:04.121 --> 00:00:07.722
+ratio as a number? We call it φ, and its
+square is φ plus one.
+
+3
+00:00:08.072 --> 00:00:12.350
+The golden integers are all the numbers a plus
+b times φ, where a and b are
+
+4
+00:00:12.350 --> 00:00:16.314
+ordinary integers. Add them or multiply them,
+and you stay inside.
+
+5
+00:00:16.664 --> 00:00:20.281
+On the line they look hopeless. Between any
+two points, however
+
+6
+00:00:20.281 --> 00:00:23.294
+close, there are infinitely many golden
+integers.
+
+7
+00:00:24.600 --> 00:00:28.988
+The cure is to look at each number twice.
+Replace φ by its twin, minus one
+
+8
+00:00:28.988 --> 00:00:33.043
+over φ, and every golden integer gets a second
+value, its shadow.
+
+9
+00:00:33.393 --> 00:00:36.751
+Use the number and its shadow as two
+coordinates. The dust on
+
+10
+00:00:36.751 --> 00:00:39.593
+the line opens up into a perfectly regular
+grid.
+
+11
+00:00:40.900 --> 00:00:43.613
+Do these numbers still deserve the name of
+integers?
+
+12
+00:00:43.613 --> 00:00:46.057
+One good test is division with a remainder.
+
+13
+00:00:46.407 --> 00:00:50.043
+The size of a golden integer is the number
+times its shadow, without the
+
+14
+00:00:50.043 --> 00:00:53.476
+sign. And we can always divide so that the
+remainder is smaller.
+
+15
+00:00:53.826 --> 00:00:57.950
+So numbers factor into primes in only one way,
+just as at school. Two
+
+16
+00:00:57.950 --> 00:01:01.797
+stays prime, five becomes a square, and eleven
+splits in two.
+
+17
+00:01:02.147 --> 00:01:05.662
+The units are no longer two. Every power of φ
+is a unit,
+
+18
+00:01:05.662 --> 00:01:08.560
+because φ times φ minus one is exactly one.
+
+19
+00:01:09.867 --> 00:01:13.769
+Here is the splitting of eleven. Multiply
+three plus φ by four minus φ,
+
+20
+00:01:13.769 --> 00:01:17.431
+use the rule for the square of φ, and exactly
+eleven comes out.
+
+21
+00:01:17.781 --> 00:01:20.570
+And five is the square of twice φ minus one.
+That
+
+22
+00:01:20.570 --> 00:01:23.388
+number is nothing but the square root of five.

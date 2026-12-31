@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.020
+Here is the E8 lattice, in eight dimensions.
+Its
+
+2
+00:00:04.020 --> 00:00:07.006
+240 shortest vectors are called roots.
+
+3
+00:00:07.356 --> 00:00:11.011
+There is a way to multiply them, the Okubo
+product. Multiply
+
+4
+00:00:11.011 --> 00:00:14.379
+any two roots, and you land exactly on another
+root.
+
+5
+00:00:15.667 --> 00:00:19.764
+The product can be built from nine points in a
+square. But now erase the
+
+6
+00:00:19.764 --> 00:00:24.061
+points, and keep only the lattice and the
+product. Can we get them back?
+
+7
+00:00:24.411 --> 00:00:27.317
+Whole numbers give a hint. A number and its
+cube
+
+8
+00:00:27.317 --> 00:00:30.301
+always leave the same remainder, modulo three.
+
+9
+00:00:30.651 --> 00:00:34.066
+Here, the cube of a vector is its scalar
+product with its own
+
+10
+00:00:34.066 --> 00:00:37.120
+square. Colour each root by its cube, modulo
+three.
+
+11
+00:00:37.470 --> 00:00:40.738
+From the right direction, the colours fall
+into layers. So one
+
+12
+00:00:40.738 --> 00:00:43.942
+vector describes them all, up to three times
+the lattice.
+
+13
+00:00:45.233 --> 00:00:48.526
+The possible choices form a class. In a flat
+toy version,
+
+14
+00:00:48.526 --> 00:00:51.499
+it is a copy of the lattice, three times
+larger.
+
+15
+00:00:51.849 --> 00:00:56.144
+How many members are closest to the centre?
+Sometimes one. Sometimes three.
+
+16
+00:00:56.494 --> 00:00:59.463
+In E8 there can be one, three, or nine. This
+was
+
+17
+00:00:59.463 --> 00:01:02.199
+already known, from the work of Martinet.
+
+18
+00:01:02.549 --> 00:01:05.781
+So which class does our product select? One
+with nine
+
+19
+00:01:05.781 --> 00:01:08.969
+closest vectors, all equally far from each
+other.
+
+20
+00:01:09.319 --> 00:01:11.943
+Turn them slowly, and here is our square. The
+nine
+
+21
+00:01:11.943 --> 00:01:14.295
+points were inside the product all along.
+
+22
+00:01:14.645 --> 00:01:17.142
+Such groups of nine were known. What the draft
+
+23
+00:01:17.142 --> 00:01:19.405
+adds is which one the product selects.

@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.120
+Write a number on each of the nine points,
+with
+
+2
+00:00:03.120 --> 00:00:05.160
+one rule: the total must be zero.
+
+3
+00:00:05.510 --> 00:00:10.175
+Nine numbers, one condition. Each pattern is a
+vector in eight dimensions.
+
+4
+00:00:10.525 --> 00:00:14.136
+How can we multiply two patterns and get a
+third, so that lengths are
+
+5
+00:00:14.136 --> 00:00:17.895
+multiplied as well? A recent draft paper uses
+the area of triangles.
+
+6
+00:00:19.200 --> 00:00:22.006
+To multiply, our points need some geometry.
+Let the
+
+7
+00:00:22.006 --> 00:00:24.572
+square wrap around, like an old video game.
+
+8
+00:00:24.922 --> 00:00:27.728
+Walk off the right edge, and you come back on
+the left.
+
+9
+00:00:27.728 --> 00:00:30.326
+Every straight line meets exactly three
+points.
+
+10
+00:00:30.676 --> 00:00:33.693
+Three points in order make a triangle. Take
+twice
+
+11
+00:00:33.693 --> 00:00:36.110
+its area, with a sign, modulo three.
+
+12
+00:00:36.460 --> 00:00:39.223
+Only three values are possible. Zero means
+that the
+
+13
+00:00:39.223 --> 00:00:41.916
+points are on one line, or that some coincide.
+
+14
+00:00:42.266 --> 00:00:46.666
+One and two are the true triangles, travelled
+in the two opposite directions.
+
+15
+00:00:47.967 --> 00:00:53.267
+Now the rule. Area zero counts plus one, area
+one minus one, area two nothing.
+
+16
+00:00:53.617 --> 00:00:56.865
+To find the product at a point, join it to
+every pair of points.
+
+17
+00:00:56.865 --> 00:00:59.654
+Multiply their numbers by the coefficient, and
+add.
+
+18
+00:01:00.004 --> 00:01:04.525
+Divide by three, and shift the result, so that
+the total is zero again.
+
+19
+00:01:04.875 --> 00:01:08.458
+The draft argues that this is exactly the
+Okubo product.
+
+20
+00:01:09.767 --> 00:01:13.550
+Now take a line as a pattern, and square it.
+You get the same line again.
+
+21
+00:01:13.900 --> 00:01:16.661
+Such an element is called an idempotent. In
+this
+
+22
+00:01:16.661 --> 00:01:19.335
+lattice, they are exactly the twelve lines.
+
+23
+00:01:19.685 --> 00:01:23.021
+Multiply two parallel lines, and you get the
+third one.
+
+24
+00:01:23.371 --> 00:01:26.523
+Lines that meet are perpendicular, as vectors.
+The four
+
+25
+00:01:26.523 --> 00:01:30.048
+directions become four triangles, in
+perpendicular planes.
+
+26
+00:01:31.333 --> 00:01:35.568
+So here lines are equal to their own square,
+and areas are the product.

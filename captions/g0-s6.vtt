@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.006
+Write the number seven as a sum of four
+squares. If we count all the
+
+2
+00:00:04.006 --> 00:00:07.299
+signs and all the orders, there are exactly
+sixty four ways.
+
+3
+00:00:07.649 --> 00:00:11.345
+For eleven there are ninety six ways, and for
+thirteen one hundred and
+
+4
+00:00:11.345 --> 00:00:14.924
+twelve. Divide by eight, and you always find
+the prime plus one.
+
+5
+00:00:15.274 --> 00:00:18.772
+Behind this pattern there are quaternions.
+Today we look for the same
+
+6
+00:00:18.772 --> 00:00:21.962
+pattern in the golden world, where it becomes
+even simpler.
+
+7
+00:00:23.267 --> 00:00:26.955
+In eighteen thirty four Jacobi proved the rule
+for four squares. Add
+
+8
+00:00:26.955 --> 00:00:30.084
+all the divisors of the number, and multiply
+by eight.
+
+9
+00:00:30.434 --> 00:00:32.762
+There is one exception. The divisors that are
+
+10
+00:00:32.762 --> 00:00:34.773
+multiples of four must be left out.
+
+11
+00:00:35.123 --> 00:00:38.809
+Why eight? A sum of four squares is the size
+of a quaternion with
+
+12
+00:00:38.809 --> 00:00:42.355
+whole coordinates, and exactly eight of them
+have size one.
+
+13
+00:00:43.667 --> 00:00:47.123
+Take the icosians, quaternions with golden
+coordinates, and one
+
+14
+00:00:47.123 --> 00:00:50.743
+hundred and twenty units. The size of an
+icosian is the sum of the
+
+15
+00:00:50.743 --> 00:00:54.235
+squares of its four coordinates, and it is a
+golden integer.
+
+16
+00:00:55.533 --> 00:00:58.772
+Let the computer count. Size one has one
+hundred and
+
+17
+00:00:58.772 --> 00:01:01.775
+twenty icosians, the corners of the 600-cell.
+
+18
+00:01:02.125 --> 00:01:06.725
+Size two has six hundred, and size three has
+one thousand two hundred. Add the golden
+
+19
+00:01:06.725 --> 00:01:10.875
+ratio to three, and the new size has one
+thousand four hundred and forty.
+
+20
+00:01:11.225 --> 00:01:14.118
+Divide everything by one hundred and twenty.
+We get one,
+
+21
+00:01:14.118 --> 00:01:16.643
+five, ten and twelve. What are these numbers?
+
+22
+00:01:17.933 --> 00:01:21.722
+The answer is hidden in the primes. In the
+golden integers some
+
+23
+00:01:21.722 --> 00:01:25.409
+primes stay whole, some split in two, and five
+is special.
+
+24
+00:01:25.759 --> 00:01:29.120
+Two stays prime, and modulo two there are four
+classes
+
+25
+00:01:29.120 --> 00:01:31.933
+of golden integers. One plus four is five.
+
+26
+00:01:32.283 --> 00:01:36.840
+Three stays prime, with nine classes. One plus
+nine is ten. Eleven splits into
+
+27
+00:01:36.840 --> 00:01:41.070
+two factors, each with eleven classes, and one
+plus eleven is twelve.
+
+28
+00:01:42.367 --> 00:01:46.812
+So the rule looks like Jacobi's. Take the
+size, list its golden divisors, count the
+
+29
+00:01:46.812 --> 00:01:50.922
+classes of each one, add them up, and multiply
+by one hundred and twenty.
+
+30
+00:01:51.272 --> 00:01:56.119
+And this time there are no exceptions. The
+rule holds for every possible size.
+
+31
+00:01:56.469 --> 00:01:59.307
+The paper proves it, and also compares it with
+an exact
+
+32
+00:01:59.307 --> 00:02:01.983
+count for two hundred and seven different
+sizes.
+
+33
+00:02:03.267 --> 00:02:06.193
+One hundred and twenty corners of a solid in
+four dimensions,
+
+34
+00:02:06.193 --> 00:02:09.118
+and the same number in front of every count.
+Here geometry is
+
+35
+00:02:09.118 --> 00:02:11.237
+the first term of an arithmetic formula.

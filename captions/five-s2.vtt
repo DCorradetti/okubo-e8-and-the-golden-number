@@ -1,0 +1,113 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.354
+Here's a warm-up, with ordinary complex
+numbers. Take x, y, and their product.
+
+2
+00:00:05.704 --> 00:00:09.249
+Suppose I want to flip the product, to get
+minus xy, but I insist
+
+3
+00:00:09.249 --> 00:00:12.284
+on sharing the work equally between the two
+factors.
+
+4
+00:00:12.635 --> 00:00:15.671
+Then each factor has to make a quarter turn.
+Each one gets
+
+5
+00:00:15.671 --> 00:00:18.280
+multiplied by i, the square root of minus one.
+
+6
+00:00:18.630 --> 00:00:21.739
+So a perfectly ordinary flip of the output,
+once you split it
+
+7
+00:00:21.739 --> 00:00:24.538
+between the inputs, forces a square root to
+appear.
+
+8
+00:00:25.833 --> 00:00:29.594
+In eight dimensions there is another product,
+the Okubo product,
+
+9
+00:00:29.594 --> 00:00:32.849
+and another flip, called J. Let's do the same
+thing.
+
+10
+00:00:33.199 --> 00:00:37.636
+Flip the product by J, and that flip can be
+shared between the two inputs, by two
+
+11
+00:00:37.636 --> 00:00:41.890
+new operators, S and S prime. This exchange of
+roles is known as triality.
+
+12
+00:00:42.240 --> 00:00:45.716
+Each of them stretches lengths by the square
+root of five. And when you
+
+13
+00:00:45.716 --> 00:00:49.050
+apply S twice, you get exactly five times what
+you started with.
+
+14
+00:00:49.400 --> 00:00:52.509
+In other words, S is a square root of five.
+
+15
+00:00:53.800 --> 00:00:57.812
+But why five? Think of the chosen points as
+the corners of a simplex: a
+
+16
+00:00:57.812 --> 00:01:01.346
+triangle, a tetrahedron, and so on, into
+higher dimensions.
+
+17
+00:01:01.696 --> 00:01:05.243
+The edges leaving one corner span a slanted
+box, and the squared
+
+18
+00:01:05.243 --> 00:01:08.269
+volume of that box is exactly the number of
+points.
+
+19
+00:01:08.619 --> 00:01:11.867
+Three points give three. Five points give
+five. And S is
+
+20
+00:01:11.867 --> 00:01:15.779
+essentially that volume, turned into an
+operator on the lattice.
+
+21
+00:01:17.067 --> 00:01:20.801
+Now take one plus S, and divide by two. Call
+it Phi.
+
+22
+00:01:21.151 --> 00:01:24.791
+Because S squared is five, Phi squared equals
+Phi plus
+
+23
+00:01:24.791 --> 00:01:28.092
+one. That is the equation of the golden ratio.

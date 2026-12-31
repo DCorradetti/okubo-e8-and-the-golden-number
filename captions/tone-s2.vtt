@@ -1,0 +1,140 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.495
+Now a small game. Take one, minus one, zero,
+and also one, one, minus two.
+
+2
+00:00:05.845 --> 00:00:08.847
+Multiply them position by position, then
+subtract
+
+3
+00:00:08.847 --> 00:00:11.314
+the average. Here it is already zero.
+
+4
+00:00:11.664 --> 00:00:14.602
+Look at the energy, the sum of the squares.
+Two and
+
+5
+00:00:14.602 --> 00:00:17.280
+six give two, their product divided by six.
+
+6
+00:00:17.630 --> 00:00:20.576
+Is it luck? Try three, minus one, minus two.
+Now
+
+7
+00:00:20.576 --> 00:00:23.170
+the average is two, and we subtract it.
+
+8
+00:00:23.520 --> 00:00:27.664
+The energies are fourteen and six, and we get
+fourteen. The rule holds again.
+
+9
+00:00:28.967 --> 00:00:32.477
+Start with three points on a circle, and write
+a number on each of them.
+
+10
+00:00:32.827 --> 00:00:37.210
+Fourier's idea is that any such pattern is a
+chord, a sum of pure notes.
+
+11
+00:00:37.560 --> 00:00:40.497
+On three points, one note is constant. The
+other two
+
+12
+00:00:40.497 --> 00:00:43.350
+turn around the circle, in opposite
+directions.
+
+13
+00:00:43.700 --> 00:00:46.471
+If the numbers add up to zero, the constant
+note is
+
+14
+00:00:46.471 --> 00:00:48.898
+silent, and only the turning ones remain.
+
+15
+00:00:50.200 --> 00:00:53.035
+It always works. A triple with sum zero is
+really an
+
+16
+00:00:53.035 --> 00:00:55.742
+arrow, the size and phase of its turning note.
+
+17
+00:00:56.092 --> 00:00:59.290
+When two patterns are multiplied, lengths
+multiply
+
+18
+00:00:59.290 --> 00:01:01.985
+and angles add, as for complex numbers.
+
+19
+00:01:02.335 --> 00:01:05.398
+On three points, two steps forward are one
+step back,
+
+20
+00:01:05.398 --> 00:01:07.853
+so the result lands on the mirror note.
+
+21
+00:01:08.203 --> 00:01:10.747
+A note times its own mirror would give the
+constant
+
+22
+00:01:10.747 --> 00:01:12.892
+note. Subtracting the average mutes it.
+
+23
+00:01:14.200 --> 00:01:18.239
+Which other grids have a product like this,
+where energies multiply and no
+
+24
+00:01:18.239 --> 00:01:21.768
+point is special? A recent draft paper follows
+this question.
+
+25
+00:01:23.067 --> 00:01:26.233
+Now mute the constant note. The draft finds
+the triangle,
+
+26
+00:01:26.233 --> 00:01:29.155
+and just one more shape, a square of nine
+points.
+
+27
+00:01:29.505 --> 00:01:32.464
+Why not go on? With one note muted, the
+dimensions
+
+28
+00:01:32.464 --> 00:01:35.031
+would be two, eight, twenty-six, eighty.
+
+29
+00:01:35.381 --> 00:01:38.123
+But a classical theorem of Hurwitz allows only
+
+30
+00:01:38.123 --> 00:01:40.468
+dimensions one, two, four and eight.

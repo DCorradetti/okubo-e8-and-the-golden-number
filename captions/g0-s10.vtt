@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.033
+Take two square tables of numbers, and
+multiply them in both orders. In general the
+
+2
+00:00:05.033 --> 00:00:09.220
+results are different. Take the average, and
+the order no longer matters.
+
+3
+00:00:09.570 --> 00:00:13.270
+This average is called the Jordan product. It
+was invented to describe
+
+4
+00:00:13.270 --> 00:00:17.276
+measurements in quantum mechanics, and it
+contains an innocent one half.
+
+5
+00:00:17.626 --> 00:00:20.448
+With ordinary numbers nobody notices it. With
+golden
+
+6
+00:00:20.448 --> 00:00:22.872
+integers, that one half breaks the rules.
+
+7
+00:00:24.167 --> 00:00:27.383
+The Jordan product has a strange property. The
+order of the factors
+
+8
+00:00:27.383 --> 00:00:30.223
+does not matter, but the position of the
+brackets does.
+
+9
+00:00:30.573 --> 00:00:33.615
+What remains is a weaker rule, the Jordan
+identity. In nineteen
+
+10
+00:00:33.615 --> 00:00:36.706
+thirty four Jordan, von Neumann and Wigner
+found all the systems
+
+11
+00:00:36.706 --> 00:00:39.128
+of this kind that quantum mechanics could use.
+
+12
+00:00:39.478 --> 00:00:42.136
+They found some infinite families, and a
+single
+
+13
+00:00:42.136 --> 00:00:44.599
+exception, with twenty seven dimensions.
+
+14
+00:00:45.900 --> 00:00:49.612
+Take tables with three rows and three columns.
+On the diagonal
+
+15
+00:00:49.612 --> 00:00:53.323
+put three golden integers, and above the
+diagonal three golden
+
+16
+00:00:53.323 --> 00:00:56.457
+octonions, numbers with eight golden
+coordinates.
+
+17
+00:00:56.807 --> 00:01:00.394
+Below the diagonal put their mirror images. We
+have three numbers,
+
+18
+00:01:00.394 --> 00:01:03.800
+plus three times eight, so twenty seven golden
+coordinates.
+
+19
+00:01:04.150 --> 00:01:07.668
+With real octonions this is the Albert
+algebra, a famous
+
+20
+00:01:07.668 --> 00:01:10.632
+exception. It belongs to no infinite family.
+
+21
+00:01:11.933 --> 00:01:15.490
+Now multiply the twenty seven building blocks
+two at a time, with the
+
+22
+00:01:15.490 --> 00:01:18.732
+one half. There are seven hundred and twenty
+nine products.
+
+23
+00:01:19.082 --> 00:01:21.479
+In five hundred and forty of them a
+denominator
+
+24
+00:01:21.479 --> 00:01:23.922
+appears, and the result is no longer golden.
+
+25
+00:01:25.233 --> 00:01:29.565
+Why does the one half hurt? Take two units in
+different places of the table. Their
+
+26
+00:01:29.565 --> 00:01:33.674
+product lands in the third place, and the
+Jordan product gives half of it.
+
+27
+00:01:34.024 --> 00:01:37.103
+But half of a unit is not a golden octonion.
+Its size would be
+
+28
+00:01:37.103 --> 00:01:39.835
+one quarter, and there is no such size in the
+ring.
+
+29
+00:01:41.133 --> 00:01:44.974
+The cure is simple. Do not divide. The doubled
+product,
+
+30
+00:01:44.974 --> 00:01:48.106
+XY + YX, never leaves the golden integers.
+
+31
+00:01:48.456 --> 00:01:51.948
+When you need the true product, you can still
+divide by two at the end.

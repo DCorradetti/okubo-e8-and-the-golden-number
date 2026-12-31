@@ -1,0 +1,392 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.135
+Shine a beam on a quasicrystal, and bright
+spots appear.
+
+2
+00:00:04.135 --> 00:00:07.158
+Each spot has an address, made of whole
+numbers.
+
+3
+00:00:08.408 --> 00:00:11.914
+Choose the wrong lattice to describe the
+material, and the picture
+
+4
+00:00:11.914 --> 00:00:15.298
+looks almost the same. But some of the
+addresses disappear.
+
+5
+00:00:16.548 --> 00:00:21.380
+This is a film about those missing addresses,
+and about the number five.
+
+6
+00:00:30.733 --> 00:00:34.590
+Everything starts with the golden ratio, φ.
+The numbers a plus b
+
+7
+00:00:34.590 --> 00:00:38.214
+times φ, with a and b whole, are called golden
+integers.
+
+8
+00:00:39.464 --> 00:00:43.412
+Each of them has a shadow, obtained by
+replacing φ with minus one over
+
+9
+00:00:43.412 --> 00:00:46.820
+φ. A number and its shadow together form a
+regular grid.
+
+10
+00:00:49.167 --> 00:00:52.177
+This is how patterns like the Penrose tiling
+are made. Start
+
+11
+00:00:52.177 --> 00:00:55.287
+from a regular lattice in more dimensions, and
+keep the points
+
+12
+00:00:55.287 --> 00:00:57.895
+whose shadow falls in a window, here a
+decagon.
+
+13
+00:00:59.145 --> 00:01:02.190
+The paper uses this case as a test, with
+golden numbers
+
+14
+00:01:02.190 --> 00:01:04.876
+that are computed exactly, without decimals.
+
+15
+00:01:07.233 --> 00:01:11.574
+The real subject lives in four dimensions. The
+sixty rotations of the icosahedron
+
+16
+00:01:11.574 --> 00:01:15.521
+give one hundred and twenty quaternions, the
+corners of the 600-cell.
+
+17
+00:01:16.771 --> 00:01:20.162
+With golden coefficients, four of them
+generate all the
+
+18
+00:01:20.162 --> 00:01:22.940
+others. This ring is called the icosians.
+
+19
+00:01:24.190 --> 00:01:27.097
+If we drop one coordinate we fall into
+ordinary space, and
+
+20
+00:01:27.097 --> 00:01:29.903
+there we find the twelve corners of an
+icosahedron.
+
+21
+00:01:32.267 --> 00:01:36.372
+An icosian has eight whole coordinates, so the
+icosians are also a lattice in
+
+22
+00:01:36.372 --> 00:01:40.462
+eight dimensions. And the most famous lattice
+in eight dimensions is E8.
+
+23
+00:01:41.712 --> 00:01:44.751
+It is often said that the icosians are E8.
+This is
+
+24
+00:01:44.751 --> 00:01:47.190
+true, but only with the right ruler.
+
+25
+00:01:48.440 --> 00:01:53.125
+The natural ruler takes the size of an
+icosian, and adds its shadow. Now the shortest
+
+26
+00:01:53.125 --> 00:01:57.343
+points are one hundred and twenty. In E8 they
+are two hundred and forty.
+
+27
+00:01:59.700 --> 00:02:03.669
+The next shells are different too. With the
+natural ruler we count one hundred
+
+28
+00:02:03.669 --> 00:02:07.175
+and twenty points, then two hundred and forty,
+then six hundred.
+
+29
+00:02:08.425 --> 00:02:11.769
+For E8 the list begins with two hundred and
+forty, and jumps
+
+30
+00:02:11.769 --> 00:02:14.582
+at once to two thousand one hundred and sixty.
+
+31
+00:02:16.933 --> 00:02:19.844
+To see the difference we need the dual
+lattice, the points
+
+32
+00:02:19.844 --> 00:02:22.553
+that pair with our lattice to give whole
+numbers.
+
+33
+00:02:23.803 --> 00:02:26.962
+For quasicrystals the dual is not an
+abstraction. Its
+
+34
+00:02:26.962 --> 00:02:29.894
+points are the addresses of the bright spots.
+
+35
+00:02:31.144 --> 00:02:35.548
+The lattice E8 is its own dual. For the
+icosians with the natural ruler, the dual
+
+36
+00:02:35.548 --> 00:02:39.441
+is larger, and there are six hundred and
+twenty five classes in it.
+
+37
+00:02:41.800 --> 00:02:45.272
+Six hundred and twenty five is five to the
+fourth power. These classes
+
+38
+00:02:45.272 --> 00:02:48.498
+were already known, and the paper asks where
+they come from.
+
+39
+00:02:49.748 --> 00:02:52.772
+Over the golden integers the icosians have no
+defect. The
+
+40
+00:02:52.772 --> 00:02:56.207
+determinant of their pairings is φ squared,
+which is a unit.
+
+41
+00:02:57.457 --> 00:03:01.214
+The defect enters when we go down from golden
+integers to ordinary ones.
+
+42
+00:03:01.214 --> 00:03:04.647
+Each of the four golden directions brings one
+factor of five.
+
+43
+00:03:07.000 --> 00:03:11.312
+The square root of five is itself a golden
+integer, twice φ minus one.
+
+44
+00:03:12.562 --> 00:03:14.901
+And the dual is simply the set of all
+icosians,
+
+45
+00:03:14.901 --> 00:03:16.892
+divided by the square root of five.
+
+46
+00:03:19.233 --> 00:03:23.015
+On the golden integers alone we can see it on
+a drawing. The multiples of
+
+47
+00:03:23.015 --> 00:03:26.529
+the square root of five fill one point of the
+grid out of five.
+
+48
+00:03:27.779 --> 00:03:30.672
+So each golden direction carries its own clock
+with
+
+49
+00:03:30.672 --> 00:03:33.474
+five hours. Four directions give four clocks.
+
+50
+00:03:35.833 --> 00:03:39.666
+Now look at the icosians modulo the square
+root of five. Each one becomes a
+
+51
+00:03:39.666 --> 00:03:43.136
+small table, two by two, with entries on a
+clock of five hours.
+
+52
+00:03:44.386 --> 00:03:48.096
+There are five to the fourth such tables,
+exactly our classes. So
+
+53
+00:03:48.096 --> 00:03:51.542
+the missing addresses can be added, and also
+multiplied.
+
+54
+00:03:52.792 --> 00:03:55.002
+And the one hundred and twenty units become
+
+55
+00:03:55.002 --> 00:03:57.512
+exactly the tables whose determinant is one.
+
+56
+00:03:59.867 --> 00:04:03.074
+Sort the tables by their determinant. There is
+zero alone, then
+
+57
+00:04:03.074 --> 00:04:06.128
+one hundred and forty four tables with
+determinant zero, and
+
+58
+00:04:06.128 --> 00:04:08.669
+then four families of one hundred and twenty.
+
+59
+00:04:09.919 --> 00:04:13.264
+The multiplication by the units never mixes
+these families.
+
+60
+00:04:15.600 --> 00:04:18.648
+How do we get E8? Multiply the size by φ over
+the square
+
+61
+00:04:18.648 --> 00:04:21.238
+root of five, and only then add the shadow.
+
+62
+00:04:22.488 --> 00:04:25.305
+The points are the same, only the ruler has
+changed. The
+
+63
+00:04:25.305 --> 00:04:28.373
+determinant becomes one, and the extra layer
+disappears.
+
+64
+00:04:29.623 --> 00:04:33.079
+There is even a picture of this. The diagram
+of the 600-cell,
+
+65
+00:04:33.079 --> 00:04:36.331
+with its golden link, unfolds into the diagram
+of E8.
+
+66
+00:04:38.667 --> 00:04:42.111
+Everything can be written with whole numbers.
+Here is the first of the
+
+67
+00:04:42.111 --> 00:04:45.362
+eight generators of the dual, eight integers
+divided by five.
+
+68
+00:04:46.612 --> 00:04:50.061
+Anyone can check it by hand, and the paper
+gives the whole table.
+
+69
+00:04:52.400 --> 00:04:56.065
+The addresses in the paper are never rounded.
+Every step is an equality
+
+70
+00:04:56.065 --> 00:04:59.465
+between whole numbers, so a computer can check
+it completely.
+
+71
+00:05:01.800 --> 00:05:05.326
+So which lattice is right? Each one answers a
+different question.
+
+72
+00:05:05.326 --> 00:05:08.342
+For the shape of the star, E8 is a beautiful
+guide.
+
+73
+00:05:09.592 --> 00:05:11.903
+For the addresses of the spots, replacing one
+
+74
+00:05:11.903 --> 00:05:14.413
+lattice with the other erases a whole layer.
+
+75
+00:05:16.767 --> 00:05:20.974
+The two lattices and the six hundred and
+twenty five classes are classical.
+
+76
+00:05:22.224 --> 00:05:25.379
+The paper identifies the missing layer as an
+algebra, explains it
+
+77
+00:05:25.379 --> 00:05:28.298
+through the square root of five, and checks it
+exactly.
+
+78
+00:05:29.548 --> 00:05:32.084
+It does not describe a new material, and the
+windows
+
+79
+00:05:32.084 --> 00:05:34.431
+in four dimensions are still to be studied.
+
+80
+00:05:36.767 --> 00:05:39.361
+Two lattices with the same points, and two
+different
+
+81
+00:05:39.361 --> 00:05:42.255
+memories. Only one of them remembers the
+number five.

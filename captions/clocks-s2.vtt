@@ -1,0 +1,124 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.021
+Two signals leave the same point of a road
+made of long and short
+
+2
+00:00:04.021 --> 00:00:07.038
+tiles. One bounces off a wall, the other walks
+away.
+
+3
+00:00:07.388 --> 00:00:09.884
+They meet again and again, each time exactly
+the
+
+4
+00:00:09.884 --> 00:00:12.215
+golden ratio times farther from the wall.
+
+5
+00:00:13.500 --> 00:00:15.668
+But look more closely. The distances are
+
+6
+00:00:15.668 --> 00:00:18.362
+irrational, while the times are whole numbers.
+
+7
+00:00:18.712 --> 00:00:22.438
+So each return must come a little early, or a
+little late.
+
+8
+00:00:22.788 --> 00:00:25.598
+Let's try four hundred starting points, and
+plot
+
+9
+00:00:25.598 --> 00:00:27.847
+each error, in fractions of a step.
+
+10
+00:00:28.197 --> 00:00:30.517
+It looks like plain rounding, a cloud of dots
+
+11
+00:00:30.517 --> 00:00:32.727
+everywhere. But it isn't random at all.
+
+12
+00:00:34.033 --> 00:00:37.201
+To see why, take an ordinary square grid, and
+a line with a
+
+13
+00:00:37.201 --> 00:00:40.086
+golden slope. Keep only the points inside a
+strip.
+
+14
+00:00:40.436 --> 00:00:43.702
+Drop their shadows on the line. The gaps
+between the shadows
+
+15
+00:00:43.702 --> 00:00:46.569
+are our long and short tiles, in the right
+order.
+
+16
+00:00:46.919 --> 00:00:49.897
+So every mark has a second coordinate, its
+height in the
+
+17
+00:00:49.897 --> 00:00:52.702
+strip. But along the road, it was projected
+away.
+
+18
+00:00:54.000 --> 00:00:57.458
+Now take the same errors, and sort them by
+this hidden height.
+
+19
+00:00:57.808 --> 00:01:00.635
+Every point falls on one straight line. The
+error of the
+
+20
+00:01:00.635 --> 00:01:03.309
+clock is the hidden height, times a fixed
+number.
+
+21
+00:01:03.659 --> 00:01:06.668
+So with a good clock and an imperfect ruler,
+you could in
+
+22
+00:01:06.668 --> 00:01:09.929
+principle read this height, just by timing the
+collisions.
+
+23
+00:01:10.279 --> 00:01:13.184
+At each return, the height changes sign and
+shrinks by
+
+24
+00:01:13.184 --> 00:01:15.644
+φ. The beat becomes more and more regular.
+
+25
+00:01:16.933 --> 00:01:20.711
+A recent draft paper calls this a golden
+clock. No signal ever knows the
+
+26
+00:01:20.711 --> 00:01:24.007
+golden ratio. The multiplication was in the
+road all along.

@@ -1,0 +1,520 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:03.840
+Here are nine points, arranged in a three by
+three grid.
+
+2
+00:00:04.390 --> 00:00:08.285
+And here is something that looks completely
+unrelated: two hundred and
+
+3
+00:00:08.285 --> 00:00:12.208
+forty vectors from eight dimensional space,
+the famous E8 pattern.
+
+4
+00:00:12.758 --> 00:00:15.824
+Hidden inside this pattern is the golden
+ratio.
+
+5
+00:00:16.374 --> 00:00:18.970
+I'd like to show you a way to get from the
+nine points to
+
+6
+00:00:18.970 --> 00:00:21.406
+the golden ratio, just by choosing five of
+them.
+
+7
+00:00:21.956 --> 00:00:24.791
+This follows a recent draft paper, and we
+start from the very
+
+8
+00:00:24.791 --> 00:00:27.457
+beginning, with nothing more than numbers on a
+grid.
+
+9
+00:00:33.400 --> 00:00:36.140
+Start by writing a number on each of the nine
+points,
+
+10
+00:00:36.140 --> 00:00:38.821
+with one rule: the numbers must add up to
+zero.
+
+11
+00:00:39.371 --> 00:00:42.611
+Nine numbers, one constraint. So each pattern
+is really a
+
+12
+00:00:42.611 --> 00:00:45.419
+single vector, in an eight dimensional space.
+
+13
+00:00:45.969 --> 00:00:50.127
+Some patterns are especially simple. Put a
+plus one here, a minus one there,
+
+14
+00:00:50.127 --> 00:00:53.879
+and zero everywhere else. There are
+seventy-two ways to do that.
+
+15
+00:00:54.429 --> 00:00:57.487
+Or pick any three points, give each of them
+two thirds, and
+
+16
+00:00:57.487 --> 00:01:00.338
+give the other six minus one third. Together
+with their
+
+17
+00:01:00.338 --> 00:01:03.127
+negatives, that's a hundred and sixty-eight
+more.
+
+18
+00:01:03.677 --> 00:01:06.209
+All of these vectors have exactly the same
+length, and
+
+19
+00:01:06.209 --> 00:01:08.335
+there are two hundred and forty of them.
+
+20
+00:01:08.885 --> 00:01:12.702
+They are the roots of E8, and their whole
+number combinations form the E8
+
+21
+00:01:12.702 --> 00:01:16.770
+lattice, which gives the densest way to pack
+spheres in eight dimensions.
+
+22
+00:01:18.733 --> 00:01:21.711
+Now, the nine points also know how to
+multiply.
+
+23
+00:01:22.261 --> 00:01:25.043
+Think of the grid as wrapping around, like an
+old
+
+24
+00:01:25.043 --> 00:01:27.906
+video game, with coordinates counted modulo 3.
+
+25
+00:01:28.456 --> 00:01:32.194
+Take three points, in order. They span a
+triangle, and
+
+26
+00:01:32.194 --> 00:01:35.836
+modulo 3, its area can only be zero, one, or
+two.
+
+27
+00:01:36.386 --> 00:01:39.699
+Turn that area into a coefficient. Zero gives
+plus one, one
+
+28
+00:01:39.699 --> 00:01:42.533
+gives minus one, and two gives nothing at all.
+
+29
+00:01:43.083 --> 00:01:46.336
+Add up all the triangles, and you get a way to
+multiply two
+
+30
+00:01:46.336 --> 00:01:49.620
+patterns and obtain a third. This is the Okubo
+product.
+
+31
+00:01:50.170 --> 00:01:53.356
+And something lovely happens. Multiply two
+roots of
+
+32
+00:01:53.356 --> 00:01:56.104
+E8, and you always land on another root.
+
+33
+00:01:58.467 --> 00:02:01.226
+So where could a golden ratio come from?
+
+34
+00:02:01.776 --> 00:02:04.609
+The golden ratio belongs to the pentagon, and
+to
+
+35
+00:02:04.609 --> 00:02:07.221
+symmetries that repeat after five steps.
+
+36
+00:02:07.771 --> 00:02:11.798
+But the maps that preserve this product number
+two hundred and sixteen.
+
+37
+00:02:11.798 --> 00:02:15.678
+That's two cubed, times three cubed. There is
+no factor of five.
+
+38
+00:02:16.228 --> 00:02:18.755
+A group of that size cannot contain a
+five-fold
+
+39
+00:02:18.755 --> 00:02:21.101
+rotation. The door looks firmly closed.
+
+40
+00:02:21.651 --> 00:02:25.177
+The way in is not to look for a symmetry, but
+to make a choice.
+
+41
+00:02:27.133 --> 00:02:29.229
+Choose five of the nine points.
+
+42
+00:02:29.779 --> 00:02:34.135
+This splits the eight dimensions into two
+halves. Four for the patterns that live
+
+43
+00:02:34.135 --> 00:02:38.419
+entirely on our five points, and four for
+everything perpendicular to them.
+
+44
+00:02:38.969 --> 00:02:41.464
+So we can define a reflection, called J. Flip
+the
+
+45
+00:02:41.464 --> 00:02:43.954
+first half, and leave the second half alone.
+
+46
+00:02:44.504 --> 00:02:47.613
+There's nothing golden here. Do J twice, and
+you're back where
+
+47
+00:02:47.613 --> 00:02:50.621
+you started. All of its numbers are ordinary
+fractions.
+
+48
+00:02:51.171 --> 00:02:55.519
+The surprise comes when we ask how this flip
+interacts with multiplication.
+
+49
+00:02:57.467 --> 00:03:02.371
+Here's a warm-up, with ordinary complex
+numbers. Take x, y, and their product.
+
+50
+00:03:02.921 --> 00:03:06.466
+Suppose I want to flip the product, to get
+minus xy, but I insist
+
+51
+00:03:06.466 --> 00:03:09.551
+on sharing the work equally between the two
+factors.
+
+52
+00:03:10.101 --> 00:03:13.502
+Then each factor has to make a quarter turn.
+Each one gets
+
+53
+00:03:13.502 --> 00:03:16.450
+multiplied by i, the square root of minus one.
+
+54
+00:03:17.000 --> 00:03:20.167
+So a perfectly ordinary flip of the output,
+once you split it
+
+55
+00:03:20.167 --> 00:03:23.065
+between the inputs, forces a square root to
+appear.
+
+56
+00:03:25.200 --> 00:03:29.397
+In eight dimensions, the Okubo product lets us
+do the same thing with J.
+
+57
+00:03:29.947 --> 00:03:34.384
+Flip the product by J, and that flip can be
+shared between the two inputs, by two
+
+58
+00:03:34.384 --> 00:03:38.688
+new operators, S and S prime. This exchange of
+roles is known as triality.
+
+59
+00:03:39.238 --> 00:03:43.076
+Each of them stretches lengths by the square
+root of five. And when you
+
+60
+00:03:43.076 --> 00:03:46.785
+apply S twice, you get exactly five times what
+you started with.
+
+61
+00:03:47.335 --> 00:03:50.494
+In other words, S is a square root of five.
+
+62
+00:03:52.633 --> 00:03:56.645
+But why five? Think of the chosen points as
+the corners of a simplex: a
+
+63
+00:03:56.645 --> 00:04:00.229
+triangle, a tetrahedron, and so on, into
+higher dimensions.
+
+64
+00:04:00.779 --> 00:04:04.081
+The edges leaving one corner span a slanted
+box, and the squared
+
+65
+00:04:04.081 --> 00:04:06.962
+volume of that box is exactly the number of
+points.
+
+66
+00:04:07.512 --> 00:04:10.473
+Three points give three. Five points give
+five. And S is
+
+67
+00:04:10.473 --> 00:04:14.107
+essentially that volume, turned into an
+operator on the lattice.
+
+68
+00:04:16.267 --> 00:04:20.051
+Now take one plus S, and divide by two. Call
+it Phi.
+
+69
+00:04:20.601 --> 00:04:24.241
+Because S squared is five, Phi squared equals
+Phi plus
+
+70
+00:04:24.241 --> 00:04:27.592
+one. That is the equation of the golden ratio.
+
+71
+00:04:28.142 --> 00:04:31.467
+And here is Phi, written out on the E8
+lattice: an eight by
+
+72
+00:04:31.467 --> 00:04:34.961
+eight grid of whole numbers. No decimals, no
+square roots, and
+
+73
+00:04:34.961 --> 00:04:37.747
+yet it behaves exactly like the golden ratio.
+
+74
+00:04:40.300 --> 00:04:43.998
+So what does this look like? Here are the two
+hundred and forty roots
+
+75
+00:04:43.998 --> 00:04:47.249
+again, seen from a direction adapted to our
+five points.
+
+76
+00:04:47.799 --> 00:04:51.579
+The roots will not move. We only turn our
+point of view, until we face the
+
+77
+00:04:51.579 --> 00:04:54.996
+space where Phi is exactly multiplication by
+the golden ratio.
+
+78
+00:04:55.546 --> 00:04:59.537
+The roots separate into two shells, with a
+hundred and twenty in each.
+
+79
+00:05:00.087 --> 00:05:03.040
+Each shell is the shadow of a six hundred
+cell, a four
+
+80
+00:05:03.040 --> 00:05:06.266
+dimensional relative of the icosahedron. And
+the larger one
+
+81
+00:05:06.266 --> 00:05:09.031
+is exactly the golden ratio times the smaller.
+
+82
+00:05:09.581 --> 00:05:13.169
+Its symmetry group is called H4, and it is
+full of five-fold
+
+83
+00:05:13.169 --> 00:05:17.186
+rotations: exactly the kind of symmetry that
+seemed impossible.
+
+84
+00:05:20.133 --> 00:05:25.139
+And five is not alone. Choose three points
+instead, and S squares to minus three.
+
+85
+00:05:25.139 --> 00:05:29.530
+The lattice fills with hexagons: these are the
+Eisenstein integers.
+
+86
+00:05:30.080 --> 00:05:33.616
+Choose seven points, and you get a square root
+of minus seven.
+
+87
+00:05:34.166 --> 00:05:38.207
+Minus three, plus five, minus seven. If you've
+met some number theory, you
+
+88
+00:05:38.207 --> 00:05:41.898
+may recognise the pattern. These are the
+squares of Gauss sums.
+
+89
+00:05:42.448 --> 00:05:45.496
+Take five unit steps, in the directions given
+by the square
+
+90
+00:05:45.496 --> 00:05:48.794
+numbers, and you finish at a distance of
+exactly root five.
+
+91
+00:05:51.133 --> 00:05:55.229
+The nine points offer a hundred and twenty-six
+ways to choose five, and
+
+92
+00:05:55.229 --> 00:05:59.286
+together these give five hundred and four
+golden structures on E8.
+
+93
+00:05:59.836 --> 00:06:03.559
+But you can start from any pair of
+perpendicular halves of this kind, not
+
+94
+00:06:03.559 --> 00:06:07.230
+only the ones that come from the nine points.
+The draft argues that this
+
+95
+00:06:07.230 --> 00:06:10.387
+produces every golden structure, each in
+exactly one way.
+
+96
+00:06:10.937 --> 00:06:14.017
+That makes twelve thousand and ninety-six
+pairs, with four
+
+97
+00:06:14.017 --> 00:06:17.187
+structures each: more than forty-eight
+thousand in all.
+
+98
+00:06:19.333 --> 00:06:23.038
+So, how sure are we? Many of the ingredients
+are classical. Golden
+
+99
+00:06:23.038 --> 00:06:26.599
+structures on E8, for example, have been known
+for decades.
+
+100
+00:06:27.149 --> 00:06:31.389
+The rule that starts from the nine points has
+been checked by computer, in exact
+
+101
+00:06:31.389 --> 00:06:35.348
+integer arithmetic, for every choice of three,
+five, and seven points.
+
+102
+00:06:35.898 --> 00:06:38.973
+And the draft gives the proofs, which cover
+every golden
+
+103
+00:06:38.973 --> 00:06:42.518
+structure on E8, and not only the ones from
+the nine points.
+
+104
+00:06:44.667 --> 00:06:48.158
+Still, the picture is worth keeping. Two
+operators built from root
+
+105
+00:06:48.158 --> 00:06:51.634
+five, multiplied together, give something
+perfectly rational.
+
+106
+00:06:52.184 --> 00:06:55.252
+Nine points, with no five-fold symmetry
+anywhere. Choose
+
+107
+00:06:55.252 --> 00:06:57.913
+five of them, and the golden ratio walks in.

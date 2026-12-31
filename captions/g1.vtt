@@ -1,0 +1,615 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.270
+Cover a floor with equal triangles, squares or
+hexagons, and nothing is
+
+2
+00:00:05.270 --> 00:00:09.398
+left over. Try with regular pentagons, and
+gaps appear at once.
+
+3
+00:00:10.648 --> 00:00:13.786
+This is not a failure of imagination. No
+repeating pattern of
+
+4
+00:00:13.786 --> 00:00:16.506
+points in the plane can have five-fold
+symmetry.
+
+5
+00:00:17.756 --> 00:00:20.823
+And yet there is a kind of whole number whose
+natural shape
+
+6
+00:00:20.823 --> 00:00:23.569
+is a pentagon. This film is about those
+numbers.
+
+7
+00:00:32.933 --> 00:00:36.064
+This is the first of five films on a series of
+draft
+
+8
+00:00:36.064 --> 00:00:38.782
+papers about non-crystallographic integers.
+
+9
+00:00:40.032 --> 00:00:42.575
+We start from the ordinary whole numbers, and
+we ask
+
+10
+00:00:42.575 --> 00:00:44.927
+what else deserves to be called an integer.
+
+11
+00:00:47.267 --> 00:00:51.148
+On a line, the integers have two units, one
+and minus one. They are
+
+12
+00:00:51.148 --> 00:00:54.816
+the numbers you can divide by without leaving
+the integers.
+
+13
+00:00:56.066 --> 00:00:59.952
+Now draw a square grid on the complex plane.
+Its points are the Gaussian
+
+14
+00:00:59.952 --> 00:01:03.440
+integers, and they have four units, the
+corners of a square.
+
+15
+00:01:04.690 --> 00:01:08.020
+A grid of triangles gives the Eisenstein
+integers. Now there
+
+16
+00:01:08.020 --> 00:01:10.878
+are six units, and they form a regular
+hexagon.
+
+17
+00:01:12.128 --> 00:01:15.862
+In four dimensions Hurwitz found twenty four
+units. In eight dimensions
+
+18
+00:01:15.862 --> 00:01:19.215
+there are two hundred and forty, the famous
+star called E8.
+
+19
+00:01:21.567 --> 00:01:25.667
+In the plane, the rotations that preserve a
+grid can only have two,
+
+20
+00:01:25.667 --> 00:01:29.221
+three, four or six steps. Here is why five is
+missing.
+
+21
+00:01:30.471 --> 00:01:33.413
+Suppose a grid has five-fold symmetry. Take
+its
+
+22
+00:01:33.413 --> 00:01:36.418
+shortest step, and turn it into five copies.
+
+23
+00:01:37.668 --> 00:01:41.092
+Add two of the arrows that are two places
+apart. The sum is another
+
+24
+00:01:41.092 --> 00:01:44.307
+step of the grid, and it is shorter than the
+shortest one.
+
+25
+00:01:45.557 --> 00:01:49.496
+That is a contradiction. If we repeat the
+trick, the steps shrink again
+
+26
+00:01:49.496 --> 00:01:53.295
+and again, always by the same factor, one over
+the golden ratio.
+
+27
+00:01:55.633 --> 00:01:59.173
+So instead of fighting the golden ratio, let
+us accept it as a
+
+28
+00:01:59.173 --> 00:02:02.335
+number. We call it φ, and its square is φ plus
+one.
+
+29
+00:02:03.585 --> 00:02:07.862
+The golden integers are all the numbers a plus
+b times φ, where a and b are
+
+30
+00:02:07.862 --> 00:02:11.876
+ordinary integers. Add them or multiply them,
+and you stay inside.
+
+31
+00:02:13.126 --> 00:02:16.743
+On the line they look hopeless. Between any
+two points, however
+
+32
+00:02:16.743 --> 00:02:19.806
+close, there are infinitely many golden
+integers.
+
+33
+00:02:22.167 --> 00:02:26.555
+The cure is to look at each number twice.
+Replace φ by its twin, minus one
+
+34
+00:02:26.555 --> 00:02:30.660
+over φ, and every golden integer gets a second
+value, its shadow.
+
+35
+00:02:31.910 --> 00:02:35.267
+Use the number and its shadow as two
+coordinates. The dust on
+
+36
+00:02:35.267 --> 00:02:38.160
+the line opens up into a perfectly regular
+grid.
+
+37
+00:02:39.410 --> 00:02:42.220
+This is the main trick of the whole series.
+What
+
+38
+00:02:42.220 --> 00:02:45.105
+looks dense in one picture is orderly in two.
+
+39
+00:02:47.467 --> 00:02:50.180
+Do these numbers still deserve the name of
+integers?
+
+40
+00:02:50.180 --> 00:02:52.673
+One good test is division with a remainder.
+
+41
+00:02:53.923 --> 00:02:57.560
+The size of a golden integer is the number
+times its shadow, without the
+
+42
+00:02:57.560 --> 00:03:01.043
+sign. And we can always divide so that the
+remainder is smaller.
+
+43
+00:03:02.293 --> 00:03:06.417
+So numbers factor into primes in only one way,
+just as at school. Two
+
+44
+00:03:06.417 --> 00:03:10.313
+stays prime, five becomes a square, and eleven
+splits in two.
+
+45
+00:03:11.563 --> 00:03:15.078
+The units are no longer two. Every power of φ
+is a unit,
+
+46
+00:03:15.078 --> 00:03:18.027
+because φ times φ minus one is exactly one.
+
+47
+00:03:20.367 --> 00:03:24.269
+Here is the splitting of eleven. Multiply
+three plus φ by four minus φ,
+
+48
+00:03:24.269 --> 00:03:27.981
+use the rule for the square of φ, and exactly
+eleven comes out.
+
+49
+00:03:29.231 --> 00:03:32.999
+And five is the square of twice φ minus one.
+That number is nothing but
+
+50
+00:03:32.999 --> 00:03:36.328
+the square root of five, and it will return in
+every film.
+
+51
+00:03:38.667 --> 00:03:42.026
+Now we can go back to the plane. Take the ten
+corners of a
+
+52
+00:03:42.026 --> 00:03:45.577
+regular decagon, and use golden integers as
+coefficients.
+
+53
+00:03:46.827 --> 00:03:50.829
+Everything closes. The mirror of one arrow
+sends every other arrow to an arrow
+
+54
+00:03:50.829 --> 00:03:54.568
+of the star, and the piece you subtract is
+always a golden multiple.
+
+55
+00:03:56.933 --> 00:04:00.965
+This star is called H2. The same recipe works
+for a polygon with any
+
+56
+00:04:00.965 --> 00:04:05.010
+number of sides, if we accept the right
+numbers as coefficients.
+
+57
+00:04:06.260 --> 00:04:10.141
+Three, four and six are the cases of crystals.
+Five gives the golden
+
+58
+00:04:10.141 --> 00:04:13.874
+ratio, and from seven on the numbers become
+more complicated.
+
+59
+00:04:16.233 --> 00:04:19.549
+So here is the definition used in the papers.
+We need a ring of
+
+60
+00:04:19.549 --> 00:04:23.693
+coefficients, a multiplication, and a finite
+star of units called a shell.
+
+61
+00:04:24.943 --> 00:04:27.964
+The shell must be symmetric under its own
+mirrors, and the
+
+62
+00:04:27.964 --> 00:04:30.610
+mirrors may use only coefficients of the ring.
+
+63
+00:04:32.967 --> 00:04:36.397
+What does a mirror do in this language? It
+takes a point, measures it
+
+64
+00:04:36.397 --> 00:04:40.127
+against one arrow of the star, and subtracts a
+multiple of that arrow.
+
+65
+00:04:41.377 --> 00:04:44.779
+For crystals the multiple is always a whole
+number. For the
+
+66
+00:04:44.779 --> 00:04:48.200
+decagon it is two, φ, or φ minus one, with
+either sign.
+
+67
+00:04:49.450 --> 00:04:51.931
+These are all golden integers. So the mirrors
+
+68
+00:04:51.931 --> 00:04:54.166
+of the decagon never leave the ring.
+
+69
+00:04:56.500 --> 00:04:59.966
+What happens in more dimensions? Hamilton's
+quaternions have four
+
+70
+00:04:59.966 --> 00:05:03.095
+coordinates, and they describe the rotations
+of space.
+
+71
+00:05:04.345 --> 00:05:08.295
+Take the sixty rotations of an icosahedron.
+Each of them corresponds to two
+
+72
+00:05:08.295 --> 00:05:11.809
+opposite quaternions, so we get one hundred
+and twenty points.
+
+73
+00:05:13.059 --> 00:05:16.793
+They are the corners of the 600-cell, the
+four-dimensional
+
+74
+00:05:16.793 --> 00:05:20.262
+cousin of the icosahedron. This star is called
+H4.
+
+75
+00:05:22.600 --> 00:05:25.445
+We cannot see four dimensions, but we can cut
+the star in
+
+76
+00:05:25.445 --> 00:05:28.441
+parallel slices, from the north pole to the
+south pole.
+
+77
+00:05:29.691 --> 00:05:33.672
+After the pole we meet twelve points, the
+corners of an icosahedron. Then
+
+78
+00:05:33.672 --> 00:05:37.359
+twenty, the corners of a dodecahedron, and
+then another twelve.
+
+79
+00:05:38.609 --> 00:05:41.770
+At the equator there are thirty points. Then
+the same slices
+
+80
+00:05:41.770 --> 00:05:44.865
+come back in reverse order, down to the
+opposite pole.
+
+81
+00:05:47.200 --> 00:05:51.014
+Add these points with whole coefficients, and
+you get a ring called the
+
+82
+00:05:51.014 --> 00:05:54.379
+icosians. The product of two icosians is again
+an icosian.
+
+83
+00:05:55.629 --> 00:05:57.851
+Four of them are enough as building blocks,
+
+84
+00:05:57.851 --> 00:06:00.477
+provided the coefficients are golden integers.
+
+85
+00:06:01.727 --> 00:06:04.252
+And the units are exactly the hundred and
+twenty
+
+86
+00:06:04.252 --> 00:06:07.027
+points. The star is also a multiplication
+table.
+
+87
+00:06:09.367 --> 00:06:12.686
+This is a rare situation. In most stars, the
+product
+
+88
+00:06:12.686 --> 00:06:15.680
+of two arrows points nowhere in particular.
+
+89
+00:06:16.930 --> 00:06:20.765
+Here every unit acts as a rotation of the
+whole star. Multiply all the
+
+90
+00:06:20.765 --> 00:06:24.411
+points by one of them, and the star falls
+exactly onto itself.
+
+91
+00:06:26.767 --> 00:06:31.001
+Let us sort the units by how many steps they
+need to come back to one. Twenty
+
+92
+00:06:31.001 --> 00:06:34.770
+four need ten steps, twenty need six, and
+twenty four need five.
+
+93
+00:06:36.020 --> 00:06:39.320
+Twenty need three, and thirty need four. Then
+there are one and
+
+94
+00:06:39.320 --> 00:06:42.242
+minus one, and the total is one hundred and
+twenty.
+
+95
+00:06:44.600 --> 00:06:47.839
+Look at the thirty that need four steps. They
+are exactly the
+
+96
+00:06:47.839 --> 00:06:51.062
+units with no real part, so they live in
+ordinary space.
+
+97
+00:06:52.312 --> 00:06:56.401
+There they form the thirty corners of an
+icosidodecahedron, one
+
+98
+00:06:56.401 --> 00:06:59.896
+for each edge of the icosahedron. This star is
+H3.
+
+99
+00:07:01.146 --> 00:07:04.045
+So the mirrors of the icosahedron are hidden
+inside the
+
+100
+00:07:04.045 --> 00:07:07.036
+four-dimensional star, as its purely imaginary
+part.
+
+101
+00:07:09.400 --> 00:07:13.279
+Felix Klein met the same group from another
+side. On a sphere he marked the
+
+102
+00:07:13.279 --> 00:07:17.253
+twelve corners, the twenty faces and the
+thirty edges of an icosahedron.
+
+103
+00:07:18.503 --> 00:07:22.300
+Each set of points is described by one
+polynomial, of degree twelve, twenty
+
+104
+00:07:22.300 --> 00:07:25.840
+and thirty. And the three are tied together by
+a single equation.
+
+105
+00:07:27.090 --> 00:07:29.786
+One of the papers writes a dictionary between
+the
+
+106
+00:07:29.786 --> 00:07:32.457
+icosians, the group and Klein's polynomials.
+
+107
+00:07:34.800 --> 00:07:38.668
+Can we go on to higher dimensions? Here the
+story stops abruptly.
+
+108
+00:07:39.918 --> 00:07:44.291
+Allow coefficients that are at most quadratic,
+like the golden integers.
+
+109
+00:07:44.291 --> 00:07:48.368
+The only finite stars that no crystal allows
+are H2, H3 and H4.
+
+110
+00:07:49.618 --> 00:07:52.749
+All three are golden. After dimension four, no
+
+111
+00:07:52.749 --> 00:07:55.449
+new golden star of this kind exists.
+
+112
+00:07:57.800 --> 00:08:00.852
+The working notes sketch a possible way out.
+Take a star,
+
+113
+00:08:00.852 --> 00:08:03.458
+and add a second copy of it, magnified by φ.
+
+114
+00:08:04.708 --> 00:08:08.440
+The mirrors stay the same, and the
+coefficients stay golden. A computer
+
+115
+00:08:08.440 --> 00:08:11.844
+check confirmed it in five examples, up to
+eight dimensions.
+
+116
+00:08:13.094 --> 00:08:16.430
+With E8 one gets four hundred and eighty
+points of two different
+
+117
+00:08:16.430 --> 00:08:19.911
+lengths. It is a plan with examples, not yet a
+finished paper.
+
+118
+00:08:22.267 --> 00:08:26.089
+So what is solid here? The ladder of integers,
+the icosians
+
+119
+00:08:26.089 --> 00:08:29.579
+and Klein's polynomials are classical
+mathematics.
+
+120
+00:08:30.829 --> 00:08:34.181
+The papers give the common definition, the
+classification up to
+
+121
+00:08:34.181 --> 00:08:37.623
+dimension four, and exact computations in
+golden arithmetic.
+
+122
+00:08:38.873 --> 00:08:41.425
+The general theory with two lengths is still
+open.
+
+123
+00:08:43.767 --> 00:08:46.706
+Five fold symmetry was never forbidden to
+numbers. It was
+
+124
+00:08:46.706 --> 00:08:49.482
+only forbidden to the grids of ordinary
+crystals.
+
+125
+00:08:50.732 --> 00:08:54.470
+In the next film we double the icosians and
+reach eight dimensions. On the
+
+126
+00:08:54.470 --> 00:08:57.903
+way we lose something, the rule that lets us
+move the brackets.

@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.959
+What if there were no number one? In 1978,
+Susumu Okubo
+
+2
+00:00:03.959 --> 00:00:07.304
+described a product like that, on 3 by 3
+matrices.
+
+3
+00:00:07.654 --> 00:00:11.293
+Entries across the diagonal are conjugate, and
+the diagonal
+
+4
+00:00:11.293 --> 00:00:14.454
+adds up to zero. That leaves eight real
+numbers.
+
+5
+00:00:14.804 --> 00:00:17.291
+Multiply in both orders, weigh the two answers
+with
+
+6
+00:00:17.291 --> 00:00:20.027
+conjugate complex numbers, and correct the
+diagonal.
+
+7
+00:00:20.377 --> 00:00:24.699
+Lengths still multiply. But no matrix plays
+the part of the number one.
+
+8
+00:00:26.000 --> 00:00:29.567
+Let's try it on two matrices made only of
+zeros and ones.
+
+9
+00:00:29.917 --> 00:00:34.067
+The two ordinary products have a single one
+each, in opposite corners.
+
+10
+00:00:34.417 --> 00:00:37.457
+And what comes out is not made of ones. We see
+one half,
+
+11
+00:00:37.457 --> 00:00:39.938
+and a piece with the square root of three.
+
+12
+00:00:41.233 --> 00:00:45.838
+So what do we lose without a one? The
+octonions are the usual multiplication in
+
+13
+00:00:45.838 --> 00:00:50.001
+eight dimensions. In their table, one row
+simply repeats the header.
+
+14
+00:00:50.351 --> 00:00:53.076
+In the Okubo table no row does that. At most
+
+15
+00:00:53.076 --> 00:00:55.568
+six entries out of 240 stay in place.
+
+16
+00:00:55.918 --> 00:00:58.864
+And what do we gain? Take a point y, multiply
+it by x on
+
+17
+00:00:58.864 --> 00:01:01.484
+the left, and then by the same x on the right.
+
+18
+00:01:01.834 --> 00:01:04.489
+You are back at y, for every pair. So we can
+always
+
+19
+00:01:04.489 --> 00:01:06.875
+undo a multiplication, even without a one.
+
+20
+00:01:08.167 --> 00:01:12.245
+And with the right position of the product,
+whole numbers survive too.
+
+21
+00:01:12.245 --> 00:01:15.998
+All 57,600 products of neighbours land on the
+grid called E8.
+
+22
+00:01:17.300 --> 00:01:20.094
+Whole numbers can live without a one. What
+they need
+
+23
+00:01:20.094 --> 00:01:22.550
+is a grid and a multiplication that agree.

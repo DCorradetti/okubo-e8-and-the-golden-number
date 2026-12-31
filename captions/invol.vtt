@@ -1,0 +1,435 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.444
+Take nine points in a 3 by 3 grid, and let the
+grid wrap around at the edges.
+
+2
+00:00:06.644 --> 00:00:10.576
+Any two points lie on exactly one line, and
+there are twelve lines in all.
+
+3
+00:00:11.776 --> 00:00:15.098
+Now go somewhere unrelated: the E8 lattice, in
+eight
+
+4
+00:00:15.098 --> 00:00:18.096
+dimensions, with a strange way to multiply.
+
+5
+00:00:19.296 --> 00:00:22.592
+It has exactly nine symmetries of order two,
+and exactly twelve
+
+6
+00:00:22.592 --> 00:00:25.563
+nonzero elements that are equal to their own
+square.
+
+7
+00:00:26.763 --> 00:00:29.342
+Nine and twelve. Is that a coincidence? To
+
+8
+00:00:29.342 --> 00:00:31.988
+answer, we follow a recent draft paper.
+
+9
+00:00:40.833 --> 00:00:44.706
+Let's start in the ordinary plane, with points
+in a hexagonal pattern.
+
+10
+00:00:45.906 --> 00:00:49.089
+Here is a way to multiply two arrows. Add
+their angles, and
+
+11
+00:00:49.089 --> 00:00:51.928
+then flip the answer across the horizontal
+axis.
+
+12
+00:00:53.128 --> 00:00:56.212
+Which arrows of length one are equal to their
+own square?
+
+13
+00:00:57.412 --> 00:01:01.454
+Doubling the angle and flipping must bring you
+back.
+
+14
+00:01:01.454 --> 00:01:05.357
+That works at zero, at 120, and at 240
+degrees.
+
+15
+00:01:06.557 --> 00:01:10.167
+Such elements are called idempotents. Here
+they form a triangle, and
+
+16
+00:01:10.167 --> 00:01:13.283
+multiplying two different corners gives you
+the third.
+
+17
+00:01:16.433 --> 00:01:19.385
+Next, look for symmetries of this product that
+undo
+
+18
+00:01:19.385 --> 00:01:22.876
+themselves when done twice. They are called
+involutions.
+
+19
+00:01:24.076 --> 00:01:26.695
+The mirror through a corner is one. It keeps
+that
+
+20
+00:01:26.695 --> 00:01:29.351
+corner in place, and exchanges the other two.
+
+21
+00:01:30.551 --> 00:01:33.704
+Three corners, three mirrors, and there is
+nothing else.
+
+22
+00:01:36.767 --> 00:01:42.442
+In eight dimensions, the E8 lattice has 240
+shortest vectors, called roots.
+
+23
+00:01:43.642 --> 00:01:46.191
+The octonions, an eight dimensional number
+
+24
+00:01:46.191 --> 00:01:48.747
+system, give one way to multiply them.
+
+25
+00:01:49.947 --> 00:01:53.565
+The Okubo product is a twisted version. Flip
+both factors, turn
+
+26
+00:01:53.565 --> 00:01:56.859
+them by a symmetry of order three, and then
+multiply.
+
+27
+00:01:58.059 --> 00:02:00.595
+Nothing here behaves like the number one, and
+yet
+
+28
+00:02:00.595 --> 00:02:03.019
+the product of two roots is always a root.
+
+29
+00:02:04.219 --> 00:02:08.127
+Exactly twelve roots equal their own square.
+They form four copies of our
+
+30
+00:02:08.127 --> 00:02:12.125
+triangle, each one in its own plane, and the
+planes are perpendicular.
+
+31
+00:02:15.467 --> 00:02:18.692
+So what does an involution look like now? In
+each triangle
+
+32
+00:02:18.692 --> 00:02:21.667
+it keeps one corner, and exchanges the other
+two.
+
+33
+00:02:22.867 --> 00:02:26.118
+Think of a lock with four dials. Each dial
+selects one
+
+34
+00:02:26.118 --> 00:02:29.378
+corner out of three, so there are 81
+combinations.
+
+35
+00:02:30.578 --> 00:02:33.382
+Every one of them is a symmetry of the
+lattice. But
+
+36
+00:02:33.382 --> 00:02:35.887
+how many also respect the multiplication?
+
+37
+00:02:37.087 --> 00:02:40.891
+Only nine. Just these nine combinations open
+the lock.
+
+38
+00:02:44.033 --> 00:02:46.582
+Is there a pattern? Number the corners of each
+
+39
+00:02:46.582 --> 00:02:49.436
+triangle zero, one and two, and read the
+dials.
+
+40
+00:02:50.636 --> 00:02:53.476
+The first two are completely free. Call their
+values
+
+41
+00:02:53.476 --> 00:02:55.964
+x and y. Every pair appears exactly once.
+
+42
+00:02:57.164 --> 00:03:00.152
+But then the third must be y minus x, and the
+
+43
+00:03:00.152 --> 00:03:03.257
+fourth must be x plus y, counting modulo 3.
+
+44
+00:03:04.457 --> 00:03:06.961
+Set the first two dials to one and two, and
+the
+
+45
+00:03:06.961 --> 00:03:09.182
+others are forced to be one and zero.
+
+46
+00:03:12.333 --> 00:03:15.386
+Two numbers, x and y, are the coordinates of a
+point.
+
+47
+00:03:15.386 --> 00:03:17.997
+So let's place each involution on a grid.
+
+48
+00:03:19.197 --> 00:03:23.709
+Now pick a single idempotent, and ask which
+involutions leave it in place.
+
+49
+00:03:24.909 --> 00:03:27.971
+For the first triangle, x is fixed, so the
+answer is a
+
+50
+00:03:27.971 --> 00:03:31.225
+column. For the second, y is fixed, and we get
+a row.
+
+51
+00:03:32.425 --> 00:03:34.919
+The other two give the diagonals, which leave
+the
+
+52
+00:03:34.919 --> 00:03:37.409
+grid on one side and come back on the other.
+
+53
+00:03:38.609 --> 00:03:42.008
+So the nine involutions are points, the twelve
+idempotents are
+
+54
+00:03:42.008 --> 00:03:44.945
+lines, and the four triangles are its
+directions.
+
+55
+00:03:46.145 --> 00:03:49.104
+Any two involutions share exactly one
+idempotent,
+
+56
+00:03:49.104 --> 00:03:51.950
+because two points lie on exactly one line.
+
+57
+00:03:55.300 --> 00:03:58.378
+The grid also shows how involutions act on
+each other.
+
+58
+00:03:59.578 --> 00:04:02.662
+Choose one point. Its involution is a half
+turn of the plane
+
+59
+00:04:02.662 --> 00:04:05.636
+around it, which exchanges the other points in
+pairs.
+
+60
+00:04:06.836 --> 00:04:09.296
+Follow it with a half turn around a different
+
+61
+00:04:09.296 --> 00:04:11.952
+point. Together, the two turns make a slide.
+
+62
+00:04:13.152 --> 00:04:16.328
+After three slides, everything is back where
+it began.
+
+63
+00:04:19.667 --> 00:04:23.951
+Stand on one point, and look at the four
+idempotents that pass through it.
+
+64
+00:04:25.151 --> 00:04:27.953
+They are perpendicular. Multiply two of them,
+and you get
+
+65
+00:04:27.953 --> 00:04:30.464
+minus a third one, which depends on the order.
+
+66
+00:04:31.664 --> 00:04:34.194
+Seen from the right direction, these four
+vectors
+
+67
+00:04:34.194 --> 00:04:36.560
+are the corners of a regular tetrahedron.
+
+68
+00:04:37.760 --> 00:04:41.055
+The centre belongs to a vector that acts
+almost like the number
+
+69
+00:04:41.055 --> 00:04:43.972
+one. But that vector is not a point of the
+lattice.
+
+70
+00:04:47.333 --> 00:04:49.876
+How can we find all the symmetries of an
+infinite
+
+71
+00:04:49.876 --> 00:04:52.149
+lattice? The draft looks at its shadow.
+
+72
+00:04:53.349 --> 00:04:56.974
+In the hexagonal pattern, remember only
+whether each coordinate
+
+73
+00:04:56.974 --> 00:05:00.274
+is even or odd. Everything collapses to four
+classes.
+
+74
+00:05:01.474 --> 00:05:04.029
+An arrow and its opposite fall into the same
+
+75
+00:05:04.029 --> 00:05:06.370
+class, so the signs seem to be lost.
+
+76
+00:05:07.570 --> 00:05:10.672
+But squaring brings them back. Opposite arrows
+have the
+
+77
+00:05:10.672 --> 00:05:13.461
+same square, and it is always one of the two.
+
+78
+00:05:14.661 --> 00:05:17.850
+The draft argues that in eight dimensions,
+each symmetry of the
+
+79
+00:05:17.850 --> 00:05:21.240
+shadow comes from exactly one symmetry of the
+lattice product.
+
+80
+00:05:24.600 --> 00:05:30.237
+That shadow has only 256 elements, so a
+computer can search it completely.
+
+81
+00:05:31.437 --> 00:05:35.249
+It finds 216 symmetries of the Okubo product.
+
+82
+00:05:36.449 --> 00:05:40.703
+Exactly nine of them are involutions. They are
+the nine points of our grid.
+
+83
+00:05:44.067 --> 00:05:47.318
+The finite plane is classical, and the twelve
+idempotents
+
+84
+00:05:47.318 --> 00:05:50.305
+and the symmetry group appear in earlier
+papers.
+
+85
+00:05:51.505 --> 00:05:54.341
+The counts, the dials, the lines and the
+products have
+
+86
+00:05:54.341 --> 00:05:57.007
+been checked by computer, in exact arithmetic.
+
+87
+00:05:58.207 --> 00:06:00.865
+And the draft gives the proofs, which cover
+the whole
+
+88
+00:06:00.865 --> 00:06:03.422
+infinite lattice, and not only these examples.
+
+89
+00:06:06.567 --> 00:06:09.184
+So nine and twelve were not a coincidence.
+
+90
+00:06:10.384 --> 00:06:12.741
+A multiplication in eight dimensions hides a
+
+91
+00:06:12.741 --> 00:06:15.026
+picture that you can draw on a napkin.
+
+92
+00:06:16.226 --> 00:06:19.241
+Every point is a symmetry that undoes itself.
+Every
+
+93
+00:06:19.241 --> 00:06:22.033
+line is an element equal to its own square.

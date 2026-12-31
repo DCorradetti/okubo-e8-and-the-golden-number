@@ -1,0 +1,136 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.114
+How can five arrows make a pattern that never
+repeats? Take the
+
+2
+00:00:04.114 --> 00:00:07.296
+fifth roots of unity, five arrows whose sum is
+zero.
+
+3
+00:00:07.646 --> 00:00:12.138
+With whole coefficients they reach a dense
+cloud of points. But every point has
+
+4
+00:00:12.138 --> 00:00:16.204
+a shadow. To find it, send each arrow to the
+one at twice the angle.
+
+5
+00:00:16.554 --> 00:00:18.992
+Keep the points whose shadow falls in the
+right
+
+6
+00:00:18.992 --> 00:00:21.215
+window, and the Penrose tiling appears.
+
+7
+00:00:22.500 --> 00:00:25.759
+There is a clock with five hours hidden in
+this picture. Count your
+
+8
+00:00:25.759 --> 00:00:28.877
+steps along the five arrows, and take the
+total modulo five.
+
+9
+00:00:29.227 --> 00:00:33.187
+De Bruijn noticed that the corners of a
+Penrose tiling show only four of
+
+10
+00:00:33.187 --> 00:00:36.851
+the five hours, and each hour has its own
+pentagon as a window.
+
+11
+00:00:38.167 --> 00:00:41.547
+The hour zero never appears. The hours one and
+four use a small
+
+12
+00:00:41.547 --> 00:00:44.699
+pentagon, and the hours two and three use a
+larger one.
+
+13
+00:00:45.049 --> 00:00:48.850
+The ratio between the two sizes is again the
+golden ratio. So the shadow
+
+14
+00:00:48.850 --> 00:00:52.165
+remembers exactly which corner of the tiling
+it comes from.
+
+15
+00:00:53.467 --> 00:00:56.338
+Where does the clock come from? Behind the
+tiling there is a
+
+16
+00:00:56.338 --> 00:00:59.066
+lattice of four dimensions. Compare it with
+its dual, the
+
+17
+00:00:59.066 --> 00:01:01.276
+points that pair with it in whole numbers.
+
+18
+00:01:01.626 --> 00:01:04.469
+The dual is a little larger, and the
+difference between
+
+19
+00:01:04.469 --> 00:01:07.048
+the two is exactly this clock with five hours.
+
+20
+00:01:07.398 --> 00:01:11.481
+Magnify the picture by φ, and every hour is
+multiplied by three.
+
+21
+00:01:12.767 --> 00:01:15.901
+Start with hour one. Magnify, and it becomes
+hour three.
+
+22
+00:01:15.901 --> 00:01:18.676
+Magnify again, and nine is four on this clock.
+
+23
+00:01:19.026 --> 00:01:21.893
+Then twelve is two, and six is one. After four
+
+24
+00:01:21.893 --> 00:01:25.084
+magnifications, every hour is back in its
+place.
+
+25
+00:01:26.400 --> 00:01:29.870
+The dual has a physical meaning. Add the waves
+scattered by all
+
+26
+00:01:29.870 --> 00:01:33.155
+the points of the tiling. Almost everywhere
+they cancel.
+
+27
+00:01:33.505 --> 00:01:37.640
+But at the points labelled by the dual lattice
+they add up. This picture is computed
+
+28
+00:01:37.640 --> 00:01:41.336
+from a few thousand points, and the ten bright
+spots are already there.

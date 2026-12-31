@@ -1,0 +1,173 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.994
+Take nine points in a 3 by 3 grid, and let the
+grid wrap around at the edges.
+
+2
+00:00:05.344 --> 00:00:09.226
+Any two points lie on exactly one line, and
+there are twelve lines in all.
+
+3
+00:00:09.576 --> 00:00:12.898
+Now go somewhere unrelated: the E8 lattice, in
+eight
+
+4
+00:00:12.898 --> 00:00:15.846
+dimensions, with a strange way to multiply.
+
+5
+00:00:16.196 --> 00:00:19.492
+It has exactly nine symmetries of order two,
+and exactly twelve
+
+6
+00:00:19.492 --> 00:00:22.413
+nonzero elements that are equal to their own
+square.
+
+7
+00:00:22.763 --> 00:00:25.424
+Nine and twelve. Is that a coincidence?
+
+8
+00:00:26.733 --> 00:00:30.530
+To see what these elements are, start in the
+plane, and multiply two
+
+9
+00:00:30.530 --> 00:00:34.135
+arrows like this. Add their angles, and then
+flip the answer.
+
+10
+00:00:34.485 --> 00:00:38.527
+Doubling the angle and flipping must bring you
+back.
+
+11
+00:00:38.527 --> 00:00:42.380
+That works at zero, at 120, and at 240
+degrees.
+
+12
+00:00:42.730 --> 00:00:46.340
+Such elements are called idempotents. Here
+they form a triangle, and
+
+13
+00:00:46.340 --> 00:00:49.407
+multiplying two different corners gives you
+the third.
+
+14
+00:00:50.700 --> 00:00:54.806
+In eight dimensions there are twelve such
+elements. They form four copies of our
+
+15
+00:00:54.806 --> 00:00:58.598
+triangle, each one in its own plane, and the
+planes are perpendicular.
+
+16
+00:00:59.900 --> 00:01:02.778
+And a symmetry of order two? In each triangle
+it keeps
+
+17
+00:01:02.778 --> 00:01:05.109
+one corner, and exchanges the other two.
+
+18
+00:01:05.459 --> 00:01:08.711
+Think of a lock with four dials. Each dial
+selects one
+
+19
+00:01:08.711 --> 00:01:11.921
+corner out of three, so there are 81
+combinations.
+
+20
+00:01:12.271 --> 00:01:15.075
+Every one of them is a symmetry of the
+lattice. But
+
+21
+00:01:15.075 --> 00:01:17.529
+how many also respect the multiplication?
+
+22
+00:01:17.879 --> 00:01:21.634
+Only nine. Just these nine combinations open
+the lock.
+
+23
+00:01:22.933 --> 00:01:25.986
+Two numbers, x and y, are the coordinates of a
+point.
+
+24
+00:01:25.986 --> 00:01:28.547
+So let's place each involution on a grid.
+
+25
+00:01:28.897 --> 00:01:33.359
+Now pick a single idempotent, and ask which
+involutions leave it in place.
+
+26
+00:01:33.709 --> 00:01:36.771
+For the first triangle, x is fixed, so the
+answer is a
+
+27
+00:01:36.771 --> 00:01:39.975
+column. For the second, y is fixed, and we get
+a row.
+
+28
+00:01:40.325 --> 00:01:42.819
+The other two give the diagonals, which leave
+the
+
+29
+00:01:42.819 --> 00:01:45.259
+grid on one side and come back on the other.
+
+30
+00:01:45.609 --> 00:01:49.008
+So the nine involutions are points, the twelve
+idempotents are
+
+31
+00:01:49.008 --> 00:01:51.895
+lines, and the four triangles are its
+directions.
+
+32
+00:01:52.245 --> 00:01:55.204
+Any two involutions share exactly one
+idempotent,
+
+33
+00:01:55.204 --> 00:01:58.000
+because two points lie on exactly one line.
+
+34
+00:01:59.300 --> 00:02:01.868
+So nine and twelve were not a coincidence.
+
+35
+00:02:02.218 --> 00:02:05.356
+A recent draft paper finds, inside a
+multiplication in eight
+
+36
+00:02:05.356 --> 00:02:08.275
+dimensions, a picture that you can draw on a
+napkin.

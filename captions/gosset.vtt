@@ -1,0 +1,425 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.308
+Stand on one point of a regular lattice, and
+look around. The
+
+2
+00:00:04.308 --> 00:00:07.630
+other points sit in layers, like the skins of
+an onion.
+
+3
+00:00:08.660 --> 00:00:12.171
+In eight dimensions there is a lattice called
+
+4
+00:00:12.171 --> 00:00:15.152
+E8. Its first layer has 240 points.
+
+5
+00:00:16.183 --> 00:00:23.277
+Then come 2,160, then 6,720, then 17,520.
+
+6
+00:00:24.307 --> 00:00:27.493
+The numbers look arbitrary. Yet behind each of
+the first three
+
+7
+00:00:27.493 --> 00:00:30.466
+layers there is a single point, and a set of
+mirrors.
+
+8
+00:00:39.300 --> 00:00:43.972
+Let's practise in the plane. Pack equal coins
+tightly, and mark their centres.
+
+9
+00:00:45.002 --> 00:00:49.392
+Around the central coin there are six nearest
+ones. That is the first layer.
+
+10
+00:00:50.423 --> 00:00:53.908
+A little further out there are six more, and
+then another six.
+
+11
+00:00:54.938 --> 00:00:58.788
+The next layer has twelve points. Why twelve,
+after three sixes?
+
+12
+00:01:01.633 --> 00:01:04.559
+The pattern has six mirror lines through its
+centre.
+
+13
+00:01:04.559 --> 00:01:07.285
+They cut the plane into twelve equal wedges.
+
+14
+00:01:08.315 --> 00:01:12.527
+Keep just one wedge, and let the mirrors do
+the rest. This is a kaleidoscope.
+
+15
+00:01:13.557 --> 00:01:17.532
+A point inside the wedge has twelve images,
+one in each wedge.
+
+16
+00:01:18.562 --> 00:01:21.595
+A point on a mirror is its own reflection
+there. Its
+
+17
+00:01:21.595 --> 00:01:24.294
+images meet in pairs, and we see only six.
+
+18
+00:01:25.324 --> 00:01:28.891
+So each of these layers is one point of the
+wedge, repeated. The
+
+19
+00:01:28.891 --> 00:01:31.927
+mirrors carry any point of the layer to any
+other.
+
+20
+00:01:34.867 --> 00:01:37.365
+It doesn't last forever. At seven times the
+first
+
+21
+00:01:37.365 --> 00:01:39.909
+distance there is a layer of eighteen points.
+
+22
+00:01:40.939 --> 00:01:44.054
+Eighteen is six plus twelve. The wedge holds
+two points
+
+23
+00:01:44.054 --> 00:01:46.739
+of that layer, and no mirror can join them.
+
+24
+00:01:47.769 --> 00:01:50.669
+So here is the question for any lattice. How
+many
+
+25
+00:01:50.669 --> 00:01:53.168
+points of each layer are in one wedge?
+
+26
+00:01:56.033 --> 00:01:58.694
+The same idea works in three dimensions. The
+
+27
+00:01:58.694 --> 00:02:01.545
+mirrors of a cube cut space into 48 wedges.
+
+28
+00:02:02.575 --> 00:02:04.855
+Put a point on an edge of a wedge, where two
+
+29
+00:02:04.855 --> 00:02:07.125
+walls meet, and it has very few images.
+
+30
+00:02:08.156 --> 00:02:11.554
+One edge gives the eight corners of a cube.
+Another gives an
+
+31
+00:02:11.554 --> 00:02:15.429
+octahedron, and the third gives the middles of
+the twelve sides.
+
+32
+00:02:18.267 --> 00:02:21.008
+Now to eight dimensions. A recent draft paper
+
+33
+00:02:21.008 --> 00:02:23.452
+follows the first four layers of E8.
+
+34
+00:02:24.482 --> 00:02:27.251
+A point is a list of eight numbers, all whole
+or all
+
+35
+00:02:27.251 --> 00:02:30.163
+halves of odd numbers, and their sum must be
+even.
+
+36
+00:02:31.193 --> 00:02:34.928
+What is closest to zero? Take two entries
+equal to plus or minus
+
+37
+00:02:34.928 --> 00:02:38.153
+one. There are 28 places, and four choices of
+sign.
+
+38
+00:02:39.184 --> 00:02:45.624
+That gives 112. Eight halves, with an even
+number of minus signs, give 128 more.
+
+39
+00:02:46.655 --> 00:02:51.901
+Together they make 240, all at the same
+distance. The first layer is complete.
+
+40
+00:02:54.867 --> 00:02:57.364
+We can't see eight dimensions, but we can
+watch the
+
+41
+00:02:57.364 --> 00:02:59.524
+shadow of these points while they turn.
+
+42
+00:03:00.554 --> 00:03:02.940
+From the right direction the shadow is
+perfectly
+
+43
+00:03:02.940 --> 00:03:05.427
+ordered. It has eight rings of thirty points.
+
+44
+00:03:06.458 --> 00:03:09.142
+They are the corners of a famous shape, the
+
+45
+00:03:09.142 --> 00:03:11.826
+Gosset polytope, described around 1900.
+
+46
+00:03:14.667 --> 00:03:18.975
+How large are the next layers? There is a
+classical rule, and it is simple.
+
+47
+00:03:20.006 --> 00:03:23.438
+Take the number of the layer, find its
+divisors,
+
+48
+00:03:23.438 --> 00:03:26.548
+cube them and add. Then multiply by 240.
+
+49
+00:03:27.578 --> 00:03:32.239
+For layer two, one plus eight is nine, and we
+get 2,160.
+
+50
+00:03:33.269 --> 00:03:39.142
+For layer three, one plus 27 is 28. For layer
+four, the sum is 73.
+
+51
+00:03:42.000 --> 00:03:45.660
+But a size is not a shape. For the shape, we
+need the mirrors.
+
+52
+00:03:46.690 --> 00:03:49.982
+Each pair of opposite points in the first
+layer defines a mirror,
+
+53
+00:03:49.982 --> 00:03:53.424
+halfway between them. Reflect, and the layer
+falls onto itself.
+
+54
+00:03:54.454 --> 00:03:57.572
+Together these mirrors cut the space into
+almost 700
+
+55
+00:03:57.572 --> 00:04:00.941
+million wedges. But each wedge has only eight
+walls.
+
+56
+00:04:01.971 --> 00:04:04.884
+In this diagram the walls are dots. Two dots
+are
+
+57
+00:04:04.884 --> 00:04:07.865
+joined when their mirrors meet at 60 degrees.
+
+58
+00:04:10.700 --> 00:04:14.447
+Now choose one dot, and take a point that lies
+on all the walls
+
+59
+00:04:14.447 --> 00:04:17.612
+except that one. It sits on an edge of the
+wedge.
+
+60
+00:04:18.642 --> 00:04:23.581
+At the end of the long arm, the images are the
+240 points of the first layer.
+
+61
+00:04:24.612 --> 00:04:27.967
+At the end of the middle arm, they are the
+whole second layer.
+
+62
+00:04:28.997 --> 00:04:32.581
+One step before the long end, they are the
+whole third layer.
+
+63
+00:04:35.633 --> 00:04:38.860
+The third layer has a lovely description. Each
+corner of
+
+64
+00:04:38.860 --> 00:04:41.760
+the Gosset polytope has 56 nearest neighbours.
+
+65
+00:04:42.790 --> 00:04:49.175
+240 times 56, divided by two, is 6,720 edges.
+
+66
+00:04:50.205 --> 00:04:54.294
+Take the middle of every edge, stretch the
+picture, and you get the third layer.
+
+67
+00:04:55.324 --> 00:04:57.396
+The coins did the same. The middles of the
+
+68
+00:04:57.396 --> 00:04:59.520
+first hexagon point to the second one.
+
+69
+00:05:02.467 --> 00:05:05.255
+The fourth layer is different, for a good
+reason. Double a
+
+70
+00:05:05.255 --> 00:05:08.005
+point of the first layer, and it lands exactly
+here.
+
+71
+00:05:09.035 --> 00:05:13.900
+Take away these 240, and 17,280 points remain.
+
+72
+00:05:14.931 --> 00:05:18.621
+They are the images of one point, at the end
+of the short arm. So the
+
+73
+00:05:18.621 --> 00:05:21.920
+three ends of the diagram give three classical
+polytopes.
+
+74
+00:05:24.867 --> 00:05:27.445
+And after that? The paper stops at layer four,
+
+75
+00:05:27.445 --> 00:05:29.826
+but for this film we went on counting.
+
+76
+00:05:30.856 --> 00:05:34.101
+Layers five and six are again one point each.
+In layer seven
+
+77
+00:05:34.101 --> 00:05:37.163
+the wedge holds two points, and neither is a
+double.
+
+78
+00:05:40.100 --> 00:05:43.555
+One last look inside the Gosset polytope. Its
+corners can be
+
+79
+00:05:43.555 --> 00:05:46.915
+shared among ten smaller shapes, with 24
+corners each.
+
+80
+00:05:47.945 --> 00:05:52.705
+Each one is a 24-cell, a regular shape that
+exists only in four dimensions.
+
+81
+00:05:53.735 --> 00:05:56.565
+One uses the first four coordinates, and one
+uses the
+
+82
+00:05:56.565 --> 00:05:59.272
+last four. The other eight mix the two halves.
+
+83
+00:06:02.233 --> 00:06:05.155
+How sure are we? The lattice, the counting
+rule, the
+
+84
+00:06:05.155 --> 00:06:07.821
+polytopes and the ten pieces are classical.
+
+85
+00:06:08.851 --> 00:06:11.496
+The draft checks the four layers and the ten
+pieces by
+
+86
+00:06:11.496 --> 00:06:14.342
+computer, and we repeated those checks for
+this film.
+
+87
+00:06:15.372 --> 00:06:18.539
+And the draft leaves a question open. In how
+many truly
+
+88
+00:06:18.539 --> 00:06:21.208
+different ways can we find ten such cells?
+
+89
+00:06:24.067 --> 00:06:28.336
+So this is the onion in eight dimensions, with
+thousands of points in its skins.
+
+90
+00:06:29.367 --> 00:06:32.345
+Look into one wedge, and each of the first
+three layers
+
+91
+00:06:32.345 --> 00:06:34.924
+is a single point. The mirrors do the rest.

@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.819
+Two hundred and forty. This is the number of
+points in the most
+
+2
+00:00:03.819 --> 00:00:07.232
+symmetric star of eight-dimensional space, the
+one called E8.
+
+3
+00:00:07.582 --> 00:00:11.520
+There is a second way to reach two hundred and
+forty. Take the 600-cell,
+
+4
+00:00:11.520 --> 00:00:15.056
+with its one hundred and twenty corners, and
+use two of them.
+
+5
+00:00:15.406 --> 00:00:18.384
+The count is the same, but the two stars are
+very different.
+
+6
+00:00:18.384 --> 00:00:21.164
+And the second one, as we will see, refuses to
+grow.
+
+7
+00:00:22.467 --> 00:00:27.257
+The recipe is due to Cayley and Dickson. Take
+a new unit whose square is minus one,
+
+8
+00:00:27.257 --> 00:00:31.439
+and consider pairs of icosians, one plain and
+one times the new unit.
+
+9
+00:00:31.789 --> 00:00:35.528
+The product follows a fixed rule, with two
+conjugations in the right
+
+10
+00:00:35.528 --> 00:00:38.808
+places. If the entries are icosians, so are
+the results.
+
+11
+00:00:39.158 --> 00:00:42.921
+So we have a ring of golden octonions. It
+needs eight building
+
+12
+00:00:42.921 --> 00:00:46.276
+blocks over the golden integers, four for each
+copy.
+
+13
+00:00:47.567 --> 00:00:51.963
+Now compare with E8. The classical octonion
+integers also have two hundred and
+
+14
+00:00:51.963 --> 00:00:56.222
+forty units, but there all the points belong
+to a single connected star.
+
+15
+00:00:56.572 --> 00:01:00.255
+So it is natural to hope that our golden ring
+is only a part of something
+
+16
+00:01:00.255 --> 00:01:03.987
+larger. Perhaps a few extra points could glue
+the two halves together.
+
+17
+00:01:05.300 --> 00:01:09.136
+To test this hope we need a tool, the dual.
+Take all the points whose
+
+18
+00:01:09.136 --> 00:01:12.394
+pairing with every golden octonion is a golden
+integer.
+
+19
+00:01:12.744 --> 00:01:15.684
+Any larger ring of the same kind must live
+inside the dual,
+
+20
+00:01:15.684 --> 00:01:18.624
+because its points have to pair well with the
+old ones.
+
+21
+00:01:18.974 --> 00:01:21.915
+So we compute it. The table of all the
+pairings has a
+
+22
+00:01:21.915 --> 00:01:25.110
+determinant, and here the determinant is a
+power of φ.
+
+23
+00:01:26.400 --> 00:01:31.732
+A power of φ is a unit, so nothing new can
+appear. The dual is the ring itself.
+
+24
+00:01:32.082 --> 00:01:35.957
+Here is the whole argument in one picture. A
+larger ring would have to sit
+
+25
+00:01:35.957 --> 00:01:39.927
+between the ring and its dual, and between
+them there is no room at all.
+
+26
+00:01:40.277 --> 00:01:43.793
+The golden octonions are already as large as
+they can be. In this
+
+27
+00:01:43.793 --> 00:01:47.077
+strict form, the dream of a larger golden star
+ends here.
+
+28
+00:01:48.367 --> 00:01:51.837
+Compare this with Hurwitz. For the quaternions
+with whole
+
+29
+00:01:51.837 --> 00:01:55.689
+coordinates the same determinant is sixteen, a
+power of two.
+
+30
+00:01:56.039 --> 00:02:00.697
+So at the prime two there was room, and the
+half integers filled it. In the golden
+
+31
+00:02:00.697 --> 00:02:04.930
+case the determinant is φ to the fourth power,
+and no prime divides it.
+
+32
+00:02:06.233 --> 00:02:10.203
+Two stars, two hundred and forty points, and
+no room for one more.
+
+33
+00:02:10.203 --> 00:02:13.951
+Sometimes the most informative answer in
+mathematics is no.

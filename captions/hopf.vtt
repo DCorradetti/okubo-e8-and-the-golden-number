@@ -1,0 +1,453 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.670
+Here is a way to fill space with circles, so
+that no
+
+2
+00:00:03.670 --> 00:00:06.157
+two of them touch, and any two are linked.
+
+3
+00:00:07.133 --> 00:00:09.873
+Every point of space lies on exactly one, and
+one circle
+
+4
+00:00:09.873 --> 00:00:12.422
+is so large that it looks like a straight
+line.
+
+5
+00:00:13.398 --> 00:00:16.654
+Now suppose that space has only 24 points, or
+
+6
+00:00:16.654 --> 00:00:19.798
+120. What is left of the linked circles?
+
+7
+00:00:28.533 --> 00:00:31.083
+The natural home of this pattern is a sphere
+with
+
+8
+00:00:31.083 --> 00:00:33.570
+three dimensions, inside a space with four.
+
+9
+00:00:34.546 --> 00:00:37.626
+A point there is a pair of complex numbers, x
+and y,
+
+10
+00:00:37.626 --> 00:00:40.245
+and their squared lengths add up to one.
+
+11
+00:00:41.221 --> 00:00:44.478
+To see it, we project from one point, as in
+some maps of
+
+12
+00:00:44.478 --> 00:00:47.520
+the Earth. Circles are still circles on the
+map.
+
+13
+00:00:50.267 --> 00:00:53.208
+Now turn x and y together, by the same angle.
+The
+
+14
+00:00:53.208 --> 00:00:55.979
+point runs along a circle, and comes back.
+
+15
+00:00:56.955 --> 00:01:00.378
+What never changes is the ratio, x divided by
+y. It is one
+
+16
+00:01:00.378 --> 00:01:03.816
+complex number, so it's a point on an ordinary
+sphere.
+
+17
+00:01:04.792 --> 00:01:07.453
+So every circle above has a single point
+below.
+
+18
+00:01:07.453 --> 00:01:09.798
+Move the point, and the circle moves.
+
+19
+00:01:10.774 --> 00:01:14.724
+Two different points below always give two
+linked circles above.
+
+20
+00:01:15.700 --> 00:01:19.730
+When the point goes around a parallel, the
+circles sweep out a torus.
+
+21
+00:01:20.706 --> 00:01:24.539
+This is the Hopf fibration, from 1931. The
+circles are
+
+22
+00:01:24.539 --> 00:01:27.982
+the fibres, and the sphere below is the base.
+
+23
+00:01:31.033 --> 00:01:33.380
+How much of this can a finite set of points
+
+24
+00:01:33.380 --> 00:01:36.031
+remember? Let's follow a recent draft paper.
+
+25
+00:01:37.007 --> 00:01:40.827
+Instead of all the turns, allow only four, the
+powers of i.
+
+26
+00:01:41.803 --> 00:01:45.843
+Take x and y both equal to one plus i, over
+two. Multiply by
+
+27
+00:01:45.843 --> 00:01:49.190
+i, and both become minus one plus i, over two.
+
+28
+00:01:50.166 --> 00:01:53.205
+After four steps we are back. The circle has
+become a
+
+29
+00:01:53.205 --> 00:01:55.921
+square, and the ratio was one all the time.
+
+30
+00:01:58.767 --> 00:02:02.173
+In four dimensions there is a regular solid
+with 24 corners, and it has
+
+31
+00:02:02.173 --> 00:02:05.157
+no relative in our three. Our four points are
+among them.
+
+32
+00:02:06.133 --> 00:02:09.142
+Multiply every corner by i, and you land on
+corners
+
+33
+00:02:09.142 --> 00:02:12.106
+again. So the corners must split into squares.
+
+34
+00:02:13.082 --> 00:02:17.980
+Twenty four divided by four is six. Six
+squares, on six linked circles.
+
+35
+00:02:18.956 --> 00:02:21.252
+And the six points below are not scattered.
+
+36
+00:02:21.252 --> 00:02:23.532
+They are the corners of an octahedron.
+
+37
+00:02:26.567 --> 00:02:30.312
+Now let the turns go around a different axis,
+and allow six of them.
+
+38
+00:02:31.288 --> 00:02:34.406
+The same 24 corners regroup into four
+hexagons,
+
+39
+00:02:34.406 --> 00:02:36.978
+and the base becomes a tetrahedron.
+
+40
+00:02:37.954 --> 00:02:41.387
+The points have not moved. Only the circles
+through them are new.
+
+41
+00:02:44.233 --> 00:02:46.927
+Why is the base so regular? Because these
+points
+
+42
+00:02:46.927 --> 00:02:49.422
+can be multiplied. They are quaternions.
+
+43
+00:02:50.398 --> 00:02:53.972
+For quaternions the order matters. For
+example, i
+
+44
+00:02:53.972 --> 00:02:57.067
+times j is k, but j times i is minus k.
+
+45
+00:02:58.043 --> 00:03:02.333
+Multiply on the left by a turn, and each point
+slides along its own circle.
+
+46
+00:03:03.309 --> 00:03:06.483
+Multiply on the right, and whole circles
+change places,
+
+47
+00:03:06.483 --> 00:03:09.099
+while the base rotates like a solid ball.
+
+48
+00:03:10.075 --> 00:03:13.908
+Our corners form a finite group. So each fibre
+is the orbit of a
+
+49
+00:03:13.908 --> 00:03:17.152
+few turns, and the base is the orbit of one
+point.
+
+50
+00:03:20.200 --> 00:03:25.662
+The same principle works for a larger group,
+the 120 corners of the 600-cell.
+
+51
+00:03:26.638 --> 00:03:30.979
+With ten turns around a fivefold axis, they
+fall into twelve decagons.
+
+52
+00:03:31.955 --> 00:03:34.563
+Twelve circles, every two of them linked, and
+
+53
+00:03:34.563 --> 00:03:37.189
+below them the corners of an icosahedron.
+
+54
+00:03:38.165 --> 00:03:41.295
+Around a threefold axis we get twenty hexagons
+over a
+
+55
+00:03:41.295 --> 00:03:44.853
+dodecahedron, and around a twofold axis,
+thirty squares.
+
+56
+00:03:45.829 --> 00:03:48.387
+Physicists have used the picture with decagons
+to
+
+57
+00:03:48.387 --> 00:03:50.882
+study how atoms pack in metals and glasses.
+
+58
+00:03:53.933 --> 00:03:56.858
+Now go up one floor. Let x and y be
+quaternions
+
+59
+00:03:56.858 --> 00:03:59.908
+themselves, so a point has eight coordinates.
+
+60
+00:04:00.884 --> 00:04:05.534
+Multiply both on the right by the same
+quaternion, and it cancels in the ratio.
+
+61
+00:04:06.510 --> 00:04:11.730
+Eight dimensions have a famous solid with 240
+corners, the Gosset polytope.
+
+62
+00:04:12.706 --> 00:04:16.108
+Sort its corners by their ratio, and they fall
+into ten
+
+63
+00:04:16.108 --> 00:04:18.956
+groups. Each one is a copy of our 24 cell.
+
+64
+00:04:19.932 --> 00:04:23.249
+The ten points below form the five dimensional
+cousin of the
+
+65
+00:04:23.249 --> 00:04:27.148
+octahedron. Each is joined to all the others,
+except its opposite.
+
+66
+00:04:30.200 --> 00:04:32.578
+But we know how to cut a 24 cell into six
+
+67
+00:04:32.578 --> 00:04:35.323
+squares. So let's do it in all ten of them.
+
+68
+00:04:36.299 --> 00:04:40.681
+Ten times six is sixty. Sixty squares make up
+the whole polytope.
+
+69
+00:04:41.657 --> 00:04:44.688
+Now there is a choice. Inside each fibre,
+should the
+
+70
+00:04:44.688 --> 00:04:47.445
+turn by i act on the left, or on the right?
+
+71
+00:04:48.421 --> 00:04:50.999
+For a single 24 cell it makes no difference.
+One
+
+72
+00:04:50.999 --> 00:04:53.451
+picture is the mirror image of the other.
+
+73
+00:04:56.300 --> 00:04:59.259
+So let's test both on the whole polytope. For
+each square,
+
+74
+00:04:59.259 --> 00:05:01.907
+count the squares that are perpendicular to
+it.
+
+75
+00:05:02.883 --> 00:05:05.333
+With i on the right, every one of the sixty
+
+76
+00:05:05.333 --> 00:05:07.975
+squares has fifteen. No square is special.
+
+77
+00:05:08.951 --> 00:05:12.504
+With i on the left, twelve squares have
+fifteen, but the
+
+78
+00:05:12.504 --> 00:05:15.926
+other 48 have only eleven. The symmetry is
+broken.
+
+79
+00:05:16.902 --> 00:05:20.597
+The ratio knew it already. The right side is
+the side that cancels,
+
+80
+00:05:20.597 --> 00:05:23.880
+so there a single turn works in all the fibres
+at once.
+
+81
+00:05:27.033 --> 00:05:30.688
+On the right, everything fits together in two
+steps. First forget
+
+82
+00:05:30.688 --> 00:05:33.918
+the turn by i, and sixty squares become sixty
+points.
+
+83
+00:05:34.894 --> 00:05:39.694
+They live in a space of six dimensions, known
+to physicists as twistor space.
+
+84
+00:05:40.669 --> 00:05:44.195
+Then forget the rest of the quaternion. The
+sixty points sit on
+
+85
+00:05:44.195 --> 00:05:47.244
+ten spheres, six on each, and only the ten
+remain.
+
+86
+00:05:48.220 --> 00:05:50.985
+On every sphere the six points form an
+octahedron,
+
+87
+00:05:50.985 --> 00:05:53.614
+the same one that we met under the 24 cell.
+
+88
+00:05:56.767 --> 00:06:00.476
+So, where do we stand? The Hopf fibrations,
+and most of these
+
+89
+00:06:00.476 --> 00:06:03.767
+decompositions, were known long before this
+paper.
+
+90
+00:06:04.743 --> 00:06:07.706
+The draft derives them from one principle, and
+checks every
+
+91
+00:06:07.706 --> 00:06:10.568
+explicit statement by computer, in exact
+arithmetic.
+
+92
+00:06:11.544 --> 00:06:15.456
+Some questions stay open. What is the full
+symmetry group of the sixty
+
+93
+00:06:15.456 --> 00:06:19.505
+squares? And what happens in sixteen
+dimensions, with the octonions?
+
+94
+00:06:22.367 --> 00:06:24.872
+The linked circles need infinitely many
+points.
+
+95
+00:06:24.872 --> 00:06:27.042
+A finite group keeps their skeleton.
+
+96
+00:06:28.018 --> 00:06:31.741
+Squares, hexagons and decagons above, regular
+solids
+
+97
+00:06:31.741 --> 00:06:34.926
+below, and one simple ratio between them.

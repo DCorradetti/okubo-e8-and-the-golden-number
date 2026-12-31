@@ -1,0 +1,131 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.609
+Each time we double the number of coordinates,
+we pay with a rule of
+
+2
+00:00:03.609 --> 00:00:07.100
+arithmetic. From real to complex numbers, we
+lose the order on the line.
+
+3
+00:00:07.450 --> 00:00:10.203
+From complex numbers to quaternions, the order
+of the
+
+4
+00:00:10.203 --> 00:00:13.215
+factors starts to matter. Turn a book around
+two axes, and
+
+5
+00:00:13.215 --> 00:00:15.908
+the final position depends on which comes
+first.
+
+6
+00:00:16.258 --> 00:00:20.449
+From quaternions to octonions, we lose the
+freedom to move the brackets.
+
+7
+00:00:21.733 --> 00:00:25.838
+What survives all these losses is the size.
+The size of a product is the
+
+8
+00:00:25.838 --> 00:00:29.630
+product of the sizes, and this is what makes
+division possible.
+
+9
+00:00:29.980 --> 00:00:33.354
+Hurwitz proved that this can happen only with
+one, two, four or
+
+10
+00:00:33.354 --> 00:00:36.608
+eight coordinates. The octonions are the end
+of the road.
+
+11
+00:00:37.900 --> 00:00:42.781
+Octonions have seven imaginary units, and this
+little diagram, the Fano plane,
+
+12
+00:00:42.781 --> 00:00:47.362
+tells us how to multiply them. Each line is a
+copy of the quaternions.
+
+13
+00:00:47.712 --> 00:00:51.246
+On one line the brackets do not matter. Take
+three units that are
+
+14
+00:00:51.246 --> 00:00:54.436
+not on a line, move the brackets, and the sign
+changes.
+
+15
+00:00:55.733 --> 00:01:00.350
+The same happens when the coordinates are
+golden integers. Take i, j and the new
+
+16
+00:01:00.350 --> 00:01:04.475
+unit. Multiply with the brackets on the left,
+and then on the right.
+
+17
+00:01:04.825 --> 00:01:07.959
+The two results are opposite. Their difference
+is twice k
+
+18
+00:01:07.959 --> 00:01:11.129
+times the new unit, so the brackets cannot be
+ignored.
+
+19
+00:01:11.479 --> 00:01:14.993
+Inside the first copy nothing happens, because
+quaternions are
+
+20
+00:01:14.993 --> 00:01:18.934
+associative. The trouble starts as soon as the
+second copy enters.
+
+21
+00:01:20.233 --> 00:01:23.269
+How often does it happen? A draft paper
+proposes to measure
+
+22
+00:01:23.269 --> 00:01:25.991
+the size of this difference for triples of
+units.
+
+23
+00:01:26.341 --> 00:01:30.611
+For this film we computed the full table,
+almost fourteen million triples. In
+
+24
+00:01:30.611 --> 00:01:34.471
+about nineteen cases out of a hundred, the
+brackets do not matter.
+
+25
+00:01:34.821 --> 00:01:38.134
+In all the other cases the difference has only
+eight possible
+
+26
+00:01:38.134 --> 00:01:40.995
+sizes, and every one of them is a golden
+integer.

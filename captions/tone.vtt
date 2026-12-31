@@ -1,0 +1,456 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.733
+Here are two strings. One is nine units long,
+and the other is eight.
+
+2
+00:00:06.933 --> 00:00:11.066
+Pluck them, and you hear a whole tone, the
+step that goes from do to re.
+
+3
+00:00:12.266 --> 00:00:15.486
+The same neighbours, eight and nine, separate
+two rare
+
+4
+00:00:15.486 --> 00:00:18.120
+ways of multiplying in eight dimensions.
+
+5
+00:00:19.320 --> 00:00:21.433
+And they come back as weights in a quantum
+
+6
+00:00:21.433 --> 00:00:23.898
+measurement. We follow a recent draft paper.
+
+7
+00:00:32.633 --> 00:00:36.194
+Start with three points on a circle, and write
+a number on each of them.
+
+8
+00:00:37.394 --> 00:00:41.827
+Fourier's idea is that any such pattern is a
+chord, a sum of pure notes.
+
+9
+00:00:43.027 --> 00:00:45.963
+On three points, one note is constant. The
+other two
+
+10
+00:00:45.963 --> 00:00:48.867
+turn around the circle, in opposite
+directions.
+
+11
+00:00:50.067 --> 00:00:52.837
+If the numbers add up to zero, the constant
+note is
+
+12
+00:00:52.837 --> 00:00:55.315
+silent, and only the turning ones remain.
+
+13
+00:00:58.167 --> 00:01:03.212
+Now a small game. Take one, minus one, zero,
+and also one, one, minus two.
+
+14
+00:01:04.412 --> 00:01:07.414
+Multiply them position by position, then
+subtract
+
+15
+00:01:07.414 --> 00:01:09.930
+the average. Here it is already zero.
+
+16
+00:01:11.130 --> 00:01:14.069
+Look at the energy, the sum of the squares.
+Two and
+
+17
+00:01:14.069 --> 00:01:16.797
+six give two, their product divided by six.
+
+18
+00:01:17.997 --> 00:01:20.943
+Is it luck? Try three, minus one, minus two.
+Now
+
+19
+00:01:20.943 --> 00:01:23.587
+the average is two, and we subtract it.
+
+20
+00:01:24.787 --> 00:01:28.981
+The energies are fourteen and six, and we get
+fourteen. The rule holds again.
+
+21
+00:01:32.133 --> 00:01:34.968
+It always works. A triple with sum zero is
+really an
+
+22
+00:01:34.968 --> 00:01:37.726
+arrow, the size and phase of its turning note.
+
+23
+00:01:38.926 --> 00:01:42.124
+When two patterns are multiplied, lengths
+multiply
+
+24
+00:01:42.124 --> 00:01:44.868
+and angles add, as for complex numbers.
+
+25
+00:01:46.068 --> 00:01:49.132
+On three points, two steps forward are one
+step back,
+
+26
+00:01:49.132 --> 00:01:51.636
+so the result lands on the mirror note.
+
+27
+00:01:52.836 --> 00:01:55.380
+A note times its own mirror would give the
+constant
+
+28
+00:01:55.380 --> 00:01:57.576
+note. Subtracting the average mutes it.
+
+29
+00:02:00.533 --> 00:02:03.626
+Which other grids that wrap around have a
+product like this,
+
+30
+00:02:03.626 --> 00:02:06.351
+where energies multiply and no point is
+special?
+
+31
+00:02:07.551 --> 00:02:10.877
+For the notes, this means something simple.
+Two notes meet,
+
+32
+00:02:10.877 --> 00:02:13.664
+and you hear a single note, with some weight.
+
+33
+00:02:16.600 --> 00:02:19.790
+If every note may sound, the draft argues that
+only three
+
+34
+00:02:19.790 --> 00:02:22.614
+shapes work. Two points, a square, and a cube.
+
+35
+00:02:23.814 --> 00:02:26.939
+They carry the complex numbers, the
+quaternions and the
+
+36
+00:02:26.939 --> 00:02:30.143
+octonions, which are numbers with eight
+coordinates.
+
+37
+00:02:31.343 --> 00:02:34.507
+An octonion is a pattern on the corners of the
+cube, a chord
+
+38
+00:02:34.507 --> 00:02:37.184
+of eight notes with values plus and minus one.
+
+39
+00:02:38.384 --> 00:02:40.896
+The constant note plays the part of the number
+
+40
+00:02:40.896 --> 00:02:43.386
+one. Multiply by it, and nothing changes.
+
+41
+00:02:46.333 --> 00:02:49.500
+Now mute the constant note. The draft finds
+the triangle,
+
+42
+00:02:49.500 --> 00:02:52.472
+and just one more shape, a square of nine
+points.
+
+43
+00:02:53.672 --> 00:02:56.631
+Why not go on? With one note muted, the
+dimensions
+
+44
+00:02:56.631 --> 00:02:59.248
+would be two, eight, twenty-six, eighty.
+
+45
+00:03:00.448 --> 00:03:03.189
+But a classical theorem of Hurwitz allows only
+
+46
+00:03:03.189 --> 00:03:05.585
+dimensions one, two, four and eight.
+
+47
+00:03:08.533 --> 00:03:11.234
+Could a larger power of three sit next to a
+power
+
+48
+00:03:11.234 --> 00:03:13.579
+of two? Medieval music has the answer.
+
+49
+00:03:14.779 --> 00:03:17.444
+The composer Philippe de Vitry asked which
+numbers
+
+50
+00:03:17.444 --> 00:03:19.932
+built from twos and threes are neighbours.
+
+51
+00:03:21.132 --> 00:03:24.620
+One and two give the octave. Two and three,
+the fifth. Three
+
+52
+00:03:24.620 --> 00:03:27.951
+and four, the fourth. Eight and nine, the
+whole tone.
+
+53
+00:03:29.151 --> 00:03:32.599
+In 1342, Levi ben Gerson proved that there are
+
+54
+00:03:32.599 --> 00:03:35.622
+no others. So our list stops at nine.
+
+55
+00:03:38.567 --> 00:03:41.689
+So dimension eight is reached in two ways. The
+cube
+
+56
+00:03:41.689 --> 00:03:44.326
+has eight notes, and all of them sound.
+
+57
+00:03:45.526 --> 00:03:48.637
+The square has nine notes, and one of them is
+silent.
+
+58
+00:03:49.837 --> 00:03:53.582
+One very symmetric product here is the Okubo
+algebra,
+
+59
+00:03:53.582 --> 00:03:56.941
+found by the physicist Susumu Okubo in 1978.
+
+60
+00:03:58.141 --> 00:04:01.735
+It has no number one. Here, that is simply a
+rest in the score.
+
+61
+00:04:04.900 --> 00:04:07.663
+Let's hear it play. Here is a pattern made of
+
+62
+00:04:07.663 --> 00:04:10.246
+rows, and here is one made of columns.
+
+63
+00:04:11.446 --> 00:04:14.176
+Their ordinary product contains two families
+of
+
+64
+00:04:14.176 --> 00:04:16.517
+diagonals at once, in equal measure.
+
+65
+00:04:17.717 --> 00:04:20.526
+The Okubo product separates them. Rows times
+
+66
+00:04:20.526 --> 00:04:23.266
+columns keeps one family, up to a sign.
+
+67
+00:04:24.466 --> 00:04:28.717
+Columns times rows keeps the other. The order
+decides what you hear.
+
+68
+00:04:31.867 --> 00:04:34.856
+The same nine points also lead into a
+laboratory. A
+
+69
+00:04:34.856 --> 00:04:37.744
+qutrit is a quantum system with three levels.
+
+70
+00:04:38.944 --> 00:04:42.171
+Its three probabilities are a point in a
+triangle. Phases
+
+71
+00:04:42.171 --> 00:04:45.139
+are hidden, so many states share the same
+point.
+
+72
+00:04:46.339 --> 00:04:48.922
+The nine points of the square become nine
+special
+
+73
+00:04:48.922 --> 00:04:51.387
+states, three for the middle of each side.
+
+74
+00:04:52.587 --> 00:04:57.683
+Its twelve lines become twelve more. One at
+each corner, and nine at the centre.
+
+75
+00:05:00.633 --> 00:05:03.085
+Can these few states speak for all the others?
+
+76
+00:05:03.085 --> 00:05:05.413
+Take the height in the triangle, cubed.
+
+77
+00:05:06.613 --> 00:05:10.160
+Over all pure states, the average is one
+tenth. The nine points
+
+78
+00:05:10.160 --> 00:05:13.394
+alone give too little, and the twelve lines
+too much.
+
+79
+00:05:14.594 --> 00:05:17.651
+Now give weight eight to each point, and
+weight nine to
+
+80
+00:05:17.651 --> 00:05:20.346
+each line. The average is exactly one tenth.
+
+81
+00:05:21.546 --> 00:05:24.765
+The same weights are right for every
+polynomial up to degree
+
+82
+00:05:24.765 --> 00:05:28.019
+three. Points and lines are in tune, a whole
+tone apart.
+
+83
+00:05:31.167 --> 00:05:34.123
+Suppose a machine makes copies of a quantum
+state, and
+
+84
+00:05:34.123 --> 00:05:36.618
+we want to measure how faithful they are.
+
+85
+00:05:37.818 --> 00:05:40.924
+With the points only, the error depends on the
+state.
+
+86
+00:05:40.924 --> 00:05:43.518
+With the lines only, luck changes sides.
+
+87
+00:05:44.718 --> 00:05:47.929
+Mix them with weights eight and nine, and the
+curve becomes
+
+88
+00:05:47.929 --> 00:05:50.846
+flat. The error is the same for every pure
+state.
+
+89
+00:05:52.046 --> 00:05:55.047
+This is not more precise on average. It is
+fairer, which
+
+90
+00:05:55.047 --> 00:05:57.708
+helps when the state is not known in advance.
+
+91
+00:06:00.867 --> 00:06:04.141
+How sure are we? The two algebras and the
+theorem of Hurwitz are
+
+92
+00:06:04.141 --> 00:06:07.051
+classical, and this kind of measurement is
+standard.
+
+93
+00:06:08.251 --> 00:06:11.009
+Computer checks agree with the draft on small
+grids, on
+
+94
+00:06:11.009 --> 00:06:13.665
+the products, and on the weights eight and
+nine.
+
+95
+00:06:14.865 --> 00:06:16.999
+The proofs are in the draft, which does not
+claim
+
+96
+00:06:16.999 --> 00:06:18.816
+that the weights themselves are new.
+
+97
+00:06:21.967 --> 00:06:24.576
+Two ways to make eight. Fill a cube with
+notes, or
+
+98
+00:06:24.576 --> 00:06:27.071
+fill a square of nine and leave one silent.
+
+99
+00:06:28.271 --> 00:06:32.516
+Between them there is a single step, the same
+one you hear between two strings.

@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.126
+Here is a wall, and a row of long and short
+
+2
+00:00:03.126 --> 00:00:05.646
+tiles, in an order that never repeats.
+
+3
+00:00:05.996 --> 00:00:09.124
+Two signals leave the same point. A fast one
+bounces
+
+4
+00:00:09.124 --> 00:00:11.730
+off the wall, and a slow one walks away.
+
+5
+00:00:12.080 --> 00:00:15.263
+They meet again, and start all over. And each
+meeting point is
+
+6
+00:00:15.263 --> 00:00:18.184
+exactly the golden ratio times farther from
+the wall.
+
+7
+00:00:18.534 --> 00:00:21.334
+But the signals only see the next tile, and
+they only
+
+8
+00:00:21.334 --> 00:00:24.175
+count whole steps. So who does the
+multiplication?
+
+9
+00:00:25.467 --> 00:00:28.347
+The answer is in the road. Take long tiles of
+
+10
+00:00:28.347 --> 00:00:31.107
+length φ, and short tiles of length one.
+
+11
+00:00:31.457 --> 00:00:34.662
+Start from a long tile, and repeat: every long
+becomes
+
+12
+00:00:34.662 --> 00:00:37.295
+long short, and every short becomes long.
+
+13
+00:00:37.645 --> 00:00:41.403
+You get a pattern with no period, the simplest
+model of a quasicrystal.
+
+14
+00:00:41.753 --> 00:00:45.427
+Now stretch the chain by φ. A stretched short
+tile is just a long
+
+15
+00:00:45.427 --> 00:00:48.848
+one. A stretched long tile is exactly a long
+and a short.
+
+16
+00:00:49.198 --> 00:00:51.871
+So every stretched mark lands on a mark of the
+
+17
+00:00:51.871 --> 00:00:54.453
+original chain. This is called inflation.
+
+18
+00:00:55.767 --> 00:00:59.201
+The fast signal pays one step for every tile.
+For the slow
+
+19
+00:00:59.201 --> 00:01:02.362
+one, stretch the tile by φ³, and count the
+pieces.
+
+20
+00:01:02.712 --> 00:01:05.603
+A long tile becomes three long and two short.
+Five
+
+21
+00:01:05.603 --> 00:01:08.231
+tiles, so the slow signal pays five steps.
+
+22
+00:01:08.581 --> 00:01:11.511
+A short tile becomes two long and one short.
+Three
+
+23
+00:01:11.511 --> 00:01:14.173
+tiles, three steps. That's the whole rule.
+
+24
+00:01:15.467 --> 00:01:20.274
+Let's check it by hand. Both signals start one
+long tile away from the wall.
+
+25
+00:01:20.624 --> 00:01:24.224
+The fast one takes one step back, and two
+steps out. The slow
+
+26
+00:01:24.224 --> 00:01:27.493
+one crosses a short tile, in three steps. They
+meet.
+
+27
+00:01:27.843 --> 00:01:31.373
+Next, two steps back, and three steps out. The
+slow one
+
+28
+00:01:31.373 --> 00:01:34.526
+crosses a long tile, in five. They meet again.
+
+29
+00:01:34.876 --> 00:01:37.737
+The next ones take eight steps, thirteen,
+twenty-one.
+
+30
+00:01:37.737 --> 00:01:40.258
+The clock ticks with the Fibonacci numbers.
+
+31
+00:01:41.567 --> 00:01:44.632
+No signal ever knows the golden ratio. It only
+counts
+
+32
+00:01:44.632 --> 00:01:47.839
+tiles. The multiplication was in the road all
+along.

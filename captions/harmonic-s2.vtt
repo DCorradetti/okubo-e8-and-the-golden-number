@@ -1,0 +1,118 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.074
+A function is harmonic when its value at a
+point is always the average
+
+2
+00:00:04.074 --> 00:00:07.746
+around it. Take any point of this film, and
+draw a circle around it.
+
+3
+00:00:08.096 --> 00:00:10.255
+Read the height all the way around, and the
+
+4
+00:00:10.255 --> 00:00:12.664
+average is exactly the height at the centre.
+
+5
+00:00:13.967 --> 00:00:16.793
+Around an ordinary ball the boundary is a
+sphere,
+
+6
+00:00:16.793 --> 00:00:19.242
+and harmonic functions come in degrees.
+
+7
+00:00:19.592 --> 00:00:23.727
+There is one pattern in degree zero, then
+three, then five, then
+
+8
+00:00:23.727 --> 00:00:27.351
+seven. The same shapes describe electrons in
+an atom.
+
+9
+00:00:28.667 --> 00:00:32.128
+Now ask for more, functions that are harmonic
+on every line, in
+
+10
+00:00:32.128 --> 00:00:35.130
+eight dimensions. A recent draft paper counts
+them.
+
+11
+00:00:35.480 --> 00:00:39.313
+With the octonions we find one, eight, 35,
+112. These are
+
+12
+00:00:39.313 --> 00:00:42.606
+all the harmonic functions of eight variables.
+
+13
+00:00:42.956 --> 00:00:45.810
+With Okubo the condition is stronger, and
+fewer
+
+14
+00:00:45.810 --> 00:00:48.681
+functions survive. One, then eight, then 27.
+
+15
+00:00:49.031 --> 00:00:53.429
+Do you see the pattern? The next one is 64.
+They are the cubes.
+
+16
+00:00:54.733 --> 00:00:57.721
+But why cubes? A golden point is described by
+three
+
+17
+00:00:57.721 --> 00:01:00.148
+complex numbers, up to a common phase.
+
+18
+00:01:00.498 --> 00:01:04.013
+In degree two, choose two factors among these
+three. There are
+
+19
+00:01:04.013 --> 00:01:07.275
+six ways. Then choose two more among their
+conjugates.
+
+20
+00:01:07.625 --> 00:01:12.215
+In every degree the choices fill a triangle.
+One, three, six, ten.
+
+21
+00:01:12.565 --> 00:01:15.646
+So the count up to each degree is a triangular
+
+22
+00:01:15.646 --> 00:01:18.592
+number squared. One, nine, 36, a hundred.
+
+23
+00:01:18.942 --> 00:01:23.606
+Now peel it, one layer at a time. One, eight,
+27, 64.
+
+24
+00:01:24.900 --> 00:01:27.777
+Take away every special direction, and the
+bowl disappears,
+
+25
+00:01:27.777 --> 00:01:30.512
+the boundary shrinks, and the cubes do the
+counting.

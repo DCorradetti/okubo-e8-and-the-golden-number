@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.204
+Three people share one quantum state. Each
+measures
+
+2
+00:00:03.204 --> 00:00:05.789
+their own part, along directions they choose.
+
+3
+00:00:06.139 --> 00:00:08.514
+The first two results look completely random.
+
+4
+00:00:08.514 --> 00:00:10.878
+Every pair of outcomes is equally likely.
+
+5
+00:00:11.228 --> 00:00:15.754
+And yet, taken together, those two results fix
+the state of the third part.
+
+6
+00:00:16.104 --> 00:00:19.127
+This can happen only in dimension one, two,
+four or
+
+7
+00:00:19.127 --> 00:00:22.292
+eight. And the rule behind it is a
+multiplication.
+
+8
+00:00:23.600 --> 00:00:28.198
+Take a small case. Each part is an arrow in a
+plane, that is, an angle.
+
+9
+00:00:28.548 --> 00:00:31.402
+The shared state is a sum of four terms. In
+each,
+
+10
+00:00:31.402 --> 00:00:33.641
+the three arrows point right or up.
+
+11
+00:00:33.991 --> 00:00:37.139
+Let the first two people look along right and
+up. Each of the
+
+12
+00:00:37.139 --> 00:00:39.919
+four pairs of results appears in exactly one
+term.
+
+13
+00:00:40.269 --> 00:00:43.221
+So each pair has probability one quarter. And
+the one
+
+14
+00:00:43.221 --> 00:00:45.704
+term that survives fixes the third arrow.
+
+15
+00:00:47.000 --> 00:00:49.892
+Is that an accident of those directions? Let
+the first
+
+16
+00:00:49.892 --> 00:00:52.287
+two people tilt their axes, by any angle.
+
+17
+00:00:52.637 --> 00:00:55.299
+The four probabilities stay at one quarter.
+
+18
+00:00:55.649 --> 00:01:00.022
+This is delicate. Flip a single sign in the
+state, and the balance is lost.
+
+19
+00:01:00.372 --> 00:01:02.702
+With the right signs, the angle of the third
+
+20
+00:01:02.702 --> 00:01:05.021
+arrow is minus the sum of the other two.
+
+21
+00:01:05.371 --> 00:01:07.925
+Adding angles is what multiplying complex
+numbers
+
+22
+00:01:07.925 --> 00:01:10.418
+does. The state was hiding a multiplication.
+
+23
+00:01:11.733 --> 00:01:15.046
+In general, if the first two results are x and
+y, the third
+
+24
+00:01:15.046 --> 00:01:18.054
+part is left in the state x ∗ y, for some
+product.
+
+25
+00:01:18.404 --> 00:01:21.824
+The probability of the pair is the squared
+length of that product.
+
+26
+00:01:22.174 --> 00:01:26.304
+So all pairs are equally likely exactly when
+the lengths multiply too.
+
+27
+00:01:26.654 --> 00:01:31.456
+An old rule of algebra, the composition law,
+becomes a rule about measurements.
+
+28
+00:01:32.767 --> 00:01:36.414
+Could it work in three dimensions, with the
+cross product? No. Two
+
+29
+00:01:36.414 --> 00:01:39.544
+parallel arrows give zero, so that pair never
+occurs.
+
+30
+00:01:39.894 --> 00:01:42.307
+A classical theorem of Hurwitz leaves only the
+
+31
+00:01:42.307 --> 00:01:44.396
+dimensions one, two, four and eight.
+
+32
+00:01:45.700 --> 00:01:49.438
+That is why it happens in dimension one, two,
+four or eight. Two
+
+33
+00:01:49.438 --> 00:01:53.084
+results that look random, and a third that
+knows them both.

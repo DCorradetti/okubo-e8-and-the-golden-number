@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.019
+Ask a prime number three questions. Is minus
+one a
+
+2
+00:00:04.019 --> 00:00:07.139
+perfect square on its clock? Is two? Is three?
+
+3
+00:00:08.339 --> 00:00:11.550
+Three answers of yes or no place the prime on
+a corner of
+
+4
+00:00:11.550 --> 00:00:14.278
+a cube, and on that cube live the octonions.
+
+5
+00:00:15.478 --> 00:00:19.868
+Now ask the same kind of question about cubes,
+and then about fifth powers.
+
+6
+00:00:21.068 --> 00:00:23.532
+The answers lead to two more exceptional
+
+7
+00:00:23.532 --> 00:00:26.246
+objects. We follow a recent draft paper.
+
+8
+00:00:35.000 --> 00:00:37.515
+First, what is a square on a clock? Take a
+clock
+
+9
+00:00:37.515 --> 00:00:39.965
+with seven hours, and square every number.
+
+10
+00:00:41.165 --> 00:00:43.874
+One, four, nine, sixteen. On this clock they
+
+11
+00:00:43.874 --> 00:00:46.463
+land on one, four, two, and two again.
+
+12
+00:00:47.663 --> 00:00:50.912
+So on the clock of seven, the squares are one,
+two
+
+13
+00:00:50.912 --> 00:00:53.631
+and four. Three, five and six are not.
+
+14
+00:00:54.831 --> 00:01:00.320
+For seven, minus one is the same as six. So
+the three answers are no, yes, no.
+
+15
+00:01:03.267 --> 00:01:05.665
+Three answers are three coordinates. Let the
+
+16
+00:01:05.665 --> 00:01:07.877
+primes fall in, one after the other.
+
+17
+00:01:09.077 --> 00:01:13.346
+Each corner collects the primes with one fixed
+remainder modulo 24.
+
+18
+00:01:14.546 --> 00:01:18.493
+No corner is favoured. Each one receives one
+eighth of the primes.
+
+19
+00:01:19.693 --> 00:01:22.382
+Functions on these eight corners can be
+multiplied in a
+
+20
+00:01:22.382 --> 00:01:24.833
+twisted way, and the result is the octonions.
+
+21
+00:01:27.767 --> 00:01:31.795
+For cubes we need a number system that
+contains a cube root of one.
+
+22
+00:01:32.995 --> 00:01:35.607
+These are the Eisenstein integers, a
+triangular
+
+23
+00:01:35.607 --> 00:01:38.080
+grid, and they have primes of their own.
+
+24
+00:01:39.280 --> 00:01:42.685
+The first question was about minus one, a
+square root of
+
+25
+00:01:42.685 --> 00:01:45.792
+one. Now it is about omega, a cube root of
+one.
+
+26
+00:01:46.992 --> 00:01:52.213
+So we ask each of these primes. Is omega a
+perfect cube? Is two? Is three?
+
+27
+00:01:55.167 --> 00:01:58.122
+This time each answer has three possible
+values, so the
+
+28
+00:01:58.122 --> 00:02:00.843
+primes fill a grid of three by three by three.
+
+29
+00:02:02.043 --> 00:02:07.206
+Twenty-seven classes, and each one receives
+one part in 27 of the primes.
+
+30
+00:02:08.406 --> 00:02:11.330
+Before, the corner was the prime modulo 24.
+
+31
+00:02:11.330 --> 00:02:14.163
+Here the point is the prime modulo 18.
+
+32
+00:02:17.100 --> 00:02:21.240
+Functions on these 27 points can be multiplied
+in a twisted way too.
+
+33
+00:02:22.440 --> 00:02:27.194
+The result is the Albert algebra, the
+exceptional algebra of dimension 27.
+
+34
+00:02:28.394 --> 00:02:31.483
+The rule is short. Each function is a mixture
+of 27
+
+35
+00:02:31.483 --> 00:02:33.974
+notes, and every note is a cube root.
+
+36
+00:02:35.174 --> 00:02:38.307
+Two notes from the same family multiply as
+usual. Two notes from
+
+37
+00:02:38.307 --> 00:02:41.201
+different families pick up a factor of minus
+one half.
+
+38
+00:02:44.367 --> 00:02:49.862
+A question like, is two a cube, cuts the grid
+into three parallel slices.
+
+39
+00:02:51.062 --> 00:02:55.226
+In the algebra, each slice is a special
+element, equal to its own square.
+
+40
+00:02:56.426 --> 00:03:00.820
+There are thirteen ways to slice the grid, one
+for each family of cube roots.
+
+41
+00:03:03.767 --> 00:03:06.363
+And the grid contains thirteen planes through
+its
+
+42
+00:03:06.363 --> 00:03:08.786
+centre, each one a square of nine points.
+
+43
+00:03:09.986 --> 00:03:14.316
+On each plane lives the Okubo algebra, where
+the order of the factors matters.
+
+44
+00:03:15.516 --> 00:03:20.245
+In one order the product comes with minus one.
+In the other order it gives zero.
+
+45
+00:03:21.445 --> 00:03:23.610
+Take the average of the two orders, and you
+find
+
+46
+00:03:23.610 --> 00:03:25.709
+the minus one half of the Albert algebra.
+
+47
+00:03:28.867 --> 00:03:31.957
+One more step. For fifth powers we need the
+fifth roots
+
+48
+00:03:31.957 --> 00:03:34.567
+of one, the corners of a regular pentagon.
+
+49
+00:03:35.767 --> 00:03:39.989
+In a pentagon, the diagonal divided by the
+side is the golden ratio.
+
+50
+00:03:41.189 --> 00:03:44.326
+And in this number system the golden ratio is
+a unit,
+
+51
+00:03:44.326 --> 00:03:46.943
+exactly like minus one and omega before.
+
+52
+00:03:48.143 --> 00:03:51.098
+So here nothing has to be chosen. We ask about
+the
+
+53
+00:03:51.098 --> 00:03:53.712
+root of one, the golden ratio, and five.
+
+54
+00:03:56.667 --> 00:04:02.528
+Five possible answers, three times. The primes
+fill a grid of 125 points.
+
+55
+00:04:03.728 --> 00:04:06.722
+This grid is known in the theory of symmetry.
+It
+
+56
+00:04:06.722 --> 00:04:09.592
+cuts the Lie algebra E8 into equal pieces.
+
+57
+00:04:10.792 --> 00:04:16.433
+E8 has dimension 248. That is two for each
+point of the grid except the centre.
+
+58
+00:04:19.567 --> 00:04:22.475
+Here is a fact that you can test. When is the
+golden
+
+59
+00:04:22.475 --> 00:04:25.187
+ratio a fifth power on the clock of a prime?
+
+60
+00:04:26.387 --> 00:04:30.311
+Take a prime that ends in one, subtract one,
+and divide by five.
+
+61
+00:04:31.511 --> 00:04:34.018
+The answer is yes exactly when the prime
+divides
+
+62
+00:04:34.018 --> 00:04:36.252
+the Fibonacci number in that position.
+
+63
+00:04:37.452 --> 00:04:42.244
+For 211 the position is 42, and the prime
+divides that Fibonacci number.
+
+64
+00:04:45.200 --> 00:04:51.215
+So squares give a cube of eight points, cubes
+give 27, and fifth powers 125.
+
+65
+00:04:52.415 --> 00:04:54.959
+The three grids are the symmetries of the
+
+66
+00:04:54.959 --> 00:04:57.939
+octonions, of the Albert algebra, and of E8.
+
+67
+00:04:59.139 --> 00:05:03.993
+Two, three and five are also the orders of the
+rotations of an icosahedron.
+
+68
+00:05:06.933 --> 00:05:09.848
+How solid is this? The three algebras, their
+grids
+
+69
+00:05:09.848 --> 00:05:12.372
+and the laws of residues are classical.
+
+70
+00:05:13.572 --> 00:05:15.783
+A computer checked the classes of thousands of
+
+71
+00:05:15.783 --> 00:05:18.244
+primes, and the product of the Albert algebra.
+
+72
+00:05:19.444 --> 00:05:22.025
+For E8 the explicit product on the grid is not
+
+73
+00:05:22.025 --> 00:05:24.240
+written yet. That is the open part.
+
+74
+00:05:27.400 --> 00:05:32.683
+So a prime can be asked about squares, about
+cubes, or about fifth powers.
+
+75
+00:05:33.883 --> 00:05:36.619
+Each time its answers are a point of a small
+grid, and
+
+76
+00:05:36.619 --> 00:05:38.946
+each grid carries an exceptional algebra.

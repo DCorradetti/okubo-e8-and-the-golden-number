@@ -1,0 +1,440 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.649
+Dip a gently bent wire into soapy water, and
+the
+
+2
+00:00:03.649 --> 00:00:06.191
+film that appears is decided by its rim.
+
+3
+00:00:07.391 --> 00:00:11.240
+Every point of the film settles at the average
+height of the points around it.
+
+4
+00:00:12.440 --> 00:00:15.031
+So here is a question. How small can a
+boundary
+
+5
+00:00:15.031 --> 00:00:17.322
+be, and still decide everything else?
+
+6
+00:00:18.522 --> 00:00:22.382
+In eight dimensions the usual answer is a
+sphere of dimension seven.
+
+7
+00:00:22.382 --> 00:00:26.095
+For one strange way of multiplying, dimension
+four is enough.
+
+8
+00:00:34.833 --> 00:00:38.128
+Take any point of the film, and draw a circle
+around it.
+
+9
+00:00:39.328 --> 00:00:41.487
+Read the height all the way around, and the
+
+10
+00:00:41.487 --> 00:00:43.947
+average is exactly the height at the centre.
+
+11
+00:00:45.147 --> 00:00:48.026
+A function with this property is called
+harmonic.
+
+12
+00:00:49.226 --> 00:00:52.495
+A bowl is not harmonic. Around the bottom
+every height is
+
+13
+00:00:52.495 --> 00:00:55.325
+above the centre, so the average is too high.
+
+14
+00:00:58.167 --> 00:01:03.032
+Now take two coordinates, x and y, and let
+each of them be a complex number.
+
+15
+00:01:04.232 --> 00:01:07.828
+A line is still y equals s times x, plus t.
+But x now
+
+16
+00:01:07.828 --> 00:01:11.334
+moves in a plane, so each line is a whole
+sheet.
+
+17
+00:01:12.534 --> 00:01:16.221
+Here is a function, the real part of x times
+y. On each of these
+
+18
+00:01:16.221 --> 00:01:19.351
+lines it makes a saddle, and saddles are
+harmonic.
+
+19
+00:01:20.551 --> 00:01:22.837
+A recent draft paper asks what happens in
+eight
+
+20
+00:01:22.837 --> 00:01:25.615
+dimensions, when the multiplication is more
+unusual.
+
+21
+00:01:28.467 --> 00:01:31.006
+Let's test the simplest function that compares
+
+22
+00:01:31.006 --> 00:01:33.354
+two coordinates, their scalar product.
+
+23
+00:01:34.554 --> 00:01:38.414
+On the line where y equals x, it becomes the
+squared length of x.
+
+24
+00:01:39.614 --> 00:01:43.944
+That is a bowl. So this function is not
+harmonic on every line.
+
+25
+00:01:45.143 --> 00:01:47.988
+Blame the number one. It makes y equals x into
+a
+
+26
+00:01:47.988 --> 00:01:50.609
+line, and there the bowl is unavoidable.
+
+27
+00:01:51.809 --> 00:01:54.860
+Could there be a good multiplication without
+any number one?
+
+28
+00:01:57.600 --> 00:02:01.056
+In eight dimensions the famous multiplication
+is that of the
+
+29
+00:02:01.056 --> 00:02:04.070
+octonions. Lengths multiply, and there is a
+one.
+
+30
+00:02:05.270 --> 00:02:09.447
+The Okubo algebra has eight dimensions too,
+and lengths still multiply.
+
+31
+00:02:10.647 --> 00:02:13.012
+Its elements are three by three Hermitian
+
+32
+00:02:13.012 --> 00:02:15.627
+matrices, whose diagonal adds up to zero.
+
+33
+00:02:16.827 --> 00:02:21.473
+But nothing in it acts as a one. Its
+symmetries leave no direction fixed.
+
+34
+00:02:24.333 --> 00:02:27.265
+So how does the scalar product bend along a
+line? Each
+
+35
+00:02:27.265 --> 00:02:29.958
+of the eight directions contributes one step.
+
+36
+00:02:31.158 --> 00:02:35.431
+For the octonions all the steps point towards
+the number one, and they add up.
+
+37
+00:02:36.631 --> 00:02:41.556
+For Okubo each step is a direction multiplied
+by itself. Watch where they go.
+
+38
+00:02:42.756 --> 00:02:45.401
+The path closes. The total is zero, so here
+the
+
+39
+00:02:45.401 --> 00:02:47.959
+scalar product is harmonic on every line.
+
+40
+00:02:49.159 --> 00:02:51.483
+It had to be so. Any other total would be a
+
+41
+00:02:51.483 --> 00:02:53.787
+special direction, and Okubo has none.
+
+42
+00:02:56.933 --> 00:02:59.552
+Let's go back to boundaries, and count.
+
+43
+00:03:00.752 --> 00:03:03.578
+Around an ordinary ball the boundary is a
+sphere,
+
+44
+00:03:03.578 --> 00:03:06.077
+and harmonic functions come in degrees.
+
+45
+00:03:07.277 --> 00:03:11.412
+There is one pattern in degree zero, then
+three, then five, then
+
+46
+00:03:11.412 --> 00:03:15.086
+seven. The same shapes describe electrons in
+an atom.
+
+47
+00:03:16.286 --> 00:03:18.830
+Data on the sphere are a mixture of these, and
+each
+
+48
+00:03:18.830 --> 00:03:21.175
+mixture fills the ball in exactly one way.
+
+49
+00:03:24.033 --> 00:03:27.421
+Now count functions that are harmonic on every
+line. The
+
+50
+00:03:27.421 --> 00:03:30.454
+draft looks at functions of the sum, x plus y.
+
+51
+00:03:31.654 --> 00:03:35.487
+With the octonions we find one, eight, 35,
+112. These are
+
+52
+00:03:35.487 --> 00:03:38.830
+all the harmonic functions of eight variables.
+
+53
+00:03:40.030 --> 00:03:42.884
+With Okubo the condition is stronger, and
+fewer
+
+54
+00:03:42.884 --> 00:03:45.806
+functions survive. One, then eight, then 27.
+
+55
+00:03:47.006 --> 00:03:51.453
+Do you see the pattern? The next one is 64.
+They are the cubes.
+
+56
+00:03:54.600 --> 00:03:58.532
+Fewer functions should need less boundary. So
+which points decide them?
+
+57
+00:03:59.732 --> 00:04:02.406
+Here is the sphere of dimension seven, as a
+cloud
+
+58
+00:04:02.406 --> 00:04:04.729
+of points turning in eight dimensions.
+
+59
+00:04:05.930 --> 00:04:09.533
+Keep only the elements that are equal to their
+own square. They form
+
+60
+00:04:09.533 --> 00:04:12.750
+a space of dimension four, the complex
+projective plane.
+
+61
+00:04:13.950 --> 00:04:16.692
+The draft argues that data on these golden
+points can be
+
+62
+00:04:16.692 --> 00:04:19.635
+chosen freely, and that they decide the whole
+function.
+
+63
+00:04:20.835 --> 00:04:23.844
+Turn the view, and the golden points fill a
+triangle.
+
+64
+00:04:23.844 --> 00:04:26.365
+Its corners are three diagonal matrices.
+
+65
+00:04:29.500 --> 00:04:32.488
+But why cubes? A golden point is described by
+three
+
+66
+00:04:32.488 --> 00:04:34.964
+complex numbers, up to a common phase.
+
+67
+00:04:36.164 --> 00:04:39.680
+In degree two, choose two factors among these
+three. There are
+
+68
+00:04:39.680 --> 00:04:42.992
+six ways. Then choose two more among their
+conjugates.
+
+69
+00:04:44.192 --> 00:04:48.831
+In every degree the choices fill a triangle.
+One, three, six, ten.
+
+70
+00:04:50.031 --> 00:04:53.112
+So the count up to each degree is a triangular
+
+71
+00:04:53.112 --> 00:04:56.108
+number squared. One, nine, 36, a hundred.
+
+72
+00:04:57.308 --> 00:05:02.022
+Now peel it, one layer at a time. One, eight,
+27, 64.
+
+73
+00:05:05.967 --> 00:05:09.158
+How far does such a function reach? Among the
+diagonal
+
+74
+00:05:09.158 --> 00:05:12.067
+matrices, its natural region is this hexagon.
+
+75
+00:05:13.267 --> 00:05:15.706
+At each point inside, the value is a weighted
+
+76
+00:05:15.706 --> 00:05:18.285
+average of the values on the golden points.
+
+77
+00:05:19.485 --> 00:05:22.974
+Here is the weight of one golden point, at
+this corner. Near it
+
+78
+00:05:22.974 --> 00:05:26.324
+the weight is large, but in the red zone it is
+negative.
+
+79
+00:05:29.267 --> 00:05:31.894
+Negative weights have a price. A soap film
+never
+
+80
+00:05:31.894 --> 00:05:34.278
+leaves the range of heights of its rim.
+
+81
+00:05:35.478 --> 00:05:38.253
+Here that can fail. This function stays
+between
+
+82
+00:05:38.253 --> 00:05:41.042
+minus one and two on all the golden points.
+
+83
+00:05:42.242 --> 00:05:44.694
+But walk towards the opposite corner of the
+
+84
+00:05:44.694 --> 00:05:47.567
+hexagon, and it goes down almost to minus two.
+
+85
+00:05:48.767 --> 00:05:52.120
+The small boundary decides the function, but
+it does not surround it.
+
+86
+00:05:55.067 --> 00:05:58.835
+So, how sure are we? Harmonic functions, their
+count on
+
+87
+00:05:58.835 --> 00:06:02.169
+spheres, and the Okubo algebra are classical.
+
+88
+00:06:03.369 --> 00:06:06.357
+The cubes were checked by computer up to
+degree four, and
+
+89
+00:06:06.357 --> 00:06:09.176
+the role of the golden points up to degree
+three.
+
+90
+00:06:10.376 --> 00:06:12.616
+The draft gives the proofs for every degree,
+
+91
+00:06:12.616 --> 00:06:15.004
+beyond the cases that a computer can list.
+
+92
+00:06:17.867 --> 00:06:20.743
+A soap film needs its whole rim. With the
+Okubo
+
+93
+00:06:20.743 --> 00:06:23.319
+product, a much thinner set is enough.
+
+94
+00:06:24.519 --> 00:06:27.396
+Take away every special direction, and the
+bowl disappears,
+
+95
+00:06:27.396 --> 00:06:30.181
+the boundary shrinks, and the cubes do the
+counting.

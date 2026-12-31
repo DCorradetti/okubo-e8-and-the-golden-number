@@ -1,0 +1,118 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.904
+When you multiply two tables, the order
+matters. So there are two
+
+2
+00:00:03.904 --> 00:00:07.350
+natural products, the sum of both orders and
+their difference.
+
+3
+00:00:08.667 --> 00:00:11.457
+Try a simple case. Let the first table be
+diagonal,
+
+4
+00:00:11.457 --> 00:00:13.681
+with entries one, minus one and zero.
+
+5
+00:00:14.031 --> 00:00:17.495
+Put a one in a single cell of the other table.
+The first table on the
+
+6
+00:00:17.495 --> 00:00:20.807
+left reads the row number, and on the right
+the column number.
+
+7
+00:00:21.157 --> 00:00:24.064
+For this cell, the sum is zero and the
+difference
+
+8
+00:00:24.064 --> 00:00:26.577
+is two. For the next one, both are one.
+
+9
+00:00:26.927 --> 00:00:30.365
+Now take three times the sum squared, plus the
+difference
+
+10
+00:00:30.365 --> 00:00:33.339
+squared. It is four here, and four again here.
+
+11
+00:00:33.689 --> 00:00:38.204
+Is that an accident? Change the first table,
+and the six cells still agree.
+
+12
+00:00:39.500 --> 00:00:42.008
+There is a picture behind this. Draw the sum,
+
+13
+00:00:42.008 --> 00:00:44.883
+stretched by root three, against the
+difference.
+
+14
+00:00:45.233 --> 00:00:49.078
+Each cell becomes a point, and all six points
+lie on one circle.
+
+15
+00:00:49.428 --> 00:00:51.643
+Two more states live on the diagonal, with
+
+16
+00:00:51.643 --> 00:00:54.269
+difference zero. They land on the same circle.
+
+17
+00:00:54.619 --> 00:00:57.696
+Change the meson, but not its size. The eight
+points
+
+18
+00:00:57.696 --> 00:01:00.144
+move, and they never leave the circle.
+
+19
+00:01:01.433 --> 00:01:06.645
+This circle is a multiplication in disguise.
+Okubo found it in 1978.
+
+20
+00:01:06.995 --> 00:01:10.316
+Multiply two complex numbers, and their
+lengths multiply too.
+
+21
+00:01:10.316 --> 00:01:13.075
+Very few products in higher dimensions do
+this.
+
+22
+00:01:13.425 --> 00:01:16.560
+Okubo's does, in eight dimensions. The lengths
+fall
+
+23
+00:01:16.560 --> 00:01:19.588
+into line when the difference has weight 1/√3.
+
+24
+00:01:20.900 --> 00:01:25.190
+Okubo himself left a hint. In the same year he
+remarks that such an identity may help
+
+25
+00:01:25.190 --> 00:01:29.124
+with baryon loops, the physics where a recent
+draft paper puts it to work.

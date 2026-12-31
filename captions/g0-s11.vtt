@@ -1,0 +1,103 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.492
+Take the golden chain, a row of points with
+long and short steps that never
+
+2
+00:00:04.492 --> 00:00:08.418
+repeats. The long step is the golden ratio,
+and the short step is one.
+
+3
+00:00:08.768 --> 00:00:13.206
+Let a particle jump from point to point, but
+only up to a given distance. The
+
+4
+00:00:13.206 --> 00:00:17.613
+possible jumps generate an algebra, and the
+algebra generates a symmetry.
+
+5
+00:00:18.900 --> 00:00:23.032
+In the chain, every point has a short step on
+at least one side, or it
+
+6
+00:00:23.032 --> 00:00:26.655
+stands between two long ones. Two short steps
+never touch.
+
+7
+00:00:27.005 --> 00:00:30.539
+So with a small reach, the points are grouped
+in pairs and
+
+8
+00:00:30.539 --> 00:00:33.602
+in single points. Each group is a small
+island.
+
+9
+00:00:34.900 --> 00:00:38.839
+If the reach is between one and φ, only the
+short step is allowed. The
+
+10
+00:00:38.839 --> 00:00:42.359
+symmetry has dimension thirteen, for a chain
+of any length.
+
+11
+00:00:42.709 --> 00:00:46.390
+When the reach arrives at φ, the long step
+opens, and everything becomes
+
+12
+00:00:46.390 --> 00:00:50.424
+connected. Now the symmetry grows with the
+number of points, without limit.
+
+13
+00:00:50.774 --> 00:00:54.592
+The threshold between the two regimes is the
+golden ratio itself.
+
+14
+00:00:55.900 --> 00:00:59.255
+Here is an example. With fifteen points and a
+large reach, the
+
+15
+00:00:59.255 --> 00:01:02.648
+symmetry already has dimension four hundred
+and sixty five.
+
+16
+00:01:02.998 --> 00:01:06.193
+With the small reach, it remains thirteen. The
+islands are
+
+17
+00:01:06.193 --> 00:01:08.926
+many, but they are all copies of the same two.
+
+18
+00:01:10.233 --> 00:01:13.966
+One warning comes from the same paper. It is
+tempting to multiply two points of
+
+19
+00:01:13.966 --> 00:01:17.236
+the chain by adding them, whenever the sum is
+still in the chain.
+
+20
+00:01:17.586 --> 00:01:20.290
+That product does not satisfy the Jordan rule.
+
+21
+00:01:20.290 --> 00:01:22.605
+Three points are enough to break it.

@@ -1,0 +1,169 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.735
+Shine a beam on a quasicrystal, and bright
+spots appear.
+
+2
+00:00:03.735 --> 00:00:06.708
+Each spot has an address, made of whole
+numbers.
+
+3
+00:00:07.058 --> 00:00:10.564
+Choose the wrong lattice to describe the
+material, and the picture
+
+4
+00:00:10.564 --> 00:00:13.898
+looks almost the same. But some of the
+addresses disappear.
+
+5
+00:00:14.248 --> 00:00:19.030
+This is a film about those missing addresses,
+and about the number five.
+
+6
+00:00:20.333 --> 00:00:24.674
+The real subject lives in four dimensions. The
+sixty rotations of the icosahedron
+
+7
+00:00:24.674 --> 00:00:28.571
+give one hundred and twenty quaternions, the
+corners of the 600-cell.
+
+8
+00:00:28.921 --> 00:00:32.312
+With golden coefficients, four of them
+generate all the
+
+9
+00:00:32.312 --> 00:00:35.040
+others. This ring is called the icosians.
+
+10
+00:00:36.333 --> 00:00:40.439
+An icosian has eight whole coordinates, so the
+icosians are also a lattice in
+
+11
+00:00:40.439 --> 00:00:44.478
+eight dimensions. And the most famous lattice
+in eight dimensions is E8.
+
+12
+00:00:44.828 --> 00:00:47.868
+It is often said that the icosians are E8.
+This is
+
+13
+00:00:47.868 --> 00:00:50.257
+true, but only with the right ruler.
+
+14
+00:00:50.607 --> 00:00:55.291
+The natural ruler takes the size of an
+icosian, and adds its shadow. Now the shortest
+
+15
+00:00:55.291 --> 00:00:59.459
+points are one hundred and twenty. In E8 they
+are two hundred and forty.
+
+16
+00:01:00.767 --> 00:01:03.678
+To see the difference we need the dual
+lattice, the points
+
+17
+00:01:03.678 --> 00:01:06.337
+that pair with our lattice to give whole
+numbers.
+
+18
+00:01:06.687 --> 00:01:09.845
+For quasicrystals the dual is not an
+abstraction. Its
+
+19
+00:01:09.845 --> 00:01:12.727
+points are the addresses of the bright spots.
+
+20
+00:01:13.077 --> 00:01:17.481
+The lattice E8 is its own dual. For the
+icosians with the natural ruler, the dual
+
+21
+00:01:17.481 --> 00:01:21.324
+is larger, and there are six hundred and
+twenty five classes in it.
+
+22
+00:01:22.633 --> 00:01:25.521
+The key is the square root of five. It is a
+golden
+
+23
+00:01:25.521 --> 00:01:28.147
+integer, twice the golden ratio minus one.
+
+24
+00:01:28.497 --> 00:01:30.836
+And the dual is simply the set of all
+icosians,
+
+25
+00:01:30.836 --> 00:01:32.777
+divided by the square root of five.
+
+26
+00:01:34.067 --> 00:01:37.849
+On the golden integers alone we can see it on
+a drawing. The multiples of
+
+27
+00:01:37.849 --> 00:01:41.312
+the square root of five fill one point of the
+grid out of five.
+
+28
+00:01:41.662 --> 00:01:44.555
+So each golden direction carries its own clock
+with
+
+29
+00:01:44.555 --> 00:01:47.307
+five hours. Four directions give four clocks.
+
+30
+00:01:48.600 --> 00:01:51.648
+How do we get E8? Multiply the size by φ over
+the square
+
+31
+00:01:51.648 --> 00:01:54.188
+root of five, and only then add the shadow.
+
+32
+00:01:54.538 --> 00:01:57.355
+The points are the same, only the ruler has
+changed. The
+
+33
+00:01:57.355 --> 00:02:00.373
+determinant becomes one, and the extra layer
+disappears.
+
+34
+00:02:01.667 --> 00:02:04.261
+Two lattices with the same points, and two
+different
+
+35
+00:02:04.261 --> 00:02:07.105
+memories. Only one of them remembers the
+number five.

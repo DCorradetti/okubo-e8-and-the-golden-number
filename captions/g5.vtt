@@ -1,0 +1,549 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.433
+Take two square tables of numbers, and
+multiply them in both orders. In general the
+
+2
+00:00:05.433 --> 00:00:09.670
+results are different. Take the average, and
+the order no longer matters.
+
+3
+00:00:10.920 --> 00:00:14.620
+This average is called the Jordan product. It
+was invented to describe
+
+4
+00:00:14.620 --> 00:00:18.676
+measurements in quantum mechanics, and it
+contains an innocent one half.
+
+5
+00:00:19.926 --> 00:00:22.748
+With ordinary numbers nobody notices it. With
+golden
+
+6
+00:00:22.748 --> 00:00:25.222
+integers, that one half breaks the rules.
+
+7
+00:00:34.567 --> 00:00:38.686
+This is the last of five films on the draft
+papers about non-crystallographic
+
+8
+00:00:38.686 --> 00:00:42.892
+integers. We will use the golden octonions,
+which are pairs of icosians.
+
+9
+00:00:44.142 --> 00:00:47.432
+And we will climb from twenty seven dimensions
+to one hundred and
+
+10
+00:00:47.432 --> 00:00:50.415
+thirty three, and then to two hundred and
+forty eight.
+
+11
+00:00:52.767 --> 00:00:55.983
+The Jordan product has a strange property. The
+order of the factors
+
+12
+00:00:55.983 --> 00:00:58.873
+does not matter, but the position of the
+brackets does.
+
+13
+00:01:00.123 --> 00:01:03.165
+What remains is a weaker rule, the Jordan
+identity. In nineteen
+
+14
+00:01:03.165 --> 00:01:06.256
+thirty four Jordan, von Neumann and Wigner
+found all the systems
+
+15
+00:01:06.256 --> 00:01:08.728
+of this kind that quantum mechanics could use.
+
+16
+00:01:09.978 --> 00:01:12.636
+They found some infinite families, and a
+single
+
+17
+00:01:12.636 --> 00:01:15.149
+exception, with twenty seven dimensions.
+
+18
+00:01:17.500 --> 00:01:21.858
+Take tables with three rows and three columns.
+On the diagonal put three
+
+19
+00:01:21.858 --> 00:01:25.922
+golden integers, and above the diagonal three
+golden octonions.
+
+20
+00:01:27.172 --> 00:01:30.759
+Below the diagonal put their mirror images. We
+have three numbers,
+
+21
+00:01:30.759 --> 00:01:34.215
+plus three times eight, so twenty seven golden
+coordinates.
+
+22
+00:01:35.465 --> 00:01:38.983
+With real octonions this is the Albert
+algebra, a famous
+
+23
+00:01:38.983 --> 00:01:41.997
+exception. It belongs to no infinite family.
+
+24
+00:01:44.333 --> 00:01:47.890
+Now multiply the twenty seven building blocks
+two at a time, with the
+
+25
+00:01:47.890 --> 00:01:51.182
+one half. There are seven hundred and twenty
+nine products.
+
+26
+00:01:52.432 --> 00:01:54.829
+In five hundred and forty of them a
+denominator
+
+27
+00:01:54.829 --> 00:01:57.322
+appears, and the result is no longer golden.
+
+28
+00:01:58.572 --> 00:02:01.603
+The failures follow a clear pattern. Ninety
+six involve the
+
+29
+00:02:01.603 --> 00:02:04.684
+diagonal, sixty come from pairs in the same
+place, and three
+
+30
+00:02:04.684 --> 00:02:07.759
+hundred and eighty four from pairs in
+different places.
+
+31
+00:02:10.100 --> 00:02:14.432
+Why does the one half hurt? Take two units in
+different places of the table. Their
+
+32
+00:02:14.432 --> 00:02:18.591
+product lands in the third place, and the
+Jordan product gives half of it.
+
+33
+00:02:19.841 --> 00:02:22.919
+But half of a unit is not a golden octonion.
+Its size would be
+
+34
+00:02:22.919 --> 00:02:25.701
+one quarter, and there is no such size in the
+ring.
+
+35
+00:02:28.067 --> 00:02:31.907
+The cure is simple. Do not divide. The doubled
+product,
+
+36
+00:02:31.907 --> 00:02:35.090
+XY + YX, never leaves the golden integers.
+
+37
+00:02:36.340 --> 00:02:39.881
+When you need the true product, you can still
+divide by two at the end.
+
+38
+00:02:41.131 --> 00:02:45.150
+And the ruler of this space is perfect. The
+table of its pairings has a
+
+39
+00:02:45.150 --> 00:02:49.192
+determinant that is a power of φ, so it has no
+defect at any prime.
+
+40
+00:02:51.533 --> 00:02:55.576
+One can also ask which rescaled copies of this
+lattice are closed under the true
+
+41
+00:02:55.576 --> 00:02:59.666
+product. Multiply the diagonal by one power of
+two, and the rest by another.
+
+42
+00:03:00.916 --> 00:03:04.396
+The paper finds the exact region. Both powers
+must be at least one,
+
+43
+00:03:04.396 --> 00:03:07.607
+and the first can be at most twice the second,
+minus one.
+
+44
+00:03:09.967 --> 00:03:14.247
+Every algebra has symmetries, the
+transformations that respect its product. For
+
+45
+00:03:14.247 --> 00:03:18.345
+the Albert algebra they form a group of
+dimension fifty two, called F4.
+
+46
+00:03:19.595 --> 00:03:23.769
+To look at the golden version, the computer
+uses arithmetic modulo nineteen,
+
+47
+00:03:23.769 --> 00:03:27.919
+where φ can be replaced by five. It finds
+exactly fifty two dimensions.
+
+48
+00:03:29.169 --> 00:03:32.611
+This agrees with F4, but it is not yet a full
+description.
+
+49
+00:03:32.611 --> 00:03:35.651
+What happens at the prime two is still
+missing.
+
+50
+00:03:38.000 --> 00:03:42.093
+There is a second way to find the same
+symmetries. The Albert algebra has a
+
+51
+00:03:42.093 --> 00:03:45.781
+kind of determinant, a cubic formula in twenty
+seven variables.
+
+52
+00:03:47.031 --> 00:03:50.782
+A transformation that keeps both the
+determinant and the identity is a
+
+53
+00:03:50.782 --> 00:03:54.942
+symmetry of the algebra. The paper follows
+both roads, and compares them.
+
+54
+00:03:57.300 --> 00:04:00.659
+From here there is a classical road to larger
+symmetries, found by
+
+55
+00:04:00.659 --> 00:04:04.222
+Tits, Kantor and Koecher. Put one copy of the
+algebra on the left, one
+
+56
+00:04:04.222 --> 00:04:07.221
+on the right, and in the middle the maps
+between them.
+
+57
+00:04:08.471 --> 00:04:13.345
+Twenty seven, plus seventy nine, plus twenty
+seven. The total is one hundred and
+
+58
+00:04:13.345 --> 00:04:17.615
+thirty three, the dimension of the exceptional
+symmetry called E7.
+
+59
+00:04:18.865 --> 00:04:22.793
+The rule that ties the three parts has its own
+denominator. This time
+
+60
+00:04:22.793 --> 00:04:26.174
+it is one quarter, and to clear it we multiply
+by four.
+
+61
+00:04:28.533 --> 00:04:31.395
+Think of the three parts as three floors.
+Combine two
+
+62
+00:04:31.395 --> 00:04:34.526
+elements of the upper floor, and you get zero.
+Combine the
+
+63
+00:04:34.526 --> 00:04:37.421
+upper with the lower, and you land in the
+middle.
+
+64
+00:04:38.671 --> 00:04:42.584
+The middle floor moves the other two. This
+simple pattern, minus
+
+65
+00:04:42.584 --> 00:04:46.074
+one, zero, plus one, controls the whole
+construction.
+
+66
+00:04:48.433 --> 00:04:52.850
+Symmetries of type E7 come in four real
+versions. Here we get two of them,
+
+67
+00:04:52.850 --> 00:04:57.040
+one from φ and one from its shadow, and they
+turn out to be equal.
+
+68
+00:04:58.290 --> 00:05:02.730
+It is one of the versions in between, neither
+the compact one nor the split one.
+
+69
+00:05:05.067 --> 00:05:09.938
+There is a table that contains all of this,
+the magic square. Along its sides we put
+
+70
+00:05:09.938 --> 00:05:14.247
+four golden number systems, with one, two,
+four and eight coordinates.
+
+71
+00:05:15.497 --> 00:05:17.825
+They are the golden integers, the ring of the
+
+72
+00:05:17.825 --> 00:05:20.506
+decagon, the icosians and the golden
+octonions.
+
+73
+00:05:21.756 --> 00:05:26.219
+Each entry of the table is a symmetry. The
+dimensions go from three to two
+
+74
+00:05:26.219 --> 00:05:30.449
+hundred and forty eight, and the last row
+reads F4, E6, E7 and E8.
+
+75
+00:05:32.800 --> 00:05:36.510
+The magic is in the reflection. The rows and
+the columns are built with
+
+76
+00:05:36.510 --> 00:05:40.313
+different roles, and yet the table is
+symmetric around its diagonal.
+
+77
+00:05:41.563 --> 00:05:45.772
+The Albert algebra enters here too. Without
+the identity it has twenty six
+
+78
+00:05:45.772 --> 00:05:50.572
+dimensions, and fifty two plus twenty six is
+seventy eight, the dimension of E6.
+
+79
+00:05:52.933 --> 00:05:56.167
+And the denominators? In the first row there
+are none. In
+
+80
+00:05:56.167 --> 00:05:59.253
+all the other entries the only denominator is
+two.
+
+81
+00:06:00.503 --> 00:06:03.007
+So the trouble never grows. One prime, the
+
+82
+00:06:03.007 --> 00:06:05.702
+number two, is responsible for all of it.
+
+83
+00:06:08.067 --> 00:06:11.489
+There is a second road, and it starts from a
+quasicrystal. Take the
+
+84
+00:06:11.489 --> 00:06:14.651
+golden chain of long and short steps, from the
+last film.
+
+85
+00:06:15.901 --> 00:06:20.339
+Let a particle jump from point to point, but
+only up to a given distance. The
+
+86
+00:06:20.339 --> 00:06:24.796
+possible jumps generate an algebra, and the
+algebra generates a symmetry.
+
+87
+00:06:27.133 --> 00:06:31.265
+In the chain, every point has a short step on
+at least one side, or it
+
+88
+00:06:31.265 --> 00:06:34.939
+stands between two long ones. Two short steps
+never touch.
+
+89
+00:06:36.189 --> 00:06:39.722
+So with a small reach, the points are grouped
+in pairs and
+
+90
+00:06:39.722 --> 00:06:42.835
+in single points. Each group is a small
+island.
+
+91
+00:06:45.200 --> 00:06:49.139
+If the reach is between one and φ, only the
+short step is allowed. The
+
+92
+00:06:49.139 --> 00:06:52.709
+symmetry has dimension thirteen, for a chain
+of any length.
+
+93
+00:06:53.959 --> 00:06:57.640
+When the reach arrives at φ, the long step
+opens, and everything becomes
+
+94
+00:06:57.640 --> 00:07:01.724
+connected. Now the symmetry grows with the
+number of points, without limit.
+
+95
+00:07:02.974 --> 00:07:06.842
+The threshold between the two regimes is the
+golden ratio itself.
+
+96
+00:07:09.200 --> 00:07:12.555
+Here is an example. With fifteen points and a
+large reach, the
+
+97
+00:07:12.555 --> 00:07:15.998
+symmetry already has dimension four hundred
+and sixty five.
+
+98
+00:07:17.248 --> 00:07:20.443
+With the small reach, it remains thirteen. The
+islands are
+
+99
+00:07:20.443 --> 00:07:23.226
+many, but they are all copies of the same two.
+
+100
+00:07:25.567 --> 00:07:29.299
+One warning comes from the same paper. It is
+tempting to multiply two points of
+
+101
+00:07:29.299 --> 00:07:32.620
+the chain by adding them, whenever the sum is
+still in the chain.
+
+102
+00:07:33.870 --> 00:07:36.573
+That product does not satisfy the Jordan rule.
+
+103
+00:07:36.573 --> 00:07:38.939
+Three points are enough to break it.
+
+104
+00:07:41.300 --> 00:07:46.067
+The Albert algebra, F4, E7, E8 and the magic
+square are classical.
+
+105
+00:07:47.317 --> 00:07:51.127
+The papers follow the denominators through
+golden arithmetic. First
+
+106
+00:07:51.127 --> 00:07:54.562
+a two, then a four, and in the magic square
+again a two.
+
+107
+00:07:55.812 --> 00:07:58.844
+The full picture at the prime two, the roots
+of the golden
+
+108
+00:07:58.844 --> 00:08:01.656
+E8, and the patterns in the plane are still
+open.
+
+109
+00:08:04.000 --> 00:08:07.847
+We started from five-fold symmetry, which no
+crystal can have. We end with
+
+110
+00:08:07.847 --> 00:08:11.267
+the largest exceptional symmetry, written in
+golden integers.
+
+111
+00:08:12.517 --> 00:08:15.829
+On the way, one idea came back again and
+again. A golden
+
+112
+00:08:15.829 --> 00:08:19.332
+number is never alone, it always comes with
+its shadow.

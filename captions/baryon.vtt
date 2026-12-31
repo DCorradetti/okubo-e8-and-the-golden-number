@@ -1,0 +1,443 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.536
+Put three Lambda particles and one Sigma on
+one side of a scale.
+
+2
+00:00:05.638 --> 00:00:09.475
+On the other side, put two nucleons and two Xi
+particles.
+
+3
+00:00:10.577 --> 00:00:12.896
+Their masses are quite different. Yet the two
+
+4
+00:00:12.896 --> 00:00:15.001
+sides agree to about half a percent.
+
+5
+00:00:16.103 --> 00:00:21.627
+Susumu Okubo found this balance in 1962,
+completing an idea of Murray Gell-Mann.
+
+6
+00:00:22.728 --> 00:00:25.800
+Later he found a strange way to multiply. A
+recent draft
+
+7
+00:00:25.800 --> 00:00:28.903
+paper argues that the two discoveries are
+connected.
+
+8
+00:00:38.067 --> 00:00:41.975
+Nucleons, Sigmas, Lambda and Xi particles form
+a family of
+
+9
+00:00:41.975 --> 00:00:45.595
+eight, a hexagon with two particles at the
+centre.
+
+10
+00:00:46.697 --> 00:00:50.591
+Each row down adds one more strange quark, and
+the particles get heavier.
+
+11
+00:00:51.693 --> 00:00:55.753
+Now place the four masses on a line, in
+millions of electron volts.
+
+12
+00:00:56.855 --> 00:00:59.880
+The midpoint between nucleon and Xi is here.
+One
+
+13
+00:00:59.880 --> 00:01:03.155
+quarter of the way from Lambda to Sigma is
+here.
+
+14
+00:01:04.257 --> 00:01:09.402
+They are only about six units apart. This is
+the Gell-Mann–Okubo mass formula.
+
+15
+00:01:12.767 --> 00:01:17.712
+But no baryon is ever alone. It keeps emitting
+mesons, and absorbing them again.
+
+16
+00:01:18.814 --> 00:01:21.405
+The mesons here are also eight. Three light
+
+17
+00:01:21.405 --> 00:01:23.944
+pions, four heavier kaons and one eta.
+
+18
+00:01:25.046 --> 00:01:29.362
+Each loop shifts the mass, and the shift
+depends on the baryon and on the meson.
+
+19
+00:01:30.464 --> 00:01:34.469
+So here is our question. When do these clouds
+spare the balance?
+
+20
+00:01:37.333 --> 00:01:40.179
+Arrange each family in a 3 by 3 table. Call
+the
+
+21
+00:01:40.179 --> 00:01:42.730
+meson table A, and the baryon table B.
+
+22
+00:01:43.832 --> 00:01:47.518
+When tables multiply, the order matters. So
+there are two natural
+
+23
+00:01:47.518 --> 00:01:50.830
+products, the sum of both orders and their
+difference.
+
+24
+00:01:51.932 --> 00:01:54.673
+Nature uses both. The strength of the sum is
+called
+
+25
+00:01:54.673 --> 00:01:57.180
+D, and that of the difference is called F.
+
+26
+00:01:58.282 --> 00:02:01.751
+All we need is a single number, the ratio of F
+to D.
+
+27
+00:02:04.600 --> 00:02:07.295
+Try a simple case. Let the meson be diagonal,
+
+28
+00:02:07.295 --> 00:02:09.761
+with entries one, minus one and zero.
+
+29
+00:02:10.862 --> 00:02:13.690
+Put a baryon in one cell. A on the left reads
+the row
+
+30
+00:02:13.690 --> 00:02:16.233
+number, and on the right the column number.
+
+31
+00:02:17.335 --> 00:02:20.242
+For this cell, the sum is zero and the
+difference
+
+32
+00:02:20.242 --> 00:02:22.805
+is two. For the next one, both are one.
+
+33
+00:02:23.907 --> 00:02:27.344
+Now take three times the sum squared, plus the
+difference
+
+34
+00:02:27.344 --> 00:02:30.369
+squared. It is four here, and four again here.
+
+35
+00:02:31.470 --> 00:02:35.214
+Is that an accident? Change the meson, and the
+six cells still agree.
+
+36
+00:02:38.167 --> 00:02:40.674
+There is a picture behind this. Draw the sum,
+
+37
+00:02:40.674 --> 00:02:43.600
+stretched by root three, against the
+difference.
+
+38
+00:02:44.701 --> 00:02:48.596
+Each cell becomes a point, and all six points
+lie on one circle.
+
+39
+00:02:49.698 --> 00:02:51.913
+Two more states live on the diagonal, with
+
+40
+00:02:51.913 --> 00:02:54.589
+difference zero. They land on the same circle.
+
+41
+00:02:55.691 --> 00:02:58.767
+Change the meson, but not its size. The eight
+points
+
+42
+00:02:58.767 --> 00:03:01.265
+move, and they never leave the circle.
+
+43
+00:03:04.600 --> 00:03:09.862
+This circle is a multiplication in disguise.
+Okubo found it in 1978.
+
+44
+00:03:10.964 --> 00:03:14.285
+Multiply two complex numbers, and their
+lengths multiply too.
+
+45
+00:03:14.285 --> 00:03:17.093
+Very few products in higher dimensions do
+this.
+
+46
+00:03:18.195 --> 00:03:21.330
+Okubo's does, in eight dimensions. The lengths
+fall
+
+47
+00:03:21.330 --> 00:03:24.408
+into line when the difference has weight 1/√3.
+
+48
+00:03:25.509 --> 00:03:28.372
+His difference also carries an imaginary unit,
+which the
+
+49
+00:03:28.372 --> 00:03:31.025
+physical coupling lacks. They are not the
+same.
+
+50
+00:03:32.126 --> 00:03:35.456
+But their pieces can have the same strengths,
+and that is enough.
+
+51
+00:03:38.300 --> 00:03:41.065
+Back to the loops. Give the sum strength D and
+the
+
+52
+00:03:41.065 --> 00:03:44.245
+difference strength F. The circle becomes an
+ellipse.
+
+53
+00:03:45.347 --> 00:03:47.700
+The squared distance from the centre tells how
+
+54
+00:03:47.700 --> 00:03:49.791
+strongly each state feels the meson.
+
+55
+00:03:50.893 --> 00:03:53.800
+A mixed term is left over, but it cancels when
+we
+
+56
+00:03:53.800 --> 00:03:56.601
+average mirror images, like nucleon and Xi.
+
+57
+00:03:57.702 --> 00:04:01.053
+Most ratios treat the eight states
+differently. At
+
+58
+00:04:01.053 --> 00:04:04.252
+1/√3, the circle returns, and all are equal.
+
+59
+00:04:07.600 --> 00:04:10.512
+Then a loop calculation becomes a counting
+problem.
+
+60
+00:04:11.614 --> 00:04:14.423
+These curves show the loop strengths for
+Lambda,
+
+61
+00:04:14.423 --> 00:04:16.897
+Sigma, and the mean of nucleon and Xi.
+
+62
+00:04:17.998 --> 00:04:22.120
+In general they disagree. At 1/√3, they all
+meet.
+
+63
+00:04:23.221 --> 00:04:26.548
+They meet at three, four and one. Three pions,
+four kaons,
+
+64
+00:04:26.548 --> 00:04:29.321
+one eta. The algebra just counts the mesons.
+
+65
+00:04:32.667 --> 00:04:35.417
+Back to the scale, now with clouds. Each kind
+of
+
+66
+00:04:35.417 --> 00:04:38.131
+meson shifts both sides by the same amount.
+
+67
+00:04:39.232 --> 00:04:42.142
+These loops cannot tip the balance, nor
+separate Sigma
+
+68
+00:04:42.142 --> 00:04:44.708
+from Lambda, whatever the meson masses are.
+
+69
+00:04:45.810 --> 00:04:50.688
+The factor behind this, D² − 3F², has been
+known for decades.
+
+70
+00:04:51.790 --> 00:04:54.291
+The draft offers a reason. It measures how far
+we
+
+71
+00:04:54.291 --> 00:04:56.684
+are from a product where lengths multiply.
+
+72
+00:05:00.033 --> 00:05:02.500
+And what does nature choose? The ratio can be
+
+73
+00:05:02.500 --> 00:05:05.052
+measured in the decays of these particles.
+
+74
+00:05:06.154 --> 00:05:12.316
+A fit gives 0.575. 1/√3 is 0.577.
+
+75
+00:05:13.418 --> 00:05:16.084
+But let's be careful. Allow 10 percent for
+broken
+
+76
+00:05:16.084 --> 00:05:18.619
+symmetry, and the error more than doubles.
+
+77
+00:05:19.721 --> 00:05:24.503
+A lattice computation gives 0.612, about two
+standard deviations away.
+
+78
+00:05:25.604 --> 00:05:28.313
+Quantum corrections also change the ratio, and
+no
+
+79
+00:05:28.313 --> 00:05:31.493
+dynamical reason is known. This may be a
+coincidence.
+
+80
+00:05:34.433 --> 00:05:37.136
+There is another limit. In a loop, a baryon
+can
+
+81
+00:05:37.136 --> 00:05:39.342
+also join a heavier family of ten.
+
+82
+00:05:40.444 --> 00:05:44.097
+These loops matter physically, and they do not
+follow the counting rule.
+
+83
+00:05:45.198 --> 00:05:48.368
+At the special ratio, they alone break the
+mass formula at this
+
+84
+00:05:48.368 --> 00:05:51.335
+order. But the estimates are too uncertain for
+a test.
+
+85
+00:05:52.437 --> 00:05:54.987
+And the balance is no evidence either. The
+meson
+
+86
+00:05:54.987 --> 00:05:57.734
+masses already make the octet correction
+small.
+
+87
+00:06:00.700 --> 00:06:03.392
+So, how sure are we? The mass formula, the
+loop
+
+88
+00:06:03.392 --> 00:06:06.449
+coefficients and the Okubo product are
+classical.
+
+89
+00:06:07.550 --> 00:06:11.827
+The circle identity and the loop strengths
+were checked by computer, exactly.
+
+90
+00:06:12.929 --> 00:06:15.938
+But the match with the data may be a
+coincidence. No reason
+
+91
+00:06:15.938 --> 00:06:18.738
+for it, in the forces between particles, is
+known.
+
+92
+00:06:21.700 --> 00:06:25.002
+Okubo himself left a hint. In 1978, he remarks
+that
+
+93
+00:06:25.002 --> 00:06:28.102
+such an identity may help with baryon loops.
+
+94
+00:06:29.203 --> 00:06:31.828
+One man, two discoveries, and the same eight
+
+95
+00:06:31.828 --> 00:06:34.583
+dimensions. Between them, a simple circle.

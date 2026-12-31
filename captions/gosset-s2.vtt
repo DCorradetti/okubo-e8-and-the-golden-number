@@ -1,0 +1,135 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.997
+Pack equal coins tightly on a table, and mark
+their centres.
+
+2
+00:00:04.347 --> 00:00:08.687
+Around the central coin there are six nearest
+ones. That is the first layer.
+
+3
+00:00:09.037 --> 00:00:12.472
+A little further out there are six more, and
+then another six.
+
+4
+00:00:12.822 --> 00:00:16.622
+The next layer has twelve points. Why twelve,
+after three sixes?
+
+5
+00:00:17.933 --> 00:00:20.859
+The pattern has six mirror lines through its
+centre.
+
+6
+00:00:20.859 --> 00:00:23.535
+They cut the plane into twelve equal wedges.
+
+7
+00:00:23.885 --> 00:00:28.046
+Keep just one wedge, and let the mirrors do
+the rest. This is a kaleidoscope.
+
+8
+00:00:28.396 --> 00:00:32.321
+A point inside the wedge has twelve images,
+one in each wedge.
+
+9
+00:00:32.671 --> 00:00:35.704
+A point on a mirror is its own reflection
+there. Its
+
+10
+00:00:35.704 --> 00:00:38.353
+images meet in pairs, and we see only six.
+
+11
+00:00:39.667 --> 00:00:42.165
+It doesn't last forever. At seven times the
+first
+
+12
+00:00:42.165 --> 00:00:44.659
+distance there is a layer of eighteen points.
+
+13
+00:00:45.009 --> 00:00:48.123
+Eighteen is six plus twelve. The wedge holds
+two points
+
+14
+00:00:48.123 --> 00:00:50.759
+of that layer, and no mirror can join them.
+
+15
+00:00:51.109 --> 00:00:54.484
+So here is the question for any lattice, in
+any dimension.
+
+16
+00:00:54.484 --> 00:00:57.420
+How many points of each layer are in one
+wedge?
+
+17
+00:00:58.733 --> 00:01:01.484
+The most famous lattice in eight dimensions is
+E8,
+
+18
+00:01:01.484 --> 00:01:04.050
+and its layers have a simple counting rule.
+
+19
+00:01:04.400 --> 00:01:07.832
+Take the number of the layer, find its
+divisors,
+
+20
+00:01:07.832 --> 00:01:10.892
+cube them and add. Then multiply by 240.
+
+21
+00:01:11.242 --> 00:01:15.854
+For layer two, one plus eight is nine, and we
+get 2,160.
+
+22
+00:01:16.204 --> 00:01:22.026
+For layer three, one plus 27 is 28. For layer
+four, the sum is 73.
+
+23
+00:01:23.333 --> 00:01:26.962
+A recent draft paper finds a single point
+behind each of the first three
+
+24
+00:01:26.962 --> 00:01:30.639
+layers, and two behind the fourth. For this
+film we went on counting.
+
+25
+00:01:30.989 --> 00:01:34.234
+Layers five and six are again one point each.
+In layer seven
+
+26
+00:01:34.234 --> 00:01:37.246
+the wedge holds two points, and neither is a
+double.
+
+27
+00:01:38.533 --> 00:01:41.117
+So the onion in eight dimensions stumbles on
+the
+
+28
+00:01:41.117 --> 00:01:43.846
+number seven, just like the coins on the
+table.

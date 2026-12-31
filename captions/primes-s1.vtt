@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.418
+Which numbers are fifth powers on the clock of
+a prime? To answer we
+
+2
+00:00:04.418 --> 00:00:08.248
+need the fifth roots of one, the corners of a
+regular pentagon.
+
+3
+00:00:08.598 --> 00:00:12.770
+In a pentagon, the diagonal divided by the
+side is the golden ratio.
+
+4
+00:00:13.120 --> 00:00:15.582
+And in this number system the golden ratio is
+a
+
+5
+00:00:15.582 --> 00:00:18.087
+unit, a number that divides every other one.
+
+6
+00:00:18.437 --> 00:00:21.392
+So here nothing has to be chosen. We ask about
+the
+
+7
+00:00:21.392 --> 00:00:23.956
+root of one, the golden ratio, and five.
+
+8
+00:00:25.267 --> 00:00:28.175
+Here is a fact that you can test. When is the
+golden
+
+9
+00:00:28.175 --> 00:00:30.837
+ratio a fifth power on the clock of a prime?
+
+10
+00:00:31.187 --> 00:00:35.061
+Take a prime that ends in one, subtract one,
+and divide by five.
+
+11
+00:00:35.411 --> 00:00:37.918
+The answer is yes exactly when the prime
+divides
+
+12
+00:00:37.918 --> 00:00:40.102
+the Fibonacci number in that position.
+
+13
+00:00:40.452 --> 00:00:45.194
+For 211 the position is 42, and the prime
+divides that Fibonacci number.
+
+14
+00:00:46.500 --> 00:00:52.311
+Five possible answers, three times. The primes
+fill a grid of 125 points.
+
+15
+00:00:52.661 --> 00:00:55.656
+This grid is known in the theory of symmetry.
+It
+
+16
+00:00:55.656 --> 00:00:58.476
+cuts the Lie algebra E8 into equal pieces.
+
+17
+00:00:58.826 --> 00:01:04.416
+E8 has dimension 248. That is two for each
+point of the grid except the centre.
+
+18
+00:01:05.700 --> 00:01:08.282
+For E8 the explicit product on the grid is not
+
+19
+00:01:08.282 --> 00:01:10.446
+written yet. That is the open part.

@@ -1,0 +1,440 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.017
+Prepare an atom in the same way, again and
+again, and
+
+2
+00:00:04.017 --> 00:00:06.736
+measure it. The answers still jump around.
+
+3
+00:00:07.936 --> 00:00:12.183
+Some measurements are noisier than others. So
+let's search for the quietest one.
+
+4
+00:00:13.383 --> 00:00:15.903
+Here are two different recipes, that share the
+
+5
+00:00:15.903 --> 00:00:18.179
+atoms differently among three levels.
+
+6
+00:00:19.379 --> 00:00:22.500
+Yet for both, in the same units, the quietest
+noise is
+
+7
+00:00:22.500 --> 00:00:25.408
+exactly one, and the loudest is exactly three.
+
+8
+00:00:26.608 --> 00:00:29.149
+Why should they agree? The answer is a way of
+
+9
+00:00:29.149 --> 00:00:31.658
+multiplying arrows, in eight dimensions.
+
+10
+00:00:40.400 --> 00:00:43.380
+First, what is noise? I'm following a recent
+draft paper,
+
+11
+00:00:43.380 --> 00:00:46.296
+about quantum noise and arrows in eight
+dimensions.
+
+12
+00:00:47.496 --> 00:00:49.773
+Atoms with three levels are real things. In
+
+13
+00:00:49.773 --> 00:00:52.195
+quantum computing they're called qutrits.
+
+14
+00:00:53.395 --> 00:00:56.509
+Here is a simulated measurement, on atoms all
+in the
+
+15
+00:00:56.509 --> 00:00:59.575
+same state. Every reading is two, or minus
+one.
+
+16
+00:01:00.775 --> 00:01:03.804
+Two comes up two times out of three, so the
+average is one.
+
+17
+00:01:03.804 --> 00:01:06.519
+The typical distance from it is the
+uncertainty.
+
+18
+00:01:07.719 --> 00:01:10.860
+Now square the readings: four, four, and one.
+The average
+
+19
+00:01:10.860 --> 00:01:13.589
+square is three. That's our measure of noise.
+
+20
+00:01:16.333 --> 00:01:20.505
+The average squared, plus the uncertainty
+squared, gives exactly that three.
+
+21
+00:01:21.705 --> 00:01:26.105
+This holds for any list of numbers. But it
+looks just like Pythagoras.
+
+22
+00:01:27.305 --> 00:01:29.662
+So is there a real arrow, whose shadow is the
+
+23
+00:01:29.662 --> 00:01:32.270
+average, and whose height is the uncertainty?
+
+24
+00:01:35.133 --> 00:01:39.317
+To find it, we need a space where measurements
+and states are both arrows.
+
+25
+00:01:40.517 --> 00:01:43.664
+A measurement on three levels is a 3 × 3 grid.
+Below
+
+26
+00:01:43.664 --> 00:01:46.517
+the diagonal, it just mirrors what's above.
+
+27
+00:01:47.717 --> 00:01:50.908
+We let the diagonal add up to zero, since a
+constant shift
+
+28
+00:01:50.908 --> 00:01:53.579
+isn't noise. That leaves eight free numbers.
+
+29
+00:01:54.779 --> 00:01:58.565
+So a measurement is an arrow in eight
+dimensions. A state lives
+
+30
+00:01:58.565 --> 00:02:02.300
+there too, and if we know it perfectly, its
+length is one.
+
+31
+00:02:05.133 --> 00:02:07.942
+And eight dimensions have a rare gift. You can
+multiply
+
+32
+00:02:07.942 --> 00:02:10.592
+two arrows, so that their lengths multiply
+too.
+
+33
+00:02:11.792 --> 00:02:15.152
+Complex numbers do this in the plane. A
+classical theorem
+
+34
+00:02:15.152 --> 00:02:18.290
+allows only dimensions one, two, four, and
+eight.
+
+35
+00:02:19.490 --> 00:02:22.978
+Two levels need three dimensions, three levels
+need eight,
+
+36
+00:02:22.978 --> 00:02:26.114
+four levels need fifteen. Only three levels
+fit.
+
+37
+00:02:27.314 --> 00:02:30.159
+The product on these grids was found by the
+physicist
+
+38
+00:02:30.159 --> 00:02:32.503
+Susumu Okubo. We'll write it as a star.
+
+39
+00:02:35.367 --> 00:02:38.604
+Back to our example. The state and the
+measurement are unit
+
+40
+00:02:38.604 --> 00:02:41.708
+arrows, and the angle between them is sixty
+degrees.
+
+41
+00:02:42.908 --> 00:02:46.741
+Their product has length one again, and it
+stands at sixty degrees from both.
+
+42
+00:02:47.941 --> 00:02:52.708
+So we see a regular tetrahedron. This is no
+cartoon. These are the true angles.
+
+43
+00:02:53.908 --> 00:02:56.770
+Now add the product to the measurement, and
+turn, until
+
+44
+00:02:56.770 --> 00:02:59.414
+the longer arrow lies flat, next to the state.
+
+45
+00:03:00.614 --> 00:03:06.059
+Its shadow on the state is one, the average.
+Its height is √2, the uncertainty.
+
+46
+00:03:07.259 --> 00:03:11.019
+And its squared length is three: the noise
+that we found in the data.
+
+47
+00:03:14.167 --> 00:03:16.726
+The draft argues that this always works, for
+every
+
+48
+00:03:16.726 --> 00:03:19.638
+measurement, and every state that we know
+perfectly.
+
+49
+00:03:20.838 --> 00:03:23.498
+The noise is the squared length of one arrow:
+the
+
+50
+00:03:23.498 --> 00:03:26.191
+measurement, plus its product with the state.
+
+51
+00:03:29.133 --> 00:03:32.983
+Now hunt for the quietest measurement. Give
+every measurement length
+
+52
+00:03:32.983 --> 00:03:36.402
+one. Then its product with the state has
+length one too.
+
+53
+00:03:37.602 --> 00:03:40.133
+If these two arrows point in opposite ways,
+they
+
+54
+00:03:40.133 --> 00:03:42.387
+cancel, and the measurement is silent.
+
+55
+00:03:43.587 --> 00:03:46.824
+If they point the same way, the sum has length
+two, and
+
+56
+00:03:46.824 --> 00:03:49.782
+the noise is four. Nothing can go beyond that.
+
+57
+00:03:52.633 --> 00:03:55.458
+But most real states are blurred. Draw the
+chances of
+
+58
+00:03:55.458 --> 00:03:57.947
+the three levels as a point in a triangle.
+
+59
+00:03:59.147 --> 00:04:02.887
+The distance from the centre, called t, tells
+how pure the state
+
+60
+00:04:02.887 --> 00:04:06.059
+is. The arrow of the state shrinks to this
+length.
+
+61
+00:04:07.259 --> 00:04:10.617
+The draft finds that the noise now runs from 2
+−
+
+62
+00:04:10.617 --> 00:04:13.595
+2t, up to 2 + 2t. Nothing else matters.
+
+63
+00:04:14.795 --> 00:04:18.846
+Why? Multiplying by any arrow of length one
+keeps all lengths, even
+
+64
+00:04:18.846 --> 00:04:22.300
+if it's not a state. The noise can't see the
+corners.
+
+65
+00:04:25.167 --> 00:04:28.153
+Our two recipes sit on the same circle, at
+distance one
+
+66
+00:04:28.153 --> 00:04:31.226
+half. So for both, the noise runs from one to
+three.
+
+67
+00:04:32.426 --> 00:04:35.350
+Let the state travel around the circle. These
+marks show
+
+68
+00:04:35.350 --> 00:04:37.845
+the noise along eight principal directions.
+
+69
+00:04:39.045 --> 00:04:43.180
+The inner marks dance. But the first and the
+last never move.
+
+70
+00:04:46.333 --> 00:04:50.279
+Check it by hand. For the first recipe, let
+the levels read one, one,
+
+71
+00:04:50.279 --> 00:04:53.960
+and minus two. The last level is empty, so the
+noise is one.
+
+72
+00:04:55.160 --> 00:04:58.631
+For the second, read zero, and plus or minus
+√3. The square
+
+73
+00:04:58.631 --> 00:05:01.823
+is three, for one atom in three. That's one
+again.
+
+74
+00:05:03.023 --> 00:05:05.789
+Simulated data agree. The readings are
+different,
+
+75
+00:05:05.789 --> 00:05:08.353
+but the noise settles at the same values.
+
+76
+00:05:11.300 --> 00:05:13.869
+Is it always like this? With two levels, all
+
+77
+00:05:13.869 --> 00:05:16.863
+measurements of the same size are equally
+loud.
+
+78
+00:05:18.063 --> 00:05:21.396
+With four levels, these two states have the
+same purity. One
+
+79
+00:05:21.396 --> 00:05:24.313
+has a silent measurement, and the other
+doesn't.
+
+80
+00:05:25.513 --> 00:05:28.326
+There, purity isn't enough. And fifteen
+dimensions
+
+81
+00:05:28.326 --> 00:05:30.826
+have no product that multiplies lengths.
+
+82
+00:05:33.667 --> 00:05:37.034
+This could be tested in a laboratory. Take
+atoms in an unknown
+
+83
+00:05:37.034 --> 00:05:39.945
+state, and search for their quietest
+measurement.
+
+84
+00:05:41.145 --> 00:05:44.015
+The quietest and the loudest noise must add up
+to four. So
+
+85
+00:05:44.015 --> 00:05:46.492
+once you know one, you can predict the other.
+
+86
+00:05:49.333 --> 00:05:53.039
+So how sure are we? The rules for averages in
+three level
+
+87
+00:05:53.039 --> 00:05:56.800
+systems are classical, and so is the product
+of Okubo.
+
+88
+00:05:58.000 --> 00:06:00.708
+The arrow formula, and the range of the noise,
+were
+
+89
+00:06:00.708 --> 00:06:03.030
+checked by computer on random examples.
+
+90
+00:06:04.230 --> 00:06:07.326
+The general proofs are in the draft. The
+purity rule is
+
+91
+00:06:07.326 --> 00:06:10.221
+elementary, so it may be known in another
+form.
+
+92
+00:06:13.067 --> 00:06:17.947
+Still, the picture is worth keeping. Noise
+looks like a cloud of random numbers.
+
+93
+00:06:19.147 --> 00:06:23.165
+But with three levels, you can find the whole
+cloud in the length of one arrow.

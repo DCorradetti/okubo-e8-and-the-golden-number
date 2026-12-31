@@ -1,0 +1,128 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.270
+Here is a way to fill space with circles, so
+that no
+
+2
+00:00:03.270 --> 00:00:05.707
+two of them touch, and any two are linked.
+
+3
+00:00:06.057 --> 00:00:08.797
+Every point of space lies on exactly one, and
+one circle
+
+4
+00:00:08.797 --> 00:00:11.296
+is so large that it looks like a straight
+line.
+
+5
+00:00:11.646 --> 00:00:16.535
+Now suppose that space has only 24 points.
+What is left of the linked circles?
+
+6
+00:00:17.833 --> 00:00:22.470
+Here is the secret of the picture. A point is
+a pair of complex numbers, x and
+
+7
+00:00:22.470 --> 00:00:26.593
+y. Turn both by the same angle, and the point
+runs along a circle.
+
+8
+00:00:26.943 --> 00:00:30.367
+What never changes is the ratio, x divided by
+y. It is one
+
+9
+00:00:30.367 --> 00:00:33.754
+complex number, so it's a point on an ordinary
+sphere.
+
+10
+00:00:34.104 --> 00:00:36.766
+So every circle above has a single point
+below.
+
+11
+00:00:36.766 --> 00:00:39.061
+Move the point, and the circle moves.
+
+12
+00:00:39.411 --> 00:00:43.310
+Two different points below always give two
+linked circles above.
+
+13
+00:00:44.600 --> 00:00:47.312
+In four dimensions there is a regular solid
+with 24
+
+14
+00:00:47.312 --> 00:00:49.906
+corners, and it has no relative in our three.
+
+15
+00:00:50.256 --> 00:00:53.983
+Multiply every corner by i, a quarter of a
+turn, and you land on
+
+16
+00:00:53.983 --> 00:00:57.327
+corners again. So the corners must split into
+squares.
+
+17
+00:00:57.677 --> 00:01:02.525
+Twenty four divided by four is six. Six
+squares, on six linked circles.
+
+18
+00:01:02.875 --> 00:01:05.171
+And the six points below are not scattered.
+
+19
+00:01:05.171 --> 00:01:07.400
+They are the corners of an octahedron.
+
+20
+00:01:08.700 --> 00:01:12.395
+Now let the turns go around a different axis,
+and allow six of them.
+
+21
+00:01:12.745 --> 00:01:15.863
+The same 24 corners regroup into four
+hexagons,
+
+22
+00:01:15.863 --> 00:01:18.385
+and the base becomes a tetrahedron.
+
+23
+00:01:18.735 --> 00:01:22.118
+The points have not moved. Only the circles
+through them are new.
+
+24
+00:01:23.433 --> 00:01:25.939
+The linked circles need infinitely many
+points.
+
+25
+00:01:25.939 --> 00:01:28.058
+A finite group keeps their skeleton.
+
+26
+00:01:28.408 --> 00:01:32.132
+Squares, hexagons and decagons above, regular
+solids
+
+27
+00:01:32.132 --> 00:01:35.267
+below, and one simple ratio between them.

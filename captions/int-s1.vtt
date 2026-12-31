@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.741
+Multiply two points of this grid, as complex
+
+2
+00:00:02.741 --> 00:00:04.978
+numbers, and you land on the grid again.
+
+3
+00:00:05.328 --> 00:00:07.835
+That's what makes them whole numbers. You can
+add
+
+4
+00:00:07.835 --> 00:00:10.286
+them and multiply them, and you never leave.
+
+5
+00:00:10.636 --> 00:00:13.305
+Now here is a grid in eight dimensions, and a
+
+6
+00:00:13.305 --> 00:00:16.233
+strange multiplication that has no number one.
+
+7
+00:00:16.583 --> 00:00:20.076
+Multiply the points around the centre, and
+almost every answer
+
+8
+00:00:20.076 --> 00:00:23.544
+falls off the grid. Can whole numbers survive
+here at all?
+
+9
+00:00:24.833 --> 00:00:28.801
+For ordinary complex numbers it works because
+multiplying by a point turns and
+
+10
+00:00:28.801 --> 00:00:32.410
+stretches the whole grid, and the new grid
+sits inside the old one.
+
+11
+00:00:33.700 --> 00:00:36.968
+The strange multiplication was described by
+
+12
+00:00:36.968 --> 00:00:40.284
+Susumu Okubo in 1978, on 3 by 3 matrices.
+
+13
+00:00:40.634 --> 00:00:44.957
+Lengths still multiply. But no matrix plays
+the part of the number one.
+
+14
+00:00:46.267 --> 00:00:49.013
+Where does the root of three come from? The
+same
+
+15
+00:00:49.013 --> 00:00:52.017
+product can be made from octonions, with a
+twist.
+
+16
+00:00:52.367 --> 00:00:56.127
+Before multiplying, two planes are turned by a
+third, one way for x
+
+17
+00:00:56.127 --> 00:00:59.470
+and the other way for y, and both factors are
+reflected.
+
+18
+00:00:59.820 --> 00:01:03.280
+In a recent preprint, those two planes meet
+the grid, called E8, in
+
+19
+00:01:03.280 --> 00:01:06.887
+square grids. Turn a square grid by a third,
+and it misses itself.
+
+20
+00:01:07.237 --> 00:01:12.847
+Let's count. There are 57,600 products of two
+neighbours of the centre.
+
+21
+00:01:13.197 --> 00:01:18.024
+Only 576 of them land on the grid. That is
+exactly one in a hundred.
+
+22
+00:01:19.333 --> 00:01:23.650
+But does a third of a turn have to miss the
+grid? Look at an ordinary cube.
+
+23
+00:01:24.000 --> 00:01:27.637
+Turn it by a third around the vertical axis,
+and it misses itself.
+
+24
+00:01:27.987 --> 00:01:32.610
+Now turn it by a third around its long
+diagonal. Every corner lands on a corner.
+
+25
+00:01:32.960 --> 00:01:36.771
+Do the same in E8. Pass each of three
+directions on to the next
+
+26
+00:01:36.771 --> 00:01:40.055
+one, up to a sign, and do it again with three
+more.
+
+27
+00:01:40.405 --> 00:01:43.650
+It is still a third of a turn in two planes,
+so it is still
+
+28
+00:01:43.650 --> 00:01:46.545
+the Okubo product. Only its position has
+changed.
+
+29
+00:01:47.833 --> 00:01:51.885
+So let's count again. The first products land.
+The first rows land.
+
+30
+00:01:52.235 --> 00:01:58.013
+All 57,600 products land. The grid is closed,
+and it is the whole of E8.
+
+31
+00:01:59.300 --> 00:02:02.188
+The grid was the same, and the product was the
+same. What
+
+32
+00:02:02.188 --> 00:02:04.922
+mattered was how one was turned against the
+other.

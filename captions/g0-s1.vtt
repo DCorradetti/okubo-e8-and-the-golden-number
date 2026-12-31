@@ -1,0 +1,139 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.870
+Cover a floor with equal triangles, squares or
+hexagons, and nothing is
+
+2
+00:00:04.870 --> 00:00:08.948
+left over. Try with regular pentagons, and
+gaps appear at once.
+
+3
+00:00:09.298 --> 00:00:12.436
+This is not a failure of imagination. No
+repeating pattern of
+
+4
+00:00:12.436 --> 00:00:15.106
+points in the plane can have five-fold
+symmetry.
+
+5
+00:00:15.456 --> 00:00:18.523
+And yet there is a kind of whole number whose
+natural shape
+
+6
+00:00:18.523 --> 00:00:21.219
+is a pentagon. This film is about those
+numbers.
+
+7
+00:00:22.533 --> 00:00:26.633
+In the plane, the rotations that preserve a
+grid can only have two,
+
+8
+00:00:26.633 --> 00:00:30.138
+three, four or six steps. Here is why five is
+missing.
+
+9
+00:00:30.488 --> 00:00:33.430
+Suppose a grid has five-fold symmetry. Take
+its
+
+10
+00:00:33.430 --> 00:00:36.384
+shortest step, and turn it into five copies.
+
+11
+00:00:36.734 --> 00:00:40.159
+Add two of the arrows that are two places
+apart. The sum is another
+
+12
+00:00:40.159 --> 00:00:43.324
+step of the grid, and it is shorter than the
+shortest one.
+
+13
+00:00:43.674 --> 00:00:47.612
+That is a contradiction. If we repeat the
+trick, the steps shrink again
+
+14
+00:00:47.612 --> 00:00:51.362
+and again, always by the same factor, one over
+the golden ratio.
+
+15
+00:00:52.667 --> 00:00:56.207
+So instead of fighting the golden ratio, let
+us accept it as a
+
+16
+00:00:56.207 --> 00:00:59.318
+number. We call it φ, and its square is φ plus
+one.
+
+17
+00:00:59.668 --> 00:01:03.946
+The golden integers are all the numbers a plus
+b times φ, where a and b are
+
+18
+00:01:03.946 --> 00:01:07.910
+ordinary integers. Add them or multiply them,
+and you stay inside.
+
+19
+00:01:08.260 --> 00:01:11.876
+On the line they look hopeless. Between any
+two points, however
+
+20
+00:01:11.876 --> 00:01:14.889
+close, there are infinitely many golden
+integers.
+
+21
+00:01:16.200 --> 00:01:20.588
+The cure is to look at each number twice.
+Replace φ by its twin, minus one
+
+22
+00:01:20.588 --> 00:01:24.643
+over φ, and every golden integer gets a second
+value, its shadow.
+
+23
+00:01:24.993 --> 00:01:28.351
+Use the number and its shadow as two
+coordinates. The dust on
+
+24
+00:01:28.351 --> 00:01:31.193
+the line opens up into a perfectly regular
+grid.
+
+25
+00:01:31.543 --> 00:01:34.354
+This is the main trick of the whole series.
+What
+
+26
+00:01:34.354 --> 00:01:37.189
+looks dense in one picture is orderly in two.
+
+27
+00:01:38.500 --> 00:01:41.439
+Five fold symmetry was never forbidden to
+numbers. It was
+
+28
+00:01:41.439 --> 00:01:44.166
+only forbidden to the grids of ordinary
+crystals.

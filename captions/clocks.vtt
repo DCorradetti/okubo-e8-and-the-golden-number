@@ -1,0 +1,472 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.526
+Here is a wall, and a row of long and short
+
+2
+00:00:03.526 --> 00:00:06.096
+tiles, in an order that never repeats.
+
+3
+00:00:07.241 --> 00:00:10.369
+Two signals leave the same point. A fast one
+bounces
+
+4
+00:00:10.369 --> 00:00:13.025
+off the wall, and a slow one walks away.
+
+5
+00:00:14.170 --> 00:00:17.353
+They meet again, and start all over. And each
+meeting point is
+
+6
+00:00:17.353 --> 00:00:20.324
+exactly the golden ratio times farther from
+the wall.
+
+7
+00:00:21.469 --> 00:00:24.268
+But the signals only see the next tile, and
+they only
+
+8
+00:00:24.268 --> 00:00:27.160
+count whole steps. So who does the
+multiplication?
+
+9
+00:00:28.305 --> 00:00:30.742
+The answer comes from a recent draft paper, on
+
+10
+00:00:30.742 --> 00:00:32.847
+clocks that live on a quasicrystal.
+
+11
+00:00:41.600 --> 00:00:45.475
+Let's start with a classical trick, on a road
+with equal marks. The fast
+
+12
+00:00:45.475 --> 00:00:49.008
+signal needs one step per mark, and the slow
+one needs three.
+
+13
+00:00:50.153 --> 00:00:53.256
+Both start at mark two. The fast one needs two
+steps to
+
+14
+00:00:53.256 --> 00:00:56.270
+reach the wall, and four more to reach mark
+four.
+
+15
+00:00:57.414 --> 00:01:00.354
+In those six steps, the slow one has moved by
+two
+
+16
+00:01:00.354 --> 00:01:02.824
+marks. So it is at mark four as well.
+
+17
+00:01:03.969 --> 00:01:06.958
+From four they meet at eight, then at sixteen.
+Two
+
+18
+00:01:06.958 --> 00:01:09.600
+simple signals keep doubling a distance.
+
+19
+00:01:12.367 --> 00:01:16.129
+What if we want to multiply by some other
+factor, λ?
+
+20
+00:01:17.273 --> 00:01:20.688
+The fast signal covers the distance to the
+wall, and then λ times
+
+21
+00:01:20.688 --> 00:01:23.828
+that distance. The slow one only covers the
+difference.
+
+22
+00:01:24.973 --> 00:01:28.636
+So this must be the ratio of the speeds. For
+two, it gives
+
+23
+00:01:28.636 --> 00:01:31.664
+three. For the golden ratio, φ, it gives φ³.
+
+24
+00:01:32.809 --> 00:01:35.921
+But on a road with equal marks, φ times a
+whole number never
+
+25
+00:01:35.921 --> 00:01:38.661
+lands on a mark. The signals need a better
+road.
+
+26
+00:01:41.400 --> 00:01:46.492
+Here is one. Take long tiles of length φ, and
+short tiles of length one.
+
+27
+00:01:47.636 --> 00:01:50.841
+Start from a long tile, and repeat: every long
+becomes
+
+28
+00:01:50.841 --> 00:01:53.525
+long short, and every short becomes long.
+
+29
+00:01:54.669 --> 00:01:58.477
+You get a pattern with no period, the simplest
+model of a quasicrystal.
+
+30
+00:01:59.622 --> 00:02:03.296
+Now stretch the chain by φ. A stretched short
+tile is just a long
+
+31
+00:02:03.296 --> 00:02:06.767
+one. A stretched long tile is exactly a long
+and a short.
+
+32
+00:02:07.912 --> 00:02:10.585
+So every stretched mark lands on a mark of the
+
+33
+00:02:10.585 --> 00:02:13.217
+original chain. This is called inflation.
+
+34
+00:02:16.067 --> 00:02:20.780
+Now the slow signal must be φ³ times slower.
+How do we do that in whole steps?
+
+35
+00:02:21.925 --> 00:02:25.532
+Let the fast signal pay one step for every
+tile. For the slow
+
+36
+00:02:25.532 --> 00:02:28.739
+one, stretch the tile by φ³, and count the
+pieces.
+
+37
+00:02:29.884 --> 00:02:32.775
+A long tile becomes three long and two short.
+Five
+
+38
+00:02:32.775 --> 00:02:35.453
+tiles, so the slow signal pays five steps.
+
+39
+00:02:36.597 --> 00:02:39.528
+A short tile becomes two long and one short.
+Three
+
+40
+00:02:39.528 --> 00:02:42.240
+tiles, three steps. That's the whole rule.
+
+41
+00:02:45.100 --> 00:02:49.957
+Let's check it by hand. Both signals start one
+long tile away from the wall.
+
+42
+00:02:51.102 --> 00:02:54.702
+The fast one takes one step back, and two
+steps out. The slow
+
+43
+00:02:54.702 --> 00:02:58.021
+one crosses a short tile, in three steps. They
+meet.
+
+44
+00:02:59.166 --> 00:03:02.696
+Next, two steps back, and three steps out. The
+slow one
+
+45
+00:03:02.696 --> 00:03:05.899
+crosses a long tile, in five. They meet again.
+
+46
+00:03:07.043 --> 00:03:09.905
+The next ones take eight steps, thirteen,
+twenty-one.
+
+47
+00:03:09.905 --> 00:03:12.476
+The clock ticks with the Fibonacci numbers.
+
+48
+00:03:15.333 --> 00:03:18.795
+Here is the simulation, with time running
+upwards.
+
+49
+00:03:18.795 --> 00:03:21.953
+Let's zoom out, by φ every time they meet.
+
+50
+00:03:23.098 --> 00:03:26.458
+The picture keeps landing on itself, again and
+again.
+
+51
+00:03:27.603 --> 00:03:30.725
+And the wall can stand on any mark. The
+signals meet exactly
+
+52
+00:03:30.725 --> 00:03:33.577
+at the golden point, if it is a mark of the
+chain.
+
+53
+00:03:34.721 --> 00:03:37.620
+If it isn't, they only cross between two
+marks. The
+
+54
+00:03:37.620 --> 00:03:40.201
+draft argues that they never meet on one.
+
+55
+00:03:43.167 --> 00:03:45.335
+But look more closely. The distances are
+
+56
+00:03:45.335 --> 00:03:48.078
+irrational, while the times are whole numbers.
+
+57
+00:03:49.223 --> 00:03:52.999
+So each return must come a little early, or a
+little late.
+
+58
+00:03:54.144 --> 00:03:56.954
+Let's try four hundred starting points, and
+plot
+
+59
+00:03:56.954 --> 00:03:59.254
+each error, in fractions of a step.
+
+60
+00:04:00.398 --> 00:04:02.718
+It looks like plain rounding, a cloud of dots
+
+61
+00:04:02.718 --> 00:04:04.978
+everywhere. But it isn't random at all.
+
+62
+00:04:07.833 --> 00:04:11.001
+To see why, take an ordinary square grid, and
+a line with a
+
+63
+00:04:11.001 --> 00:04:13.936
+golden slope. Keep only the points inside a
+strip.
+
+64
+00:04:15.080 --> 00:04:18.347
+Drop their shadows on the line. The gaps
+between the shadows
+
+65
+00:04:18.347 --> 00:04:21.264
+are our long and short tiles, in the right
+order.
+
+66
+00:04:22.409 --> 00:04:25.386
+So every mark has a second coordinate, its
+height in the
+
+67
+00:04:25.386 --> 00:04:28.242
+strip. But along the road, it was projected
+away.
+
+68
+00:04:31.200 --> 00:04:34.708
+Now take the same errors, and sort them by
+this hidden height.
+
+69
+00:04:35.853 --> 00:04:38.680
+Every point falls on one straight line. The
+error of the
+
+70
+00:04:38.680 --> 00:04:41.404
+clock is the hidden height, times a fixed
+number.
+
+71
+00:04:42.548 --> 00:04:45.557
+So with a good clock and an imperfect ruler,
+you could in
+
+72
+00:04:45.557 --> 00:04:48.869
+principle read this height, just by timing the
+collisions.
+
+73
+00:04:50.014 --> 00:04:52.919
+At each return, the height changes sign and
+shrinks by
+
+74
+00:04:52.919 --> 00:04:55.428
+φ. The beat becomes more and more regular.
+
+75
+00:04:58.367 --> 00:05:01.387
+Could a golden clock have a perfectly steady
+beat instead?
+
+76
+00:05:02.532 --> 00:05:05.437
+Suppose a rule repeats itself at a larger
+scale, with the
+
+77
+00:05:05.437 --> 00:05:08.032
+same number of large steps for each small one.
+
+78
+00:05:09.176 --> 00:05:12.808
+Everything is farther apart, by a power of φ,
+but the top speed
+
+79
+00:05:12.808 --> 00:05:15.883
+is the same. So we need at least that many
+steps.
+
+80
+00:05:17.028 --> 00:05:20.064
+Powers of φ are never whole numbers. So if the
+rule
+
+81
+00:05:20.064 --> 00:05:23.112
+carries information, some speed is always
+lost.
+
+82
+00:05:26.067 --> 00:05:29.511
+Can such a rule exist? The draft builds one,
+in the spirit
+
+83
+00:05:29.511 --> 00:05:32.551
+of classical machines that simulate
+themselves.
+
+84
+00:05:33.696 --> 00:05:37.524
+Cut the chain into large blocks. In each, a
+little program turns on a
+
+85
+00:05:37.524 --> 00:05:41.157
+belt. It computes, and then fast signals tell
+the neighbours.
+
+86
+00:05:42.302 --> 00:05:46.046
+This is a real simulation, with a tiny
+program. After each turn of
+
+87
+00:05:46.046 --> 00:05:49.642
+the belts, the blocks have done one step of a
+smaller rule.
+
+88
+00:05:50.787 --> 00:05:54.188
+Now let the program describe the rule itself.
+The loss can be
+
+89
+00:05:54.188 --> 00:05:57.115
+made as small as you like, but it is never
+zero.
+
+90
+00:06:00.067 --> 00:06:03.172
+How sure are we? The doubling trick, the
+Fibonacci chain,
+
+91
+00:06:03.172 --> 00:06:05.982
+and self simulating machines are all
+classical.
+
+92
+00:06:07.127 --> 00:06:09.931
+The golden clock was simulated exactly, from
+thousands of
+
+93
+00:06:09.931 --> 00:06:12.691
+starting points, and the belts with small
+programs.
+
+94
+00:06:13.836 --> 00:06:16.359
+But the rule that runs itself is far too long
+to
+
+95
+00:06:16.359 --> 00:06:19.290
+simulate. It rests on the proof given in the
+draft.
+
+96
+00:06:22.033 --> 00:06:25.063
+In the plane, the same clock runs along ten
+directions of a
+
+97
+00:06:25.063 --> 00:06:27.727
+quasicrystal, and a star grows from the
+centre.
+
+98
+00:06:28.872 --> 00:06:31.937
+No signal ever knows the golden ratio. It only
+counts
+
+99
+00:06:31.937 --> 00:06:35.194
+tiles. The multiplication was in the road all
+along.

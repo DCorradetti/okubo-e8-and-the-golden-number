@@ -1,0 +1,169 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.249
+Dip a gently bent wire into soapy water, and
+the
+
+2
+00:00:03.249 --> 00:00:05.741
+film that appears is decided by its rim.
+
+3
+00:00:06.091 --> 00:00:09.890
+Every point of the film settles at the average
+height of the points around it.
+
+4
+00:00:10.240 --> 00:00:12.831
+So here is a question. How small can a
+boundary
+
+5
+00:00:12.831 --> 00:00:15.072
+be, and still decide everything else?
+
+6
+00:00:15.422 --> 00:00:19.282
+In eight dimensions the usual answer is a
+sphere of dimension seven.
+
+7
+00:00:19.282 --> 00:00:22.945
+For one strange way of multiplying, dimension
+four is enough.
+
+8
+00:00:24.233 --> 00:00:26.392
+Read the height all the way around, and the
+
+9
+00:00:26.392 --> 00:00:28.802
+average is exactly the height at the centre.
+
+10
+00:00:29.152 --> 00:00:31.981
+A function with this property is called
+harmonic.
+
+11
+00:00:32.331 --> 00:00:35.600
+A bowl is not harmonic. Around the bottom
+every height is
+
+12
+00:00:35.600 --> 00:00:38.380
+above the centre, so the average is too high.
+
+13
+00:00:39.667 --> 00:00:44.252
+Now let the coordinates be bigger numbers. A
+line is still y equals s times x,
+
+14
+00:00:44.252 --> 00:00:48.332
+plus t. But x now moves in a plane, so each
+line is a whole sheet.
+
+15
+00:00:48.682 --> 00:00:52.368
+Here is a function, the real part of x times
+y. On each of these
+
+16
+00:00:52.368 --> 00:00:55.449
+lines it makes a saddle, and saddles are
+harmonic.
+
+17
+00:00:56.733 --> 00:01:01.241
+A recent draft paper asks for this on every
+line in eight dimensions, with the Okubo
+
+18
+00:01:01.241 --> 00:01:05.413
+multiplication. There, lengths multiply, but
+nothing acts as a number one.
+
+19
+00:01:06.700 --> 00:01:10.582
+Fewer functions should need less boundary. So
+which points decide them?
+
+20
+00:01:10.932 --> 00:01:13.606
+Here is the sphere of dimension seven, as a
+cloud
+
+21
+00:01:13.606 --> 00:01:15.880
+of points turning in eight dimensions.
+
+22
+00:01:16.230 --> 00:01:19.833
+Keep only the elements that are equal to their
+own square. They form
+
+23
+00:01:19.833 --> 00:01:23.000
+a space of dimension four, the complex
+projective plane.
+
+24
+00:01:23.350 --> 00:01:26.092
+The draft argues that data on these golden
+points can be
+
+25
+00:01:26.092 --> 00:01:28.985
+chosen freely, and that they decide the whole
+function.
+
+26
+00:01:29.335 --> 00:01:32.344
+Turn the view, and the golden points fill a
+triangle.
+
+27
+00:01:32.344 --> 00:01:34.815
+Its corners are three diagonal matrices.
+
+28
+00:01:36.100 --> 00:01:38.727
+Negative weights have a price. A soap film
+never
+
+29
+00:01:38.727 --> 00:01:41.061
+leaves the range of heights of its rim.
+
+30
+00:01:41.411 --> 00:01:44.186
+Here that can fail. This function stays
+between
+
+31
+00:01:44.186 --> 00:01:46.925
+minus one and two on all the golden points.
+
+32
+00:01:47.275 --> 00:01:49.727
+But walk towards the opposite corner of the
+
+33
+00:01:49.727 --> 00:01:52.550
+hexagon, and it goes down almost to minus two.
+
+34
+00:01:52.900 --> 00:01:56.203
+The small boundary decides the function, but
+it does not surround it.
+
+35
+00:01:57.500 --> 00:02:00.377
+A soap film needs its whole rim. With the
+Okubo
+
+36
+00:02:00.377 --> 00:02:02.902
+product, a much thinner set is enough.

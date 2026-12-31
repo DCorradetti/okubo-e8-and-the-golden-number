@@ -1,0 +1,556 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.483
+In 1982 Dan Shechtman sent a beam of electrons
+through a piece
+
+2
+00:00:04.483 --> 00:00:07.681
+of metal, and saw ten bright spots around a
+circle.
+
+3
+00:00:08.931 --> 00:00:12.056
+Ten spots mean a symmetry that no crystal can
+have.
+
+4
+00:00:12.056 --> 00:00:15.001
+And yet such sharp spots mean perfect order.
+
+5
+00:00:16.251 --> 00:00:19.917
+So there is order without repetition. Where
+does it come from? From a
+
+6
+00:00:19.917 --> 00:00:23.672
+regular lattice in more dimensions, of which
+we see only a shadow.
+
+7
+00:00:33.033 --> 00:00:36.795
+This is the fourth film on the draft papers
+about non-crystallographic
+
+8
+00:00:36.795 --> 00:00:40.585
+integers. We already know the golden integers
+and their shadows.
+
+9
+00:00:41.835 --> 00:00:45.255
+Today the shadows do all the work. We start on
+a line, we go
+
+10
+00:00:45.255 --> 00:00:48.240
+on to the plane, and we end in eight
+dimensions.
+
+11
+00:00:50.600 --> 00:00:54.438
+Here are the golden integers, each placed at
+its value, and at the
+
+12
+00:00:54.438 --> 00:00:57.712
+height of its shadow. The picture is a regular
+grid.
+
+13
+00:00:58.962 --> 00:01:02.207
+Keep only the points inside a horizontal
+strip, and drop them on
+
+14
+00:01:02.207 --> 00:01:05.094
+the line. We get a sequence of long and short
+steps.
+
+15
+00:01:06.344 --> 00:01:09.275
+The long step is φ times the short one. The
+sequence never
+
+16
+00:01:09.275 --> 00:01:12.204
+repeats, and yet it is completely fixed by the
+strip.
+
+17
+00:01:14.567 --> 00:01:17.834
+Look at the order of the steps. Two short ones
+never come
+
+18
+00:01:17.834 --> 00:01:21.237
+together, and there are never three long ones
+in a row.
+
+19
+00:01:22.487 --> 00:01:25.402
+If we count them over a long stretch, the
+ratio of long
+
+20
+00:01:25.402 --> 00:01:28.303
+steps to short steps comes closer and closer
+to φ.
+
+21
+00:01:30.667 --> 00:01:34.827
+Multiply every point by φ. The horizontal
+direction stretches, while
+
+22
+00:01:34.827 --> 00:01:38.441
+the shadow shrinks by the same factor and
+changes sign.
+
+23
+00:01:39.691 --> 00:01:42.435
+So the points of the strip land inside the
+strip. The
+
+24
+00:01:42.435 --> 00:01:45.221
+magnified pattern sits inside the pattern
+itself.
+
+25
+00:01:47.567 --> 00:01:50.653
+In the plane the same idea uses the fifth
+roots of
+
+26
+00:01:50.653 --> 00:01:53.187
+unity, five arrows whose sum is zero.
+
+27
+00:01:54.437 --> 00:01:58.928
+With whole coefficients they reach a dense
+cloud of points. But every point has
+
+28
+00:01:58.928 --> 00:02:03.044
+a shadow. To find it, send each arrow to the
+one at twice the angle.
+
+29
+00:02:04.294 --> 00:02:06.732
+Keep the points whose shadow falls in the
+right
+
+30
+00:02:06.732 --> 00:02:09.006
+window, and the Penrose tiling appears.
+
+31
+00:02:11.367 --> 00:02:14.625
+There is a clock with five hours hidden in
+this picture. Count your
+
+32
+00:02:14.625 --> 00:02:17.794
+steps along the five arrows, and take the
+total modulo five.
+
+33
+00:02:19.044 --> 00:02:23.003
+De Bruijn noticed that the corners of a
+Penrose tiling show only four of
+
+34
+00:02:23.003 --> 00:02:26.718
+the five hours, and each hour has its own
+pentagon as a window.
+
+35
+00:02:29.067 --> 00:02:32.447
+The hour zero never appears. The hours one and
+four use a small
+
+36
+00:02:32.447 --> 00:02:35.649
+pentagon, and the hours two and three use a
+larger one.
+
+37
+00:02:36.899 --> 00:02:40.700
+The ratio between the two sizes is again the
+golden ratio. So the shadow
+
+38
+00:02:40.700 --> 00:02:44.065
+remembers exactly which corner of the tiling
+it comes from.
+
+39
+00:02:46.400 --> 00:02:49.271
+Where does the clock come from? Behind the
+tiling there is a
+
+40
+00:02:49.271 --> 00:02:51.999
+lattice of four dimensions. Compare it with
+its dual, the
+
+41
+00:02:51.999 --> 00:02:54.259
+points that pair with it in whole numbers.
+
+42
+00:02:55.509 --> 00:02:58.353
+The dual is a little larger, and the
+difference between
+
+43
+00:02:58.353 --> 00:03:00.981
+the two is exactly this clock with five hours.
+
+44
+00:03:02.231 --> 00:03:06.364
+Magnify the picture by φ, and every hour is
+multiplied by three.
+
+45
+00:03:08.700 --> 00:03:11.835
+Start with hour one. Magnify, and it becomes
+hour three.
+
+46
+00:03:11.835 --> 00:03:14.659
+Magnify again, and nine is four on this clock.
+
+47
+00:03:15.909 --> 00:03:18.776
+Then twelve is two, and six is one. After four
+
+48
+00:03:18.776 --> 00:03:22.018
+magnifications, every hour is back in its
+place.
+
+49
+00:03:24.367 --> 00:03:27.837
+The dual has a physical meaning. Add the waves
+scattered by all
+
+50
+00:03:27.837 --> 00:03:31.172
+the points of the tiling. Almost everywhere
+they cancel.
+
+51
+00:03:32.422 --> 00:03:36.557
+But at the points labelled by the dual lattice
+they add up. This picture is computed
+
+52
+00:03:36.557 --> 00:03:40.303
+from a few thousand points, and the ten bright
+spots are already there.
+
+53
+00:03:42.667 --> 00:03:45.897
+Now the same question in eight dimensions,
+with the icosians,
+
+54
+00:03:45.897 --> 00:03:49.022
+the golden quaternions of the first film.
+Their dual is the
+
+55
+00:03:49.022 --> 00:03:51.815
+same lattice divided by the square root of
+five.
+
+56
+00:03:53.065 --> 00:03:57.604
+This time the difference has six hundred and
+twenty five classes. They no longer form
+
+57
+00:03:57.604 --> 00:04:01.753
+a clock, but a set of small tables, two by
+two, with entries modulo five.
+
+58
+00:04:03.003 --> 00:04:05.772
+And the one hundred and twenty units of the
+icosians
+
+59
+00:04:05.772 --> 00:04:08.738
+become exactly the tables whose determinant is
+one.
+
+60
+00:04:11.100 --> 00:04:14.739
+We can check the numbers by hand. For the
+first column of such a table we
+
+61
+00:04:14.739 --> 00:04:18.180
+need a pair that is not zero, and there are
+twenty four of them.
+
+62
+00:04:19.430 --> 00:04:23.587
+Then the determinant fixes one coordinate of
+the second column, and leaves the
+
+63
+00:04:23.587 --> 00:04:27.302
+other one free. Twenty four times five is one
+hundred and twenty.
+
+64
+00:04:29.667 --> 00:04:32.723
+Let the units multiply these tables from both
+sides. The six
+
+65
+00:04:32.723 --> 00:04:36.080
+hundred and twenty five classes break into
+only six families.
+
+66
+00:04:37.330 --> 00:04:40.738
+There is zero alone, then one hundred and
+forty four tables with
+
+67
+00:04:40.738 --> 00:04:44.556
+determinant zero, and then four families of
+one hundred and twenty.
+
+68
+00:04:45.806 --> 00:04:49.279
+For Penrose there were four hours besides
+zero, here there are five
+
+69
+00:04:49.279 --> 00:04:52.379
+families. It is the same rule, at two
+different levels.
+
+70
+00:04:54.733 --> 00:04:57.845
+What does this mean for real materials? Take
+the units of
+
+71
+00:04:57.845 --> 00:05:00.551
+the icosians, and forget the real coordinate.
+
+72
+00:05:01.801 --> 00:05:05.117
+Among the points that remain there are the
+twelve corners of an
+
+73
+00:05:05.117 --> 00:05:08.263
+icosahedron, the directions seen in
+icosahedral alloys.
+
+74
+00:05:09.513 --> 00:05:13.219
+The labels of the spots carry the memory of
+the prime five. The papers
+
+75
+00:05:13.219 --> 00:05:16.593
+keep this memory exact, with whole numbers and
+no rounding.
+
+76
+00:05:18.933 --> 00:05:22.699
+It is tempting to replace this lattice by the
+more famous E8,
+
+77
+00:05:22.699 --> 00:05:26.035
+which has the same points. But E8 is its own
+dual.
+
+78
+00:05:27.285 --> 00:05:30.994
+With that choice the six hundred and twenty
+five classes shrink to one, and the
+
+79
+00:05:30.994 --> 00:05:34.389
+labels are lost. The last film of this
+collection tells that story.
+
+80
+00:05:36.733 --> 00:05:41.145
+The last step is the strangest. In spacetime,
+distances can be positive or
+
+81
+00:05:41.145 --> 00:05:45.747
+negative. Boyle and Mygdalas asked whether a
+quasicrystal can live there.
+
+82
+00:05:46.997 --> 00:05:51.131
+One of the papers takes the golden octonions,
+with sixteen whole coordinates, and
+
+83
+00:05:51.131 --> 00:05:55.107
+gives them a new size. It keeps only the
+coefficient of φ in the old one.
+
+84
+00:05:56.357 --> 00:05:59.607
+This new size can be positive or negative.
+There are eight
+
+85
+00:05:59.607 --> 00:06:02.882
+directions of the first kind, and eight of the
+second.
+
+86
+00:06:05.233 --> 00:06:09.149
+Here is the smallest example, in two
+dimensions. Take a golden
+
+87
+00:06:09.149 --> 00:06:12.872
+integer, square it, and keep only the
+coefficient of φ.
+
+88
+00:06:14.122 --> 00:06:18.057
+The result is positive in two opposite regions
+of the plane, and negative in
+
+89
+00:06:18.057 --> 00:06:21.672
+the other two. Between them there are two
+lines where it is zero.
+
+90
+00:06:22.922 --> 00:06:26.208
+In spacetime the lines of this kind are the
+paths of light.
+
+91
+00:06:28.567 --> 00:06:32.120
+Multiplication by φ stretches the positive
+directions, and shrinks the
+
+92
+00:06:32.120 --> 00:06:35.619
+negative ones. It is the same movement that we
+saw in the strip.
+
+93
+00:06:36.869 --> 00:06:41.275
+So a cut through this space gives a pattern
+that can again be magnified by φ.
+
+94
+00:06:42.525 --> 00:06:45.852
+But the visible part is still ordinary space.
+For a true
+
+95
+00:06:45.852 --> 00:06:48.657
+direction of time, we need another lattice.
+
+96
+00:06:51.000 --> 00:06:54.034
+The same thing happens with sixteen
+coordinates. A golden
+
+97
+00:06:54.034 --> 00:06:57.387
+octonion and its shadow both have eight
+directions, and the new
+
+98
+00:06:57.387 --> 00:07:00.565
+size is the difference between the two, up to
+a factor.
+
+99
+00:07:01.815 --> 00:07:05.440
+So the physical space and the shadow space
+enter with opposite
+
+100
+00:07:05.440 --> 00:07:09.140
+signs. This is the geometry behind the eight
+and the eight.
+
+101
+00:07:11.500 --> 00:07:15.729
+The natural candidate has ten dimensions, nine
+of space and one of time. It
+
+102
+00:07:15.729 --> 00:07:19.644
+is built from the icosian lattice and a small
+piece of spacetime.
+
+103
+00:07:20.894 --> 00:07:23.704
+The notes describe the plan, but the golden
+transformation that
+
+104
+00:07:23.704 --> 00:07:26.228
+should generate the pattern has not been found
+yet.
+
+105
+00:07:28.567 --> 00:07:31.060
+The strip, the window, the clock of de Bruijn
+and
+
+106
+00:07:31.060 --> 00:07:33.244
+the lattices themselves are classical.
+
+107
+00:07:34.494 --> 00:07:38.280
+The papers explain both cases with one rule.
+What separates a lattice from
+
+108
+00:07:38.280 --> 00:07:41.856
+its dual is what remains of the ring modulo
+the prime above five.
+
+109
+00:07:43.106 --> 00:07:47.608
+The windows for the icosian case and a true
+example in spacetime are still open.
+
+110
+00:07:49.967 --> 00:07:53.670
+A quasicrystal never repeats, because we see
+only half of it. The other
+
+111
+00:07:53.670 --> 00:07:56.997
+half is the shadow, and together they are in
+perfect order.
+
+112
+00:07:58.247 --> 00:08:00.998
+In the last film, golden numbers meet the
+exceptional
+
+113
+00:08:00.998 --> 00:08:04.258
+symmetries, and a simple one half causes a lot
+of trouble.

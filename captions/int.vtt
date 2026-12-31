@@ -1,0 +1,448 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.141
+Multiply two points of this grid, as complex
+
+2
+00:00:03.141 --> 00:00:05.428
+numbers, and you land on the grid again.
+
+3
+00:00:06.628 --> 00:00:09.135
+That's what makes them whole numbers. You can
+add
+
+4
+00:00:09.135 --> 00:00:11.636
+them and multiply them, and you never leave.
+
+5
+00:00:12.836 --> 00:00:15.505
+Now here is a grid in eight dimensions, and a
+
+6
+00:00:15.505 --> 00:00:18.483
+strange multiplication that has no number one.
+
+7
+00:00:19.683 --> 00:00:23.176
+Multiply the points around the centre, and
+almost every answer
+
+8
+00:00:23.176 --> 00:00:26.694
+falls off the grid. Can whole numbers survive
+here at all?
+
+9
+00:00:35.533 --> 00:00:39.662
+Let's do one product by hand. Two plus i,
+times one plus i.
+
+10
+00:00:40.862 --> 00:00:44.058
+Lengths multiply and angles add, and the
+answer is
+
+11
+00:00:44.058 --> 00:00:46.737
+one plus three i. A point of the grid.
+
+12
+00:00:47.937 --> 00:00:51.148
+In fact, multiplying by a point turns and
+stretches the whole
+
+13
+00:00:51.148 --> 00:00:53.872
+grid, and the new grid sits inside the old
+one.
+
+14
+00:00:55.072 --> 00:00:57.948
+A grid with this property is closed. The
+hexagonal grid is
+
+15
+00:00:57.948 --> 00:01:00.826
+closed too, and both have been known for a
+long time.
+
+16
+00:01:03.667 --> 00:01:06.579
+But most grids are not so lucky. Squash the
+square
+
+17
+00:01:06.579 --> 00:01:09.393
+grid, so that the vertical step is one half.
+
+18
+00:01:10.593 --> 00:01:15.398
+That step, times itself, is minus one quarter.
+It falls between two points.
+
+19
+00:01:16.598 --> 00:01:19.252
+We could add the missing point. But then its
+products
+
+20
+00:01:19.252 --> 00:01:21.756
+are missing, and the grid crumbles into dust.
+
+21
+00:01:22.956 --> 00:01:25.913
+There is another cure. Make the grid coarser,
+and keep
+
+22
+00:01:25.913 --> 00:01:28.519
+only every fourth point in both directions.
+
+23
+00:01:29.719 --> 00:01:32.525
+Now every product lands. The grid is closed
+again,
+
+24
+00:01:32.525 --> 00:01:35.188
+but it is much poorer. Remember this trick.
+
+25
+00:01:38.133 --> 00:01:41.335
+In eight dimensions there is a famous
+multiplication, the
+
+26
+00:01:41.335 --> 00:01:44.675
+octonions. Lengths multiply, and there is a
+number one.
+
+27
+00:01:45.875 --> 00:01:49.060
+There is also a famous grid, called E8. Each
+of
+
+28
+00:01:49.060 --> 00:01:51.885
+its points has 240 nearest neighbours.
+
+29
+00:01:53.085 --> 00:01:56.458
+Take the neighbours of the centre, and
+multiply any two. You
+
+30
+00:01:56.458 --> 00:01:59.519
+always get another one of them. This is
+classical.
+
+31
+00:02:02.367 --> 00:02:06.024
+Now let's give up the number one. In 1978,
+Susumu Okubo
+
+32
+00:02:06.024 --> 00:02:09.334
+described another product, on 3 by 3 matrices.
+
+33
+00:02:10.534 --> 00:02:14.173
+Entries across the diagonal are conjugate, and
+the diagonal
+
+34
+00:02:14.173 --> 00:02:17.383
+adds up to zero. That leaves eight real
+numbers.
+
+35
+00:02:18.583 --> 00:02:21.070
+Multiply in both orders, weigh the two answers
+with
+
+36
+00:02:21.070 --> 00:02:23.856
+conjugate complex numbers, and correct the
+diagonal.
+
+37
+00:02:25.056 --> 00:02:29.428
+Lengths still multiply. But no matrix plays
+the part of the number one.
+
+38
+00:02:32.267 --> 00:02:35.884
+Let's try it on two matrices made only of
+zeros and ones.
+
+39
+00:02:37.084 --> 00:02:41.283
+The two ordinary products have a single one
+each, in opposite corners.
+
+40
+00:02:42.483 --> 00:02:45.390
+So all we see is the two weights. One half,
+and a
+
+41
+00:02:45.390 --> 00:02:47.776
+piece with the square root of three.
+
+42
+00:02:48.976 --> 00:02:52.316
+We started from whole entries, and we fell off
+at the first step.
+
+43
+00:02:55.267 --> 00:02:58.013
+Where does the root of three come from? The
+same
+
+44
+00:02:58.013 --> 00:03:01.067
+product can be made from octonions, with a
+twist.
+
+45
+00:03:02.267 --> 00:03:06.027
+Before multiplying, two planes are turned by a
+third, one way for x
+
+46
+00:03:06.027 --> 00:03:09.420
+and the other way for y, and both factors are
+reflected.
+
+47
+00:03:10.620 --> 00:03:14.434
+In a recent preprint, those two planes meet E8
+in square grids.
+
+48
+00:03:14.434 --> 00:03:17.832
+Turn a square grid by a third, and it misses
+itself.
+
+49
+00:03:19.032 --> 00:03:24.693
+Let's count. There are 57,600 products of two
+neighbours of the centre.
+
+50
+00:03:25.893 --> 00:03:30.770
+Only 576 of them land on the grid. That is
+exactly one in a hundred.
+
+51
+00:03:33.833 --> 00:03:37.430
+The preprint uses our coarse grid trick. In
+four directions keep
+
+52
+00:03:37.430 --> 00:03:40.771
+every second point, and in the other four
+every fourth.
+
+53
+00:03:41.971 --> 00:03:44.625
+Now the coordinates of every product are
+whole, if you also
+
+54
+00:03:44.625 --> 00:03:47.123
+accept the square root of three as a whole
+number.
+
+55
+00:03:48.323 --> 00:03:50.973
+That's a big concession. Sums of ones and
+roots
+
+56
+00:03:50.973 --> 00:03:53.083
+of three fill the line like dust.
+
+57
+00:03:54.283 --> 00:03:56.572
+And the coarse grid is poor. Of the 240
+
+58
+00:03:56.572 --> 00:03:59.464
+neighbours, only sixteen directions are left.
+
+59
+00:04:02.400 --> 00:04:05.196
+Those sixteen are eight perpendicular pairs.
+So this
+
+60
+00:04:05.196 --> 00:04:07.705
+is just a chessboard, in eight dimensions.
+
+61
+00:04:08.905 --> 00:04:12.053
+Still, E8 can be rebuilt from it. Lay down
+sixteen
+
+62
+00:04:12.053 --> 00:04:15.262
+shifted copies of the chessboard, side by
+side.
+
+63
+00:04:16.462 --> 00:04:19.603
+Fifteen of the copies bring sixteen neighbours
+
+64
+00:04:19.603 --> 00:04:22.242
+each. Fifteen times sixteen is 240.
+
+65
+00:04:23.442 --> 00:04:26.668
+So the shape comes back, but the
+multiplication doesn't. For
+
+66
+00:04:26.668 --> 00:04:29.767
+this twist, the preprint shows that E8 is not
+closed.
+
+67
+00:04:32.733 --> 00:04:37.100
+But does a third of a turn have to miss the
+grid? Look at an ordinary cube.
+
+68
+00:04:38.300 --> 00:04:41.987
+Turn it by a third around the vertical axis,
+and it misses itself.
+
+69
+00:04:43.187 --> 00:04:47.860
+Now turn it by a third around its long
+diagonal. Every corner lands on a corner.
+
+70
+00:04:49.060 --> 00:04:52.871
+Do the same in E8. Pass each of three
+directions on to the next
+
+71
+00:04:52.871 --> 00:04:56.205
+one, up to a sign, and do it again with three
+more.
+
+72
+00:04:57.405 --> 00:05:00.650
+It is still a third of a turn in two planes,
+so it is still
+
+73
+00:05:00.650 --> 00:05:03.595
+the Okubo product. Only its position has
+changed.
+
+74
+00:05:06.533 --> 00:05:10.635
+So let's count again. The first products land.
+The first rows land.
+
+75
+00:05:11.835 --> 00:05:17.663
+All 57,600 products land. The grid is closed,
+and it is the whole of E8.
+
+76
+00:05:18.863 --> 00:05:22.128
+A later draft paper, by Daniele Corradetti and
+Alessio
+
+77
+00:05:22.128 --> 00:05:24.857
+Marrani, works with a twist of this kind.
+
+78
+00:05:27.900 --> 00:05:30.620
+So what do we lose without a one? In the table
+of the
+
+79
+00:05:30.620 --> 00:05:33.179
+octonions, one row simply repeats the header.
+
+80
+00:05:34.379 --> 00:05:37.104
+In the Okubo table no row does that. At most
+
+81
+00:05:37.104 --> 00:05:39.645
+six entries out of 240 stay in place.
+
+82
+00:05:40.845 --> 00:05:43.791
+And what do we gain? Take a point y, multiply
+it by x on
+
+83
+00:05:43.791 --> 00:05:46.461
+the left, and then by the same x on the right.
+
+84
+00:05:47.661 --> 00:05:50.316
+You are back at y, for every pair. So we can
+always
+
+85
+00:05:50.316 --> 00:05:52.753
+undo a multiplication, even without a one.
+
+86
+00:05:55.800 --> 00:05:58.696
+How sure are we? The octonions, their closed
+grid
+
+87
+00:05:58.696 --> 00:06:01.074
+and the Okubo algebra are classical.
+
+88
+00:06:02.274 --> 00:06:05.275
+The two counts, the coarse grid and the
+sixteen copies
+
+89
+00:06:05.275 --> 00:06:07.859
+were recomputed by computer for this film.
+
+90
+00:06:09.059 --> 00:06:12.246
+What stays open here is the full list. How
+many closed grids
+
+91
+00:06:12.246 --> 00:06:15.151
+does this product have, and which are the
+largest?
+
+92
+00:06:18.000 --> 00:06:20.794
+Whole numbers can live without a one. What
+they need
+
+93
+00:06:20.794 --> 00:06:23.300
+is a grid and a multiplication that agree.
+
+94
+00:06:24.500 --> 00:06:27.525
+Here the grid was the same, and the product
+was the same. What
+
+95
+00:06:27.525 --> 00:06:30.214
+mattered was how one was turned against the
+other.

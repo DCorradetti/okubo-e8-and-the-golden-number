@@ -1,0 +1,115 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.230
+Here are nine points. Let the square wrap
+around, like an old video game.
+
+2
+00:00:05.580 --> 00:00:08.386
+Walk off the right edge, and you come back on
+the left.
+
+3
+00:00:08.386 --> 00:00:10.984
+Every straight line meets exactly three
+points.
+
+4
+00:00:11.334 --> 00:00:16.200
+There are four directions, with three parallel
+lines each. Twelve lines in all.
+
+5
+00:00:16.550 --> 00:00:19.567
+Three points in order make a triangle. Take
+twice
+
+6
+00:00:19.567 --> 00:00:21.984
+its area, with a sign, modulo three.
+
+7
+00:00:23.300 --> 00:00:28.600
+Now the rule. Area zero counts plus one, area
+one minus one, area two nothing.
+
+8
+00:00:28.950 --> 00:00:32.198
+To find the product at a point, join it to
+every pair of points.
+
+9
+00:00:32.198 --> 00:00:34.987
+Multiply their numbers by the coefficient, and
+add.
+
+10
+00:00:35.337 --> 00:00:38.920
+The draft argues that this is exactly the
+Okubo product.
+
+11
+00:00:40.233 --> 00:00:43.025
+The product knows only areas. So any map that
+
+12
+00:00:43.025 --> 00:00:45.583
+preserves areas preserves the product.
+
+13
+00:00:45.933 --> 00:00:50.430
+Count them. The first point has nine places to
+go, and the second has eight.
+
+14
+00:00:50.780 --> 00:00:53.781
+The third must keep the area, and that leaves
+
+15
+00:00:53.781 --> 00:00:56.848
+three. Nine times eight times three is 216.
+
+16
+00:00:58.133 --> 00:01:02.084
+Were those three coefficients my own choice?
+Could other numbers work?
+
+17
+00:01:02.434 --> 00:01:05.597
+Ask only for the same symmetries. They leave
+three free
+
+18
+00:01:05.597 --> 00:01:08.959
+numbers: equal points, aligned points, and
+orientation.
+
+19
+00:01:09.309 --> 00:01:12.477
+Now ask that lengths are multiplied, and
+measure the error
+
+20
+00:01:12.477 --> 00:01:15.408
+for every choice. It vanishes in four places
+only.
+
+21
+00:01:15.758 --> 00:01:18.761
+Those four are the same product, up to a sign
+and the
+
+22
+00:01:18.761 --> 00:01:21.341
+order of the factors. The rule was forced.
+
+23
+00:01:22.633 --> 00:01:26.147
+The octonions have their seven points. The
+Okubo algebra has nine,
+
+24
+00:01:26.147 --> 00:01:29.275
+where lines are idempotents, and areas are the
+product.

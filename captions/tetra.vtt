@@ -1,0 +1,473 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:07.117
+Here are 240 points in eight dimensions. They
+are called the roots of E8.
+
+2
+00:00:07.954 --> 00:00:10.471
+We can only see their shadow, so let's turn
+them
+
+3
+00:00:10.471 --> 00:00:12.609
+slowly, and watch the shadow change.
+
+4
+00:00:13.446 --> 00:00:16.995
+From this direction, everything collapses. All
+the points fall
+
+5
+00:00:16.995 --> 00:00:20.108
+onto just thirteen places, in the shape of a
+star.
+
+6
+00:00:20.945 --> 00:00:24.368
+But this direction isn't the only one. More
+than a thousand
+
+7
+00:00:24.368 --> 00:00:27.751
+show the same star. Is there any reason to
+choose one?
+
+8
+00:00:36.600 --> 00:00:39.533
+Let's practise in three dimensions. This solid
+has
+
+9
+00:00:39.533 --> 00:00:42.656
+twelve corners, and it is called a
+cuboctahedron.
+
+10
+00:00:43.493 --> 00:00:46.530
+Cut it through the middle, and six corners
+form a regular
+
+11
+00:00:46.530 --> 00:00:49.443
+hexagon. Three more sit above it, and three
+below.
+
+12
+00:00:50.280 --> 00:00:53.127
+Now shine a light straight down on the
+hexagon. Its six
+
+13
+00:00:53.127 --> 00:00:55.914
+corners keep their full distance from the
+centre.
+
+14
+00:00:56.750 --> 00:00:59.830
+The other six land closer in, exactly where
+the two
+
+15
+00:00:59.830 --> 00:01:02.555
+big triangles of a star cross each other.
+
+16
+00:01:03.392 --> 00:01:08.246
+Twelve is six plus six. That is our first
+star, and you can check it by eye.
+
+17
+00:01:11.100 --> 00:01:14.355
+In E8 the recipe is the same. Choose six roots
+that form a
+
+18
+00:01:14.355 --> 00:01:17.805
+regular hexagon, and project everything onto
+their plane.
+
+19
+00:01:18.641 --> 00:01:22.590
+The six roots are the points of the star, and
+each of them stands alone.
+
+20
+00:01:23.427 --> 00:01:26.163
+But the crossings are crowded. Tilt the view a
+
+21
+00:01:26.163 --> 00:01:29.209
+little, and every crossing opens into 27
+roots.
+
+22
+00:01:30.046 --> 00:01:33.791
+The centre opens into 72. They are
+perpendicular to our
+
+23
+00:01:33.791 --> 00:01:37.377
+plane, and they form a smaller system, called
+E6.
+
+24
+00:01:38.214 --> 00:01:43.599
+Six, plus 72, plus six times 27. That makes
+240.
+
+25
+00:01:44.436 --> 00:01:47.324
+This picture is known as the Magic Star.
+
+26
+00:01:50.267 --> 00:01:53.527
+So which hexagon should we choose? Turn to
+another one. The
+
+27
+00:01:53.527 --> 00:01:56.595
+points scramble, and then the same star comes
+back.
+
+28
+00:01:57.432 --> 00:02:01.868
+There are 1120 hexagons, and each of them has
+its own star.
+
+29
+00:02:02.705 --> 00:02:05.767
+They are all equivalent. Some symmetry of the
+roots
+
+30
+00:02:05.767 --> 00:02:08.239
+carries any one of them to any other.
+
+31
+00:02:09.076 --> 00:02:11.672
+The geometry has no favourite. To prefer one,
+we
+
+32
+00:02:11.672 --> 00:02:14.031
+need something more, a way to multiply.
+
+33
+00:02:16.867 --> 00:02:18.743
+The octonions are numbers with eight
+
+34
+00:02:18.743 --> 00:02:21.287
+coordinates, so they can multiply our roots.
+
+35
+00:02:22.124 --> 00:02:25.610
+The Okubo product is a twisted cousin. Flip
+both factors, turn
+
+36
+00:02:25.610 --> 00:02:28.841
+them by a symmetry of order three, and then
+multiply.
+
+37
+00:02:29.678 --> 00:02:33.837
+A recent draft paper asks what this product
+sees when it looks at the roots.
+
+38
+00:02:34.674 --> 00:02:36.727
+So take each root, and move it to its own
+
+39
+00:02:36.727 --> 00:02:39.079
+square. The square is always another root.
+
+40
+00:02:39.916 --> 00:02:42.950
+Almost all of them travel. But exactly twelve
+stay
+
+41
+00:02:42.950 --> 00:02:45.870
+where they are. They are called idempotents.
+
+42
+00:02:48.833 --> 00:02:52.676
+How are these twelve placed? Compare them in
+pairs. Some meet at
+
+43
+00:02:52.676 --> 00:02:55.929
+120 degrees, and all the others are
+perpendicular.
+
+44
+00:02:56.766 --> 00:03:00.111
+Put them in the right order, and four blocks
+appear. They
+
+45
+00:03:00.111 --> 00:03:03.237
+are four triangles, in four perpendicular
+planes.
+
+46
+00:03:04.074 --> 00:03:07.000
+And a triangle is half of a star. Add the
+three
+
+47
+00:03:07.000 --> 00:03:09.989
+opposite roots, and the hexagon is complete.
+
+48
+00:03:10.826 --> 00:03:15.281
+So out of 1120 stars, the product chooses
+four.
+
+49
+00:03:18.133 --> 00:03:21.388
+Here they are. Four stars of the same 240
+roots,
+
+50
+00:03:21.388 --> 00:03:24.079
+seen from four perpendicular planes.
+
+51
+00:03:24.916 --> 00:03:27.828
+Follow one root. In the first star it falls in
+the centre,
+
+52
+00:03:27.828 --> 00:03:30.338
+and in the other three it sits at a crossing.
+
+53
+00:03:31.175 --> 00:03:33.734
+Try a different root. Again it is in the
+centre
+
+54
+00:03:33.734 --> 00:03:35.945
+once, and three times at a crossing.
+
+55
+00:03:36.782 --> 00:03:39.676
+And an idempotent? It is a point of one star,
+and it
+
+56
+00:03:39.676 --> 00:03:42.041
+sits in the centre of the other three.
+
+57
+00:03:44.900 --> 00:03:47.486
+Let's turn this into a word game. The centre
+and
+
+58
+00:03:47.486 --> 00:03:49.621
+the six points get the letter zero.
+
+59
+00:03:50.458 --> 00:03:53.884
+The six crossings form two triangles. One
+triangle gets the
+
+60
+00:03:53.884 --> 00:03:56.805
+letter one, and the other gets the letter two.
+
+61
+00:03:57.642 --> 00:03:59.932
+Now read the four stars in order, and every
+
+62
+00:03:59.932 --> 00:04:02.154
+root spells a word with four letters.
+
+63
+00:04:05.500 --> 00:04:08.697
+With three letters there are 81 possible
+words. How
+
+64
+00:04:08.697 --> 00:04:11.518
+many of them do the roots use? Only nine.
+
+65
+00:04:12.355 --> 00:04:14.684
+Cover any two letters of such a word. The
+other
+
+66
+00:04:14.684 --> 00:04:16.619
+two are enough to find them again.
+
+67
+00:04:17.455 --> 00:04:20.395
+Or suppose that one letter is wrong. This word
+is
+
+68
+00:04:20.395 --> 00:04:22.745
+not on the list. Can you repair it?
+
+69
+00:04:23.581 --> 00:04:26.167
+Only one word on the list is a single letter
+
+70
+00:04:26.167 --> 00:04:28.533
+away. So that must be the right one.
+
+71
+00:04:29.370 --> 00:04:32.549
+In fact, each of the 81 words is on the list,
+or
+
+72
+00:04:32.549 --> 00:04:35.383
+one step from exactly one word that is.
+
+73
+00:04:36.220 --> 00:04:38.803
+This is the tetracode, a classical spelling
+
+74
+00:04:38.803 --> 00:04:41.637
+checker. Here, the four stars spell it out.
+
+75
+00:04:44.600 --> 00:04:48.176
+The words also explain the numbers. 24 roots
+spell four
+
+76
+00:04:48.176 --> 00:04:51.221
+zeros, the idempotents and their opposites.
+
+77
+00:04:52.058 --> 00:04:55.419
+Each of the other eight words is spelled by 27
+roots.
+
+78
+00:04:56.256 --> 00:04:59.585
+Now, which words begin with zero? Only three
+of
+
+79
+00:04:59.585 --> 00:05:02.244
+them. Together they hold 78 roots.
+
+80
+00:05:03.081 --> 00:05:07.428
+Take away the six points of the first star,
+and 72 are left for its centre.
+
+81
+00:05:08.265 --> 00:05:10.975
+The same count works for every star, because
+each
+
+82
+00:05:10.975 --> 00:05:13.327
+letter is zero in exactly three words.
+
+83
+00:05:16.267 --> 00:05:22.286
+How alike are the four stars? The draft counts
+216 symmetries of the product.
+
+84
+00:05:23.123 --> 00:05:26.163
+They move the stars as rotations move the
+corners of a
+
+85
+00:05:26.163 --> 00:05:29.396
+tetrahedron, so any star can be carried to any
+other.
+
+86
+00:05:30.233 --> 00:05:34.561
+But no symmetry exchanges two of the stars,
+and leaves the other two in place.
+
+87
+00:05:37.500 --> 00:05:40.462
+Could we even multiply the words? Take a root
+for each
+
+88
+00:05:40.462 --> 00:05:43.234
+word, multiply the roots, and read the result.
+
+89
+00:05:44.071 --> 00:05:47.844
+Now take two other roots, with the same two
+words. The answer is
+
+90
+00:05:47.844 --> 00:05:51.218
+different. So the words alone don't know the
+product.
+
+91
+00:05:52.055 --> 00:05:55.190
+The regions of a star don't know it either.
+Out of 64 pairs
+
+92
+00:05:55.190 --> 00:05:58.044
+of regions, only three have a predictable
+answer.
+
+93
+00:06:01.000 --> 00:06:04.141
+What is known, and what is open? The Magic
+Star, the
+
+94
+00:06:04.141 --> 00:06:07.532
+tetracode, and the way they sit in E8 are
+classical.
+
+95
+00:06:08.369 --> 00:06:11.663
+The draft shows how one product selects the
+four stars, and a
+
+96
+00:06:11.663 --> 00:06:14.559
+computer checked every count in exact
+arithmetic.
+
+97
+00:06:15.396 --> 00:06:18.147
+One question stays open. The regions of a star
+have no
+
+98
+00:06:18.147 --> 00:06:20.894
+product, so what structure do they carry
+instead?
+
+99
+00:06:24.033 --> 00:06:28.608
+So where should we stand, to look at E8? The
+roots alone don't say.
+
+100
+00:06:29.445 --> 00:06:32.232
+A multiplication does. It points at four
+stars, and
+
+101
+00:06:32.232 --> 00:06:34.940
+together they speak a language of nine words.

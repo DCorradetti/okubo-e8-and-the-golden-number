@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.841
+Here are six arrows. Each of them carries a
+
+2
+00:00:02.841 --> 00:00:05.219
+mirror, standing at a right angle to it.
+
+3
+00:00:05.569 --> 00:00:09.524
+Reflect the star in any of its mirrors, and it
+lands exactly on itself.
+
+4
+00:00:09.874 --> 00:00:12.916
+Now add a second star, with longer arrows. How
+can we
+
+5
+00:00:12.916 --> 00:00:15.814
+turn it, so that every mirror keeps both
+stars?
+
+6
+00:00:16.164 --> 00:00:20.336
+Turn it slowly, and almost every angle fails.
+Only two of them work.
+
+7
+00:00:21.633 --> 00:00:24.568
+Here is one that works. The second star is √3
+times
+
+8
+00:00:24.568 --> 00:00:26.897
+longer, and turned by thirty degrees.
+
+9
+00:00:27.247 --> 00:00:31.911
+The mirrors agree. One jump is three, the
+other is one. All whole numbers.
+
+10
+00:00:33.200 --> 00:00:36.591
+Now a recent draft paper asks for the golden
+ratio instead.
+
+11
+00:00:36.591 --> 00:00:39.492
+The second star is longer by φ, and we turn
+it.
+
+12
+00:00:39.842 --> 00:00:43.193
+This curve shows how badly its mirrors miss
+the small star. It
+
+13
+00:00:43.193 --> 00:00:46.474
+touches zero at two angles only, zero and
+thirty degrees.
+
+14
+00:00:46.824 --> 00:00:49.789
+Try thirty. The mirrors are happy, but the
+jump is φ
+
+15
+00:00:49.789 --> 00:00:52.725
+times √3, and that is not a golden whole
+number.
+
+16
+00:00:53.075 --> 00:00:55.951
+Try zero. The jumps are φ, and one over φ,
+
+17
+00:00:55.951 --> 00:00:58.821
+which is φ minus one. Both are allowed.
+
+18
+00:00:59.171 --> 00:01:01.579
+So only the parallel star survives.
+
+19
+00:01:02.867 --> 00:01:05.640
+This solution is not deep. A mirror does not
+see the
+
+20
+00:01:05.640 --> 00:01:07.974
+length of its arrow, only the direction.
+
+21
+00:01:09.267 --> 00:01:12.429
+Root three can turn a star, and make a richer
+one.
+
+22
+00:01:12.779 --> 00:01:16.226
+The golden ratio builds some of the most
+beautiful solids. But in
+
+23
+00:01:16.226 --> 00:01:19.609
+every case we tried, its second star can only
+stay parallel.

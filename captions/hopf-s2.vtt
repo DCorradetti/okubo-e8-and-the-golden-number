@@ -1,0 +1,111 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.099
+In eight dimensions there is a famous solid
+
+2
+00:00:03.099 --> 00:00:05.596
+with 240 corners, the Gosset polytope.
+
+3
+00:00:05.946 --> 00:00:10.204
+Write each corner as a pair of quaternions,
+and sort them by their ratio. They
+
+4
+00:00:10.204 --> 00:00:14.225
+fall into ten groups, and each one is a
+regular solid with 24 corners.
+
+5
+00:00:14.575 --> 00:00:17.893
+The ten points below form the five dimensional
+cousin of the
+
+6
+00:00:17.893 --> 00:00:21.742
+octahedron. Each is joined to all the others,
+except its opposite.
+
+7
+00:00:23.033 --> 00:00:25.931
+Each of these solids can be cut into six
+squares, with
+
+8
+00:00:25.931 --> 00:00:28.761
+quarter turns. So let's do it in all ten of
+them.
+
+9
+00:00:29.111 --> 00:00:33.443
+Ten times six is sixty. Sixty squares make up
+the whole polytope.
+
+10
+00:00:33.793 --> 00:00:37.214
+Now there is a choice. With quaternions the
+order matters, so
+
+11
+00:00:37.214 --> 00:00:40.610
+should the quarter turn act on the left, or on
+the right?
+
+12
+00:00:40.960 --> 00:00:43.538
+For a single 24 cell it makes no difference.
+One
+
+13
+00:00:43.538 --> 00:00:45.940
+picture is the mirror image of the other.
+
+14
+00:00:47.233 --> 00:00:50.665
+So a recent draft paper tests both on the
+whole polytope. For each
+
+15
+00:00:50.665 --> 00:00:53.725
+square, count the squares that are
+perpendicular to it.
+
+16
+00:00:54.075 --> 00:00:56.524
+With i on the right, every one of the sixty
+
+17
+00:00:56.524 --> 00:00:59.117
+squares has fifteen. No square is special.
+
+18
+00:00:59.467 --> 00:01:03.020
+With i on the left, twelve squares have
+fifteen, but the
+
+19
+00:01:03.020 --> 00:01:06.392
+other 48 have only eleven. The symmetry is
+broken.
+
+20
+00:01:06.742 --> 00:01:10.577
+The ratio knew it already. The right side is
+the side that cancels in the
+
+21
+00:01:10.577 --> 00:01:14.034
+ratio, so there a single turn works in all ten
+pieces at once.
+
+22
+00:01:15.333 --> 00:01:18.533
+Squares above, a regular figure below, and one
+simple ratio
+
+23
+00:01:18.533 --> 00:01:21.661
+between them. But only if you stand on the
+right side.

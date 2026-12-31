@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.667
+Here are 240 points in eight dimensions. They
+are called the roots of E8.
+
+2
+00:00:07.017 --> 00:00:09.535
+We can only see their shadow, so let's turn
+them
+
+3
+00:00:09.535 --> 00:00:11.622
+slowly, and watch the shadow change.
+
+4
+00:00:11.972 --> 00:00:15.522
+From this direction, everything collapses. All
+the points fall
+
+5
+00:00:15.522 --> 00:00:18.584
+onto just thirteen places, in the shape of a
+star.
+
+6
+00:00:18.934 --> 00:00:22.357
+But this direction isn't the only one. More
+than a thousand
+
+7
+00:00:22.357 --> 00:00:25.690
+show the same star. Is there any reason to
+choose one?
+
+8
+00:00:27.000 --> 00:00:30.899
+The six roots are the points of the star, and
+each of them stands alone.
+
+9
+00:00:31.249 --> 00:00:33.985
+But the crossings are crowded. Tilt the view a
+
+10
+00:00:33.985 --> 00:00:36.981
+little, and every crossing opens into 27
+roots.
+
+11
+00:00:37.331 --> 00:00:41.075
+The centre opens into 72. They are
+perpendicular to our
+
+12
+00:00:41.075 --> 00:00:44.611
+plane, and they form a smaller system, called
+E6.
+
+13
+00:00:44.961 --> 00:00:50.297
+Six, plus 72, plus six times 27. That makes
+240.
+
+14
+00:00:50.647 --> 00:00:53.485
+This picture is known as the Magic Star.
+
+15
+00:00:54.800 --> 00:00:57.863
+They are all equivalent. Some symmetry of the
+roots
+
+16
+00:00:57.863 --> 00:01:00.285
+carries any one of them to any other.
+
+17
+00:01:00.635 --> 00:01:03.231
+The geometry has no favourite. To prefer one,
+we
+
+18
+00:01:03.231 --> 00:01:05.540
+need something more, a way to multiply.
+
+19
+00:01:06.833 --> 00:01:10.677
+So let's multiply. The Okubo product takes two
+roots, flips them, turns
+
+20
+00:01:10.677 --> 00:01:14.288
+them by a symmetry of order three, and then
+uses the octonions.
+
+21
+00:01:14.638 --> 00:01:18.748
+A recent draft paper asks what this product
+sees when it looks at the roots.
+
+22
+00:01:19.098 --> 00:01:21.150
+So take each root, and move it to its own
+
+23
+00:01:21.150 --> 00:01:23.452
+square. The square is always another root.
+
+24
+00:01:23.802 --> 00:01:26.837
+Almost all of them travel. But exactly twelve
+stay
+
+25
+00:01:26.837 --> 00:01:29.707
+where they are. They are called idempotents.
+
+26
+00:01:31.000 --> 00:01:34.843
+How are these twelve placed? Compare them in
+pairs. Some meet at
+
+27
+00:01:34.843 --> 00:01:38.045
+120 degrees, and all the others are
+perpendicular.
+
+28
+00:01:38.396 --> 00:01:41.741
+Put them in the right order, and four blocks
+appear. They
+
+29
+00:01:41.741 --> 00:01:44.817
+are four triangles, in four perpendicular
+planes.
+
+30
+00:01:45.167 --> 00:01:48.093
+And a triangle is half of a star. Add the
+three
+
+31
+00:01:48.093 --> 00:01:51.032
+opposite roots, and the hexagon is complete.
+
+32
+00:01:51.382 --> 00:01:55.786
+So out of 1120 stars, the product chooses
+four.
+
+33
+00:01:57.100 --> 00:02:00.119
+So where should we stand, to look at E8? The
+roots
+
+34
+00:02:00.119 --> 00:02:02.674
+alone don't say. A multiplication does.

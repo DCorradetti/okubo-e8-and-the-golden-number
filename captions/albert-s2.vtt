@@ -1,0 +1,99 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.346
+Which matrices are equal to their own square?
+Start with ordinary numbers.
+
+2
+00:00:05.696 --> 00:00:08.903
+Put one half in four places. Each entry of the
+square is
+
+3
+00:00:08.903 --> 00:00:11.680
+a quarter plus a quarter, so nothing changes.
+
+4
+00:00:12.030 --> 00:00:15.846
+Such a matrix is a direction in space. This
+one joins two
+
+5
+00:00:15.846 --> 00:00:19.930
+opposite edges of a cube. A minus sign gives
+another pair.
+
+6
+00:00:20.280 --> 00:00:23.256
+There are three families of edges, so choose
+three signs.
+
+7
+00:00:23.256 --> 00:00:25.857
+When do the three directions lie in one plane?
+
+8
+00:00:26.208 --> 00:00:29.909
+Exactly when the signs multiply to minus one.
+There are four such
+
+9
+00:00:29.909 --> 00:00:33.013
+planes, each cutting the cube in a regular
+hexagon.
+
+10
+00:00:34.300 --> 00:00:39.385
+Now let the entries be bigger numbers, with
+two, four or eight dimensions. The
+
+11
+00:00:39.385 --> 00:00:44.083
+whole matrix grows from six numbers to nine,
+fifteen, and finally 27.
+
+12
+00:00:44.433 --> 00:00:50.457
+This is the Albert algebra, of dimension 27.
+Its symmetries form the group F4.
+
+13
+00:00:51.767 --> 00:00:54.505
+Two recent draft papers take the entries on
+the E8
+
+14
+00:00:54.505 --> 00:00:57.499
+lattice, a very symmetric grid in eight
+dimensions.
+
+15
+00:00:57.849 --> 00:01:00.205
+With whole entries there are only three such
+
+16
+00:01:00.205 --> 00:01:02.334
+matrices, the corners of a triangle.
+
+17
+00:01:02.683 --> 00:01:05.973
+With halves, each sign becomes one of the 240
+
+18
+00:01:05.973 --> 00:01:09.681
+shortest vectors of the grid. 723 points in
+all.
+
+19
+00:01:10.031 --> 00:01:12.987
+And when do three of them lie on a line? When
+the first
+
+20
+00:01:12.987 --> 00:01:15.552
+is minus the Okubo product of the other two.
+
+21
+00:01:15.902 --> 00:01:18.482
+The multiplication is written in the geometry.

@@ -1,0 +1,156 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.617
+Prepare an atom in the same way, again and
+again, and
+
+2
+00:00:03.617 --> 00:00:06.286
+measure it. The answers still jump around.
+
+3
+00:00:06.636 --> 00:00:10.833
+Some measurements are noisier than others. So
+let's search for the quietest one.
+
+4
+00:00:11.183 --> 00:00:13.703
+Here are two different recipes, that share the
+
+5
+00:00:13.703 --> 00:00:15.929
+atoms differently among three levels.
+
+6
+00:00:16.279 --> 00:00:19.400
+Yet for both, in the same units, the quietest
+noise is
+
+7
+00:00:19.400 --> 00:00:22.258
+exactly one, and the loudest is exactly three.
+
+8
+00:00:22.608 --> 00:00:26.130
+Why should they agree? A recent draft paper
+finds the answer in
+
+9
+00:00:26.130 --> 00:00:29.069
+a way of multiplying arrows, in eight
+dimensions.
+
+10
+00:00:30.367 --> 00:00:34.216
+Now hunt for the quietest measurement. Give
+every measurement length
+
+11
+00:00:34.216 --> 00:00:37.586
+one. Then its product with the state has
+length one too.
+
+12
+00:00:37.936 --> 00:00:40.466
+If these two arrows point in opposite ways,
+they
+
+13
+00:00:40.466 --> 00:00:42.670
+cancel, and the measurement is silent.
+
+14
+00:00:43.020 --> 00:00:46.257
+If they point the same way, the sum has length
+two, and
+
+15
+00:00:46.257 --> 00:00:49.165
+the noise is four. Nothing can go beyond that.
+
+16
+00:00:50.467 --> 00:00:53.292
+But most real states are blurred. Draw the
+chances of
+
+17
+00:00:53.292 --> 00:00:55.731
+the three levels as a point in a triangle.
+
+18
+00:00:56.081 --> 00:00:59.821
+The distance from the centre, called t, tells
+how pure the state
+
+19
+00:00:59.821 --> 00:01:02.942
+is. The arrow of the state shrinks to this
+length.
+
+20
+00:01:03.292 --> 00:01:06.650
+The draft finds that the noise now runs from 2
+−
+
+21
+00:01:06.650 --> 00:01:09.578
+2t, up to 2 + 2t. Nothing else matters.
+
+22
+00:01:09.928 --> 00:01:13.979
+Why? Multiplying by any arrow of length one
+keeps all lengths, even
+
+23
+00:01:13.979 --> 00:01:17.384
+if it's not a state. The noise can't see the
+corners.
+
+24
+00:01:18.700 --> 00:01:21.686
+Our two recipes sit on the same circle, at
+distance one
+
+25
+00:01:21.686 --> 00:01:24.710
+half. So for both, the noise runs from one to
+three.
+
+26
+00:01:25.060 --> 00:01:27.983
+Let the state travel around the circle. These
+marks show
+
+27
+00:01:27.983 --> 00:01:30.428
+the noise along eight principal directions.
+
+28
+00:01:30.778 --> 00:01:34.863
+The inner marks dance. But the first and the
+last never move.
+
+29
+00:01:36.167 --> 00:01:39.534
+This could be tested in a laboratory. Take
+atoms in an unknown
+
+30
+00:01:39.534 --> 00:01:42.395
+state, and search for their quietest
+measurement.
+
+31
+00:01:42.745 --> 00:01:45.615
+The quietest and the loudest noise must add up
+to four. So
+
+32
+00:01:45.615 --> 00:01:48.042
+once you know one, you can predict the other.
+
+33
+00:01:49.333 --> 00:01:54.164
+Still, the picture is worth keeping. Noise
+looks like a cloud of random numbers.
